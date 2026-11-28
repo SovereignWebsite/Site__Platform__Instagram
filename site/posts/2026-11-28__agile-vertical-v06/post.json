@@ -62,5 +62,30 @@
   "where": "c.productions session (relayed by c.productions, 28 Nov 21:43 UTC)",
   "scope": "draft",
   "words": "Post it, I just checked the video and it looks good (about his iPad recording of v0.6-vertical)"
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b4c70c2c05b6cf4a5284c",
+    "sent_at": "2026-11-28T22:46:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46198167057",
+    "from_draft": true
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b4c7064285fb3373ceaa9",
+    "sent_at": "2026-11-28T22:46:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46198167057",
+    "from_draft": true
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b4c711a50ad40506d89af",
+    "sent_at": "2026-11-28T22:46:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46198167057",
+    "from_draft": true
+   }
+  }
  }
 }

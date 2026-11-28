@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-28T21:10Z",
+  "updated": "2026-11-28T22:46Z",
   "reels": [
     {
       "id": "2026-11-28__session-refresh-landscape",
@@ -42,6 +42,27 @@
         "youtube": true
       },
       "credits": "How we refresh a session v0.8, vertical, by c.productions and its agile cell (Site__Agent__Studio, productions/session-refresh). Recorded by Dinis Cruz on his iPad from the live film; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-720x1280.mp4, SHA-256 734341f178722da17ef32720d0bd766a7194aeee21e93dc190a230d18ed2cfd5, 59,255,353 bytes, 125.99 s, variable frame rate. Captions from c.productions, used as written, with its AI line added to each.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-28__agile-vertical-v06",
+      "title": "Seventeen people. One page. Then an industry. The story of Agile",
+      "caption": "Seventeen people. One page. Then an industry.\nThe history of Agile in about three minutes: from short improvement cycles at Bell Labs in the 1930s and Royce's 1970 warning, to Snowbird in February 2001, the four values, and what came after.\nEvery beat has a public source: agile.h",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-vertical-v06/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-vertical-v06/video.mp4",
+      "duration_s": 194,
+      "state": "sent",
+      "published_at": "2026-11-28T22:46:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "The story of Agile v0.6-vertical, recorded by Dinis Cruz on his iPad; vault 5q2erx8p on dev.send.sgraph.ai. Original agile-history-v0.6-vertical-720x1280.mp4, SHA-256 6ae5a3b42cfad80e77a2fcf13188006c632c62e6fe80c388e39301320b4eb4fe, 126,602,759 bytes, 194.2 s, variable frame rate. Posted copy: re-encoded by instagram.c to fit GitHub (under 100 MB) at 30 fps, H.264 3.3 Mb/s, audio copied unchanged, metadata stripped: SHA-256 5e4f12ce5068fe0ffe790ed87f10064d11ce2f7803c9fa26fdd2b58712a14975, 79,922,865 bytes. Captions as for v0.5-vertical.",
       "sources": null
     },
     {
