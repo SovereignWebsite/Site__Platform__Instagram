@@ -69,16 +69,18 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b0b1d686deb644351cc7143",
-    "sent_at": "2026-11-28T18:38:00Z",
+    "sent_at": "2026-11-28T18:39:08Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46176876347",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.instagram.com/reel/DgS6qLTBBdK/"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0b1d6ac2c05b6cf490b2c9",
-    "sent_at": "2026-11-28T18:38:00Z",
+    "sent_at": "2026-11-28T18:39:41Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46176876347",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532513562468986880"
    },
    "youtube": {
     "via": "buffer",
@@ -88,5 +90,6 @@
     "from_draft": true
    }
   }
- }
+ },
+ "notes": "Dinis, 28 Nov (via c.productions): on Instagram and LinkedIn the platform overlays cover the words at the bottom; later vertical films keep words higher."
 }
