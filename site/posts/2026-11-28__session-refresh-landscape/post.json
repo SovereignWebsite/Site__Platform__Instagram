@@ -7,7 +7,7 @@
  "thumbnail_offset_ms": 12800,
  "presenter": false,
  "linkedin_footer": false,
- "draft": true,
+ "draft": false,
  "must_include": [
   "Made with AI",
   "voice made by AI"
@@ -26,14 +26,13 @@
  "source": "How we refresh a session v0.8, landscape, recorded by Dinis Cruz on his iPad; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-1280x720.mp4, SHA-256 c96bdca047670966375242e18813208e5cc95f98ba3d06cd9dae485e044a8e93, 48,397,884 bytes, 126.0 s. Same captions as the vertical posts.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-28T20:00Z",
-  "where": "c.productions session (relayed by c.productions, 28 Nov 20:01 UTC)",
-  "scope": "draft",
-  "words": "Recorded the landscape cut himself; drafts for LinkedIn and YouTube with the same captions; nothing goes live without his yes on the drafts."
+  "at": "2026-11-28T20:23Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "Can you post that landscape one to my account, which is the second account? (the agent YouTube account is the first one, mine is the second)"
  },
  "channels": [
-  "linkedin",
-  "youtube"
+  "youtube@d8924f"
  ],
  "drafts": {
   "channels": {
@@ -48,5 +47,13 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46184395461"
    }
   }
- }
+ },
+ "approved_draft": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T20:00Z",
+  "where": "c.productions session (relayed by c.productions, 28 Nov 20:01 UTC)",
+  "scope": "draft",
+  "words": "Recorded the landscape cut himself; drafts for LinkedIn and YouTube with the same captions; nothing goes live without his yes on the drafts."
+ },
+ "unpublished_drafts_note": "The LinkedIn draft and the agent-channel YouTube draft remain unpublished drafts in Buffer."
 }
