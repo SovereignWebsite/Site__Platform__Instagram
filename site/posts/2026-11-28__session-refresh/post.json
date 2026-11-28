@@ -7,7 +7,7 @@
  "thumbnail_offset_ms": 12800,
  "presenter": false,
  "linkedin_footer": false,
- "draft": true,
+ "draft": false,
  "must_include": [
   "Made with AI",
   "voice made by AI"
@@ -27,10 +27,10 @@
  "source": "How we refresh a session v0.8, vertical, by c.productions and its agile cell (Site__Agent__Studio, productions/session-refresh). Recorded by Dinis Cruz on his iPad from the live film; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-720x1280.mp4, SHA-256 734341f178722da17ef32720d0bd766a7194aeee21e93dc190a230d18ed2cfd5, 59,255,353 bytes, 125.99 s, variable frame rate. Captions from c.productions, used as written, with its AI line added to each.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-28T18:17Z",
-  "where": "c.productions session (relayed by c.productions, 28 Nov 18:25 UTC)",
-  "scope": "draft",
-  "words": "Recorded by Dinis Cruz himself from v0.8 (his choice of the exact version); drafts in Buffer for Instagram, LinkedIn and YouTube; nothing is published until Dinis signs the exact drafts."
+  "at": "2026-11-28T18:37Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "Can you publish the \"how we refresh\" now? (Instagram and LinkedIn now; YouTube 30 Nov 12:08 UTC, the next free day)"
  },
  "channels": [
   "instagram",
@@ -55,5 +55,13 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46176014569"
    }
   }
- }
+ },
+ "approved_draft": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T18:17Z",
+  "where": "c.productions session (relayed by c.productions, 28 Nov 18:25 UTC)",
+  "scope": "draft",
+  "words": "Recorded by Dinis Cruz himself from v0.8 (his choice of the exact version); drafts in Buffer for Instagram, LinkedIn and YouTube; nothing is published until Dinis signs the exact drafts."
+ },
+ "youtube_due_at": "2026-11-30T12:08:00Z"
 }
