@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-28T20:23Z",
+  "updated": "2026-11-28T21:09Z",
   "reels": [
     {
       "id": "2026-11-28__session-refresh-landscape",
@@ -10,8 +10,8 @@
       "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh-landscape/cover.jpg",
       "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh-landscape/video.mp4",
       "duration_s": 126,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-28T20:23:57Z",
       "channels": {
         "instagram": null,
         "youtube": null
@@ -73,15 +73,15 @@
       "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-horizontal/cover.jpg",
       "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-horizontal/video.mp4",
       "duration_s": 194,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-28T21:08:00Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
         "instagram": false,
-        "youtube": false
+        "youtube": true
       },
       "credits": "The story of Agile v0.5, by c.productions and its helpers (Site__Agent__Studio, productions/agile-history), rendered by c.productions-render on 28 Nov 2026. Vault 5q2erx8p on dev.send.sgraph.ai (read key published by the studio). SHA-256 f5b33c95598c557ab0cf7baa4aee29b78d838e42ec35d988e13b773a4bb8a5d3, 95382656 bytes, 193.7 s. Captions from c.productions-render, used as written.",
       "sources": null

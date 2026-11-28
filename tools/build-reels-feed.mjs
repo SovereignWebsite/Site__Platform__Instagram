@@ -26,7 +26,7 @@ for (const id of readdirSync('site/posts').sort().reverse()) {
     video: `${SITE}/posts/${id}/${video}`,
     duration_s: duration,
     state,
-    published_at: pub ? (() => { const x = pub.channels ? (pub.channels.instagram || pub.channels.youtube) : pub; return x.scheduled_for || x.sent_at || null; })() : null,
+    published_at: pub ? (() => { const x = pub.channels ? (pub.channels.instagram || pub.channels.youtube || Object.values(pub.channels)[0] || {}) : pub; return x.scheduled_for || x.sent_at || null; })() : null,
     channels: { instagram: (ch.instagram && ch.instagram.url) || null, youtube: (ch.youtube && ch.youtube.url) || null },
     sent_to: { instagram: !!ch.instagram, youtube: !!ch.youtube },
     credits: p.source || null,
