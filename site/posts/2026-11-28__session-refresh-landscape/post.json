@@ -55,5 +55,15 @@
   "scope": "draft",
   "words": "Recorded the landscape cut himself; drafts for LinkedIn and YouTube with the same captions; nothing goes live without his yes on the drafts."
  },
- "unpublished_drafts_note": "The LinkedIn draft and the agent-channel YouTube draft remain unpublished drafts in Buffer."
+ "unpublished_drafts_note": "The LinkedIn draft and the agent-channel YouTube draft remain unpublished drafts in Buffer.",
+ "published": {
+  "channels": {
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b385d6deb644351d7ffa4",
+    "sent_at": "2026-11-28T20:23:57Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46186159423"
+   }
+  }
+ }
 }
