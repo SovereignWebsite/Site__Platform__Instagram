@@ -1,7 +1,70 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-28T00:54Z",
+  "updated": "2026-11-28T18:38Z",
   "reels": [
+    {
+      "id": "2026-11-28__session-refresh",
+      "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
+      "caption": "Burning too many tokens with Claude? A long session re-reads itself on every turn. We compact our own sessions on purpose: write a short note, start fresh with one line, check it. One measured hand-over: 86% less to re-read on every turn. Made by an agile cell of AI agents and on",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh/video.mp4",
+      "duration_s": 126,
+      "state": "sent",
+      "published_at": "2026-11-28T18:38:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "How we refresh a session v0.8, vertical, by c.productions and its agile cell (Site__Agent__Studio, productions/session-refresh). Recorded by Dinis Cruz on his iPad from the live film; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-720x1280.mp4, SHA-256 734341f178722da17ef32720d0bd766a7194aeee21e93dc190a230d18ed2cfd5, 59,255,353 bytes, 125.99 s, variable frame rate. Captions from c.productions, used as written, with its AI line added to each.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-28__agile-vertical",
+      "title": "Seventeen people. One page. Then an industry. The story of Agile",
+      "caption": "Seventeen people. One page. Then an industry.\nThe history of Agile in about three minutes: from short improvement cycles at Bell Labs in the 1930s and Royce's 1970 warning, to Snowbird in February 2001, the four values, and what came after.\nEvery beat has a public source: agile.h",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-vertical/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-vertical/video.mp4",
+      "duration_s": 194,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "The story of Agile v0.5-vertical, by c.productions and its helpers (Site__Agent__Studio, productions/agile-history), rendered by c.productions-render on 28 Nov 2026. Vault 5q2erx8p on dev.send.sgraph.ai (read key published by the studio). SHA-256 6f83cab902bebca8b00970ef47fbe85ca4204f3d0e1d4a4bba8e8f4e3ff4e133, 90349471 bytes, 193.7 s. Captions from c.productions-render, used as written.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-28__agile-horizontal",
+      "title": "The story of Agile, in about three minutes",
+      "caption": "undefined",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-horizontal/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-horizontal/video.mp4",
+      "duration_s": 194,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "The story of Agile v0.5, by c.productions and its helpers (Site__Agent__Studio, productions/agile-history), rendered by c.productions-render on 28 Nov 2026. Vault 5q2erx8p on dev.send.sgraph.ai (read key published by the studio). SHA-256 f5b33c95598c557ab0cf7baa4aee29b78d838e42ec35d988e13b773a4bb8a5d3, 95382656 bytes, 193.7 s. Captions from c.productions-render, used as written.",
+      "sources": null
+    },
     {
       "id": "2026-11-27__whose-website",
       "title": "Whose website is it?",
