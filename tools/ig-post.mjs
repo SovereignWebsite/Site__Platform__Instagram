@@ -71,7 +71,9 @@ if (kind === 'reel' && (media.length !== 1 || !/\.mp4$/i.test(media[0]))) fail('
 for (const m of media) {
   if (!/^[a-z0-9._-]+\.(jpe?g|mp4)$/i.test(m)) fail(`media must be JPEG or MP4 in the post folder: ${m}`);
   const s = readFileSync(`site/posts/${id}/${m}`);
-  for (const k of ['Exif\0', 'http://ns.adobe.com/xap', 'Photoshop 3.0', '\xa9ART', '\xa9nam', '\xa9cmt', '\xa9day']) if (s.indexOf(Buffer.from(k, 'latin1')) !== -1) fail(`${m} carries metadata (${JSON.stringify(k)}); strip EXIF and authoring fields before upload`);
+  // Metadata check: in a JPEG, the whole file; in an MP4, only its 'moov' box (where tags live), never the media data.
+  const scope = /\.mp4$/i.test(m) ? moovOf(s) : s;
+  for (const k of ['Exif\0', 'http://ns.adobe.com/xap', 'Photoshop 3.0', '\xa9ART', '\xa9nam', '\xa9cmt', '\xa9day']) if (scope.indexOf(Buffer.from(k, 'latin1')) !== -1) fail(`${m} carries metadata (${JSON.stringify(k)}); strip EXIF and authoring fields before upload`);
   if (/\.jpe?g$/i.test(m)) {
     if (s.length > 8 * 1024 * 1024) fail(`${m} over 8 MB`);
     const d = jpegSize(s);
@@ -178,5 +180,16 @@ function jpegSize(b) {
     i += 2 + len;
   }
   return null;
+}
+function moovOf(b) {
+  let i = 0;
+  while (i + 8 <= b.length) {
+    let size = b.readUInt32BE(i); const type = b.toString('latin1', i + 4, i + 8); let h = 8;
+    if (size === 1) { size = Number(b.readBigUInt64BE(i + 8)); h = 16; } else if (size === 0) size = b.length - i;
+    if (size < h) break;
+    if (type === 'moov') return b.subarray(i + h, i + size);
+    i += size;
+  }
+  return b;
 }
 function fail(m) { console.error(`ig-post: ${m}`); process.exit(1); }

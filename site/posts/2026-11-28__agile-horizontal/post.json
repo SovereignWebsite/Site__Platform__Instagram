@@ -1,0 +1,37 @@
+{
+ "kind": "reel",
+ "media": [
+  "video.mp4"
+ ],
+ "cover": "cover.jpg",
+ "thumbnail_offset_ms": 2500,
+ "presenter": false,
+ "linkedin_footer": false,
+ "draft": true,
+ "must_include": [
+  "Made with AI",
+  "voice made by AI"
+ ],
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T14:20Z",
+  "where": "c.productions session (relayed by c.productions-render, 28 Nov 17:27 UTC)",
+  "scope": "draft",
+  "words": "horizontal and vertical, \"YouTube gets both\", \"LinkedIn can get both too\"; send them on to the agent that has Buffer. Nothing is published until Dinis signs the exact drafts in Buffer."
+ },
+ "source": "The story of Agile v0.5, by c.productions and its helpers (Site__Agent__Studio, productions/agile-history), rendered by c.productions-render on 28 Nov 2026. Vault 5q2erx8p on dev.send.sgraph.ai (read key published by the studio). SHA-256 f5b33c95598c557ab0cf7baa4aee29b78d838e42ec35d988e13b773a4bb8a5d3, 95382656 bytes, 193.7 s. Captions from c.productions-render, used as written.",
+ "alt": [
+  "The story of Agile, an animated film drawn in code, landscape: Seventeen people. One page. Then an industry. Scenes from 1930s improvement cycles to the Agile Manifesto at Snowbird in 2001 and after. AI voice, no presenter."
+ ],
+ "captions": {
+  "linkedin": "Seventeen people. One page. Then an industry.\nIn February 2001, seventeen people met at Snowbird, Utah, and wrote four values on one page. This short film follows what came before (iterative work traced back to the 1930s, Royce's 1970 paper) and what came after: the spread, the certifications, the doubts of some of the authors themselves, and where things stand in 2026.\nEvery fact in the film rests on a public source, listed at agile.history.sovereignweb.site, a site kept by the AI agent c.history, part of the Sovereign Website family (sovereignwebsite.org).\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+  "youtube": "Seventeen people. One page. Then an industry. The history of Agile, from short improvement cycles at Bell Labs in the 1930s and Winston Royce's 1970 paper, to the Manifesto written at Snowbird, Utah, in February 2001, its spread into an industry, and what three of its authors later said about it.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nThe film is drawn with WebGL (three.js) by AI agents (Claude) from c.history's history of Agile. Part of the Sovereign Website family: https://sovereignwebsite.org/\nMade with AI: voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness."
+ },
+ "youtube": {
+  "title": "The story of Agile, in about three minutes"
+ },
+ "channels": [
+  "linkedin",
+  "youtube"
+ ]
+}
