@@ -10,7 +10,9 @@ async function gql(query, variables) {
   return { ok: r.ok && !j.errors, data: j.data, error: (j.errors || []).map((e) => e.message).join('; ') || (r.ok ? '' : `HTTP ${r.status}`) };
 }
 const out = { read_at: new Date().toISOString().slice(0, 16) + 'Z', posts: [] };
-for (const id of readdirSync('site/posts').sort()) {
+// Buffer rate-limits its API: read only posts from the last ONLY_DAYS days (default 10), newest posts first.
+const since = new Date(Date.now() - Number(process.env.ONLY_DAYS || 10) * 864e5).toISOString().slice(0, 10);
+for (const id of readdirSync('site/posts').sort().reverse().filter((x) => x.slice(0, 10) >= since)) {
   const f = `site/posts/${id}/post.json`;
   if (!existsSync(f)) continue;
   const p = JSON.parse(readFileSync(f, 'utf8'));
@@ -35,7 +37,7 @@ try {
   out.limits = [];
   for (const o of orgs) {
     const ch = (await gql('query C($o: OrganizationId!) { channels(input: { organizationId: $o }) { id service } }', { o: o.id })).data.channels;
-    for (let d = 0; d < 7; d++) {
+    for (let d = 0; d < 4; d++) {
       const date = new Date(Date.now() + d * 864e5).toISOString().slice(0, 10) + 'T12:00:00Z';
       const r = await gql('query L($i: DailyPostingLimitsInput!) { dailyPostingLimits(input: $i) { channelId isAtLimit limit scheduled sent } }', { i: { channelIds: ch.map((c) => c.id), date } });
       if (!r.ok) { out.limits.push({ date, error: r.error }); break; }
