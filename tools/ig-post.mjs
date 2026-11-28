@@ -39,7 +39,7 @@ for (const c of wanted) if (!['instagram', 'youtube', 'linkedin'].includes(c)) f
 // Older records hold one Instagram send; newer ones hold one record per channel.
 const sent = post.published ? { ...(post.published.channels || { instagram: post.published }) } : {};
 // A draft run skips channels that already hold a draft; drafts never count as sent for a real run.
-if (post.draft === true && post.drafts && post.drafts.channels) Object.assign(sent, post.drafts.channels);
+if (post.draft === true && post.redraft !== true && post.drafts && post.drafts.channels) Object.assign(sent, post.drafts.channels);
 if (a && a.scope === 'draft' && post.draft !== true) fail('the approval covers Buffer drafts only; set "draft": true, or get the owner\'s yes to publish');
 const todo = wanted.filter((c) => !sent[c]);
 if (!todo.length) fail(`already sent to ${wanted.join(', ')}: ${JSON.stringify(post.published)}`);
@@ -135,7 +135,7 @@ const yt = post.youtube || {};
 const ytTitle = String(yt.title || caption.split('\n')[0]).slice(0, 100);
 const meta = {
   instagram: { instagram: { type: kind === 'reel' ? 'reel' : 'post', shouldShareToFeed: true, isAiGenerated: post.instagram_ai_label !== false } }, // a carousel is a 'post' with several images (Buffer: types are post, story, reel)
-  youtube: { youtube: { title: ytTitle, categoryId: String(yt.categoryId || '28'), privacy: yt.privacy || 'public', madeForKids: false, isAiGenerated: yt.isAiGenerated !== false, notifySubscribers: yt.notifySubscribers !== false } },
+  youtube: { youtube: { title: ytTitle, categoryId: String(yt.categoryId || '28'), privacy: yt.privacy || 'public', madeForKids: false, isAiGenerated: yt.isAiGenerated !== false, notifySubscribers: yt.notifySubscribers !== false, type: yt.type === 'regularVideo' ? 'regularVideo' : 'short' } },
 };
 // LinkedIn: the caption plus a footer naming and linking the people and page to tag (tools/linkedin-mentions.json);
 // a real tag (annotation) only for entries whose URN is known.
@@ -157,7 +157,13 @@ for (const c of todo) {
   if (post.draft === true) { input.saveToDraft = true; input.mode = 'addToQueue'; delete input.dueAt; }
   // Publishing a reviewed draft: switch that same Buffer post from draft to scheduled, so what goes out is what was reviewed.
   const d = post.draft !== true && post.drafts && post.drafts.channels && post.drafts.channels[c];
-  const res = d
+  // Re-draft: update an existing draft's text and settings in place, keeping it a draft.
+  const rd = post.draft === true && post.redraft === true && post.drafts && post.drafts.channels && post.drafts.channels[c];
+  const res = rd
+    ? (await gql(`mutation E($input: EditPostInput!) { editPost(input: $input) {
+    ... on PostActionSuccess { post { id dueAt status } }
+    ... on MutationError { message } } }`, { input: { id: rd.buffer_post_id, saveToDraft: true, text: input.text, metadata: input.metadata } })).editPost
+    : d
     ? (await gql(`mutation E($input: EditPostInput!) { editPost(input: $input) {
     ... on PostActionSuccess { post { id dueAt status } }
     ... on MutationError { message } } }`, { input: { id: d.buffer_post_id, saveToDraft: false, schedulingType: 'automatic', mode: input.mode, ...(input.dueAt ? { dueAt: input.dueAt } : {}) } })).editPost

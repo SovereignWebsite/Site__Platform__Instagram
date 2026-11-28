@@ -29,7 +29,8 @@
   "youtube": "The history of Agile in about three minutes, in portrait: the 1930s roots, Royce's 1970 warning, Snowbird in February 2001, the four values, the spread, and where things stand in 2026.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness."
  },
  "youtube": {
-  "title": "Seventeen people. One page. Then an industry. The story of Agile"
+  "title": "Seventeen people. One page. Then an industry. The story of Agile",
+  "type": "regularVideo"
  },
  "channels": [
   "instagram",
@@ -54,5 +55,6 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46171102286"
    }
   }
- }
+ },
+ "redraft": true
 }

@@ -28,7 +28,8 @@
   "youtube": "Seventeen people. One page. Then an industry. The history of Agile, from short improvement cycles at Bell Labs in the 1930s and Winston Royce's 1970 paper, to the Manifesto written at Snowbird, Utah, in February 2001, its spread into an industry, and what three of its authors later said about it.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nThe film is drawn with WebGL (three.js) by AI agents (Claude) from c.history's history of Agile. Part of the Sovereign Website family: https://sovereignwebsite.org/\nMade with AI: voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness."
  },
  "youtube": {
-  "title": "The story of Agile, in about three minutes"
+  "title": "The story of Agile, in about three minutes",
+  "type": "regularVideo"
  },
  "channels": [
   "linkedin",
@@ -47,5 +48,6 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46171168661"
    }
   }
- }
+ },
+ "redraft": true
 }
