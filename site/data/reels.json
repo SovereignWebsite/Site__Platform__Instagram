@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-28T22:46Z",
+  "updated": "2026-11-28T22:47Z",
   "reels": [
     {
       "id": "2026-11-28__session-refresh-landscape",
@@ -53,10 +53,10 @@
       "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__agile-vertical-v06/video.mp4",
       "duration_s": 194,
       "state": "sent",
-      "published_at": "2026-11-28T22:46:00Z",
+      "published_at": "2026-11-28T22:46:20Z",
       "channels": {
-        "instagram": null,
-        "youtube": null
+        "instagram": "https://www.instagram.com/reel/DgTW9LJBzQg/",
+        "youtube": "https://www.youtube.com/watch?v=oDsXv1Dz4hE"
       },
       "sent_to": {
         "instagram": true,
