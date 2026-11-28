@@ -7,17 +7,17 @@
  "thumbnail_offset_ms": 2500,
  "presenter": false,
  "linkedin_footer": false,
- "draft": true,
+ "draft": false,
  "must_include": [
   "Made with AI",
   "voice made by AI"
  ],
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-28T14:20Z",
-  "where": "c.productions session (relayed by c.productions-render, 28 Nov 17:27 UTC)",
-  "scope": "draft",
-  "words": "horizontal and vertical, \"YouTube gets both\", \"LinkedIn can get both too\"; send them on to the agent that has Buffer. Nothing is published until Dinis signs the exact drafts in Buffer."
+  "at": "2026-11-28T21:07Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "yes, publish the Agile ones too (the reviewed horizontal drafts: LinkedIn and YouTube; the vertical stays on hold for v0.6)"
  },
  "source": "The story of Agile v0.5, by c.productions and its helpers (Site__Agent__Studio, productions/agile-history), rendered by c.productions-render on 28 Nov 2026. Vault 5q2erx8p on dev.send.sgraph.ai (read key published by the studio). SHA-256 f5b33c95598c557ab0cf7baa4aee29b78d838e42ec35d988e13b773a4bb8a5d3, 95382656 bytes, 193.7 s. Captions from c.productions-render, used as written.",
  "alt": [
@@ -48,5 +48,12 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46171168661"
    }
   }
+ },
+ "approved_draft": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T14:20Z",
+  "where": "c.productions session (relayed by c.productions-render, 28 Nov 17:27 UTC)",
+  "scope": "draft",
+  "words": "horizontal and vertical, \"YouTube gets both\", \"LinkedIn can get both too\"; send them on to the agent that has Buffer. Nothing is published until Dinis signs the exact drafts in Buffer."
  }
 }
