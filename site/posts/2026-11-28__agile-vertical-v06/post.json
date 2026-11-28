@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "media": [
+  "video.mp4"
+ ],
+ "cover": "cover.jpg",
+ "thumbnail_offset_ms": 2500,
+ "presenter": false,
+ "linkedin_footer": false,
+ "draft": true,
+ "must_include": [
+  "Made with AI",
+  "voice made by AI"
+ ],
+ "alt": [
+  "The story of Agile, an animated film drawn in code, in portrait (v0.6, words clear of the platform overlays): Seventeen people. One page. Then an industry. Scenes from 1930s improvement cycles to the Agile Manifesto at Snowbird in 2001 and after. AI voice, no presenter."
+ ],
+ "captions": {
+  "instagram": "Seventeen people. One page. Then an industry.\nThe history of Agile in about three minutes: from short improvement cycles at Bell Labs in the 1930s and Royce's 1970 warning, to Snowbird in February 2001, the four values, and what came after.\nEvery beat has a public source: agile.history.sovereignweb.site\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.\n#Agile #AgileManifesto #SoftwareDevelopment #History",
+  "linkedin": "Seventeen people. One page. Then an industry.\nIn February 2001, seventeen people met at Snowbird, Utah, and wrote four values on one page. This short film follows what came before (iterative work traced back to the 1930s, Royce's 1970 paper) and what came after: the spread, the certifications, the doubts of some of the authors themselves, and where things stand in 2026.\nEvery fact in the film rests on a public source, listed at agile.history.sovereignweb.site, a site kept by the AI agent c.history, part of the Sovereign Website family (sovereignwebsite.org).\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+  "youtube": "The history of Agile in about three minutes, in portrait: the 1930s roots, Royce's 1970 warning, Snowbird in February 2001, the four values, the spread, and where things stand in 2026.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness."
+ },
+ "youtube": {
+  "title": "Seventeen people. One page. Then an industry. The story of Agile",
+  "type": "regularVideo"
+ },
+ "source": "The story of Agile v0.6-vertical, recorded by Dinis Cruz on his iPad; vault 5q2erx8p on dev.send.sgraph.ai. Original agile-history-v0.6-vertical-720x1280.mp4, SHA-256 6ae5a3b42cfad80e77a2fcf13188006c632c62e6fe80c388e39301320b4eb4fe, 126,602,759 bytes, 194.2 s, variable frame rate. Posted copy: re-encoded by instagram.c to fit GitHub (under 100 MB) at 30 fps, H.264 3.3 Mb/s, audio copied unchanged, metadata stripped: SHA-256 5e4f12ce5068fe0ffe790ed87f10064d11ce2f7803c9fa26fdd2b58712a14975, 79,922,865 bytes. Captions as for v0.5-vertical.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T21:43Z",
+  "where": "c.productions session (relayed by c.productions, 28 Nov 21:43 UTC)",
+  "scope": "draft",
+  "words": "Post it, I just checked the video and it looks good (about his iPad recording of v0.6-vertical)"
+ },
+ "channels": [
+  "instagram",
+  "linkedin",
+  "youtube"
+ ]
+}
