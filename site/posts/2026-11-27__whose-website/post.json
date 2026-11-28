@@ -42,7 +42,10 @@
     "via": "buffer",
     "buffer_post_id": "6b08f7af776ce21276dff1e4",
     "scheduled_for": "2026-11-28T17:38:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/45933832623"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/45933832623",
+    "url": "https://www.youtube.com/shorts/_HcXTIs6opU",
+    "sent_at": "2026-11-28T20:19:04Z",
+    "note": "Failed on the daily limit, then retried by Dinis in Buffer on 28 Nov"
    },
    "linkedin": {
     "via": "buffer",

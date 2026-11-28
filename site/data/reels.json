@@ -1,7 +1,28 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-28T19:46Z",
+  "updated": "2026-11-28T20:23Z",
   "reels": [
+    {
+      "id": "2026-11-28__session-refresh-landscape",
+      "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
+      "caption": "undefined",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh-landscape/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-28__session-refresh-landscape/video.mp4",
+      "duration_s": 126,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "How we refresh a session v0.8, landscape, recorded by Dinis Cruz on his iPad; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-1280x720.mp4, SHA-256 c96bdca047670966375242e18813208e5cc95f98ba3d06cd9dae485e044a8e93, 48,397,884 bytes, 126.0 s. Same captions as the vertical posts.",
+      "sources": null
+    },
     {
       "id": "2026-11-28__session-refresh",
       "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
@@ -77,7 +98,7 @@
       "published_at": "2026-11-27T03:24:12Z",
       "channels": {
         "instagram": "https://www.instagram.com/reel/DgOtKsis1g6/",
-        "youtube": null
+        "youtube": "https://www.youtube.com/shorts/_HcXTIs6opU"
       },
       "sent_to": {
         "instagram": true,
@@ -161,7 +182,7 @@
       "published_at": "2026-11-24T19:09:22Z",
       "channels": {
         "instagram": null,
-        "youtube": null
+        "youtube": "https://www.youtube.com/shorts/3mcrdPUeyUo"
       },
       "sent_to": {
         "instagram": true,
@@ -182,7 +203,7 @@
       "published_at": "2026-11-23T23:13:09Z",
       "channels": {
         "instagram": "https://www.instagram.com/reel/DgGiN1ENH1X/",
-        "youtube": null
+        "youtube": "https://www.youtube.com/shorts/h48f8sVVwGo"
       },
       "sent_to": {
         "instagram": true,
