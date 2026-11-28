@@ -29,6 +29,20 @@ for (const id of readdirSync('site/posts').sort()) {
     out.posts.push({ id, channel, buffer_post_id: rec.buffer_post_id, status: post ? post.status : null, sent_at: post ? post.sentAt : null, link: post ? post.externalLink : null, metrics_updated: post ? post.metricsUpdatedAt : null, metrics: post && post.metrics ? Object.fromEntries(post.metrics.map((m) => [m.type, m.value])) : null, error: r.ok ? null : r.error });
   }
 }
+// Daily posting limits (read-only): Buffer's own count and network limit per channel, today and the next 6 days.
+try {
+  const orgs = (await gql('query { account { organizations { id } } }')).data.account.organizations;
+  out.limits = [];
+  for (const o of orgs) {
+    const ch = (await gql('query C($o: OrganizationId!) { channels(input: { organizationId: $o }) { id service } }', { o: o.id })).data.channels;
+    for (let d = 0; d < 7; d++) {
+      const date = new Date(Date.now() + d * 864e5).toISOString().slice(0, 10) + 'T12:00:00Z';
+      const r = await gql('query L($i: DailyPostingLimitsInput!) { dailyPostingLimits(input: $i) { channelId isAtLimit limit scheduled sent } }', { i: { channelIds: ch.map((c) => c.id), date } });
+      if (!r.ok) { out.limits.push({ date, error: r.error }); break; }
+      for (const l of r.data.dailyPostingLimits) out.limits.push({ date: date.slice(0, 10), service: (ch.find((c) => c.id === l.channelId) || {}).service, limit: l.limit, scheduled: l.scheduled, sent: l.sent, at_limit: l.isAtLimit });
+    }
+  }
+} catch (e) { out.limits_error = String(e).slice(0, 200); }
 console.log('=== METRICS JSON ===');
 console.log(JSON.stringify(out));
 console.log('=== END ===');
