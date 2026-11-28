@@ -37,6 +37,7 @@ if (!a || !a.by || !a.at || !a.where) {
 const wanted = Array.isArray(post.channels) && post.channels.length ? post.channels : ['instagram'];
 for (const c of wanted) if (!['instagram', 'youtube', 'linkedin'].includes(c)) fail(`unknown channel ${c}`);
 // Older records hold one Instagram send; newer ones hold one record per channel.
+if (post.hold) fail(`post is on hold: ${post.hold}`);
 const sent = post.published ? { ...(post.published.channels || { instagram: post.published }) } : {};
 // A draft run skips channels that already hold a draft; drafts never count as sent for a real run.
 if (post.draft === true && post.redraft !== true && post.drafts && post.drafts.channels) Object.assign(sent, post.drafts.channels);
