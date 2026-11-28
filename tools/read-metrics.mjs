@@ -31,6 +31,17 @@ for (const id of readdirSync('site/posts').sort().reverse().filter((x) => x.slic
     out.posts.push({ id, channel, buffer_post_id: rec.buffer_post_id, status: post ? post.status : null, publish_error: post && post.error ? post.error : null, sent_at: post ? post.sentAt : null, link: post ? post.externalLink : null, metrics_updated: post ? post.metricsUpdatedAt : null, metrics: post && post.metrics ? Object.fromEntries(post.metrics.map((m) => [m.type, m.value])) : null, error: r.ok ? null : r.error });
   }
 }
+// Channels (read-only). The log is public, so no channel names or handles: service, an id suffix, type,
+// when it was added, its state, and a short hash of its display name (to tell channels apart).
+try {
+  const { createHash } = await import('node:crypto');
+  const orgs = (await gql('query { account { organizations { id } } }')).data.account.organizations;
+  out.channels = [];
+  for (const o of orgs) {
+    const r = await gql('query C($o: OrganizationId!) { channels(input: { organizationId: $o }) { id service type createdAt isDisconnected isLocked isQueuePaused displayName name } }', { o: o.id });
+    for (const c of (r.data && r.data.channels) || []) out.channels.push({ service: c.service, id_end: c.id.slice(-6), type: c.type, added: c.createdAt, disconnected: c.isDisconnected, locked: c.isLocked, paused: c.isQueuePaused, name_hash: createHash('sha256').update(String(c.displayName || c.name)).digest('hex').slice(0, 8) });
+  }
+} catch (e) { out.channels_error = String(e).slice(0, 200); }
 // Daily posting limits (read-only): Buffer's own count and network limit per channel, today and the next 6 days.
 try {
   const orgs = (await gql('query { account { organizations { id } } }')).data.account.organizations;
