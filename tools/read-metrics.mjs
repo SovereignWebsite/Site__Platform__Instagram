@@ -22,11 +22,11 @@ for (const id of readdirSync('site/posts').sort()) {
     const draft = channel.endsWith('(draft)');
     const q = draft
       ? 'query P($id: PostId!) { post(input: { id: $id }) { id status dueAt channelService text assets { type thumbnail ... on VideoAsset { video { durationMs width height thumbnailOffset } } } metadata { ... on YoutubePostMetadata { title type isAiGenerated privacy } ... on InstagramPostMetadata { type isAiGenerated shouldShareToFeed } } } }'
-      : 'query P($id: PostId!) { post(input: { id: $id }) { id status sentAt externalLink metricsUpdatedAt metrics { type name value unit } } }';
+      : 'query P($id: PostId!) { post(input: { id: $id }) { id status sentAt externalLink error { message supportUrl } metricsUpdatedAt metrics { type name value unit } } }';
     const r = await gql(q, { id: rec.buffer_post_id });
     if (draft) { out.posts.push({ id, channel, buffer: r.ok ? r.data.post : null, error: r.ok ? null : r.error }); continue; }
     const post = r.ok && r.data && r.data.post;
-    out.posts.push({ id, channel, buffer_post_id: rec.buffer_post_id, status: post ? post.status : null, sent_at: post ? post.sentAt : null, link: post ? post.externalLink : null, metrics_updated: post ? post.metricsUpdatedAt : null, metrics: post && post.metrics ? Object.fromEntries(post.metrics.map((m) => [m.type, m.value])) : null, error: r.ok ? null : r.error });
+    out.posts.push({ id, channel, buffer_post_id: rec.buffer_post_id, status: post ? post.status : null, publish_error: post && post.error ? post.error : null, sent_at: post ? post.sentAt : null, link: post ? post.externalLink : null, metrics_updated: post ? post.metricsUpdatedAt : null, metrics: post && post.metrics ? Object.fromEntries(post.metrics.map((m) => [m.type, m.value])) : null, error: r.ok ? null : r.error });
   }
 }
 // Daily posting limits (read-only): Buffer's own count and network limit per channel, today and the next 6 days.
