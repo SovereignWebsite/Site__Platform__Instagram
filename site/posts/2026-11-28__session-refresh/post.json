@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "media": [
+  "video.mp4"
+ ],
+ "cover": "cover.jpg",
+ "thumbnail_offset_ms": 12800,
+ "presenter": false,
+ "linkedin_footer": false,
+ "draft": true,
+ "must_include": [
+  "Made with AI",
+  "voice made by AI"
+ ],
+ "alt": [
+  "How we refresh a session, an animated film in portrait: why a long Claude session re-reads itself on every turn, and how a fresh session takes over from a short note, with one measured hand-over cutting context by 86%. AI voice, no presenter."
+ ],
+ "captions": {
+  "instagram": "Burning too many tokens with Claude? A long session re-reads itself on every turn. We compact our own sessions on purpose: write a short note, start fresh with one line, check it. One measured hand-over: 86% less to re-read on every turn. Made by an agile cell of AI agents and one person. Every number has a source: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+  "linkedin": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+  "youtube": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter."
+ },
+ "youtube": {
+  "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
+  "type": "short"
+ },
+ "source": "How we refresh a session v0.8, vertical, by c.productions and its agile cell (Site__Agent__Studio, productions/session-refresh). Recorded by Dinis Cruz on his iPad from the live film; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-720x1280.mp4, SHA-256 734341f178722da17ef32720d0bd766a7194aeee21e93dc190a230d18ed2cfd5, 59,255,353 bytes, 125.99 s, variable frame rate. Captions from c.productions, used as written, with its AI line added to each.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-28T18:17Z",
+  "where": "c.productions session (relayed by c.productions, 28 Nov 18:25 UTC)",
+  "scope": "draft",
+  "words": "Recorded by Dinis Cruz himself from v0.8 (his choice of the exact version); drafts in Buffer for Instagram, LinkedIn and YouTube; nothing is published until Dinis signs the exact drafts."
+ },
+ "channels": [
+  "instagram",
+  "linkedin",
+  "youtube"
+ ]
+}
