@@ -34,5 +34,19 @@
  "channels": [
   "linkedin",
   "youtube"
- ]
+ ],
+ "drafts": {
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b33d064285fb33732ce5c",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46184395461"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b33d364285fb33732d035",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46184395461"
+   }
+  }
+ }
 }
