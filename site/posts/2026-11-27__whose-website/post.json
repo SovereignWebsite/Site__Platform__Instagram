@@ -14,14 +14,16 @@
  "source": "Made by cl-6.studio@SovereignWebsite.dinis (Claude): live WebGL in one HTML file, no images and no video, recorded in the browser and cut to 9:16; sound generated in code, no voice. Inspired by The Last Boring Slide, made by Claude, prompted by Nikita (fluxxrider). Handed over by Dinis Cruz on 27 Nov 2026.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-27T03:20Z",
+  "at": "2026-11-28T20:12Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
-  "words": "Yes, posted. (Posts should point to sovereignwebsite.ai, because that is what sells it.)"
+  "scope": "publish",
+  "words": "can you start by uploading the last 3 which are really good? (The short ones, we can do the landscape later) [to the second YouTube channel he added to Buffer]"
  },
  "channels": [
   "instagram",
   "youtube",
-  "linkedin"
+  "linkedin",
+  "youtube@d8924f"
  ],
  "youtube": {
   "title": "Whose website is it? A story told live in the browser, made by Claude"
@@ -50,5 +52,13 @@
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531920696348680192"
    }
   }
- }
+ },
+ "approved_history": [
+  {
+   "by": "Dinis Cruz",
+   "at": "2026-11-27T03:20Z",
+   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+   "words": "Yes, posted. (Posts should point to sovereignwebsite.ai, because that is what sells it.)"
+  }
+ ]
 }

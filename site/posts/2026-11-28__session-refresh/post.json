@@ -27,15 +27,16 @@
  "source": "How we refresh a session v0.8, vertical, by c.productions and its agile cell (Site__Agent__Studio, productions/session-refresh). Recorded by Dinis Cruz on his iPad from the live film; vault 5q2erx8p on dev.send.sgraph.ai. File session-refresh-v0.8-720x1280.mp4, SHA-256 734341f178722da17ef32720d0bd766a7194aeee21e93dc190a230d18ed2cfd5, 59,255,353 bytes, 125.99 s, variable frame rate. Captions from c.productions, used as written, with its AI line added to each.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-28T18:37Z",
+  "at": "2026-11-28T20:12Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
   "scope": "publish",
-  "words": "Can you publish the \"how we refresh\" now? (Instagram and LinkedIn now; YouTube 30 Nov 12:08 UTC, the next free day)"
+  "words": "can you start by uploading the last 3 which are really good? (The short ones, we can do the landscape later) [to the second YouTube channel he added to Buffer]"
  },
  "channels": [
   "instagram",
   "linkedin",
-  "youtube"
+  "youtube",
+  "youtube@d8924f"
  ],
  "drafts": {
   "channels": {
@@ -91,5 +92,14 @@
    }
   }
  },
- "notes": "Dinis, 28 Nov (via c.productions): on Instagram and LinkedIn the platform overlays cover the words at the bottom; later vertical films keep words higher."
+ "notes": "Dinis, 28 Nov (via c.productions): on Instagram and LinkedIn the platform overlays cover the words at the bottom; later vertical films keep words higher.",
+ "approved_history": [
+  {
+   "by": "Dinis Cruz",
+   "at": "2026-11-28T18:37Z",
+   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+   "scope": "publish",
+   "words": "Can you publish the \"how we refresh\" now? (Instagram and LinkedIn now; YouTube 30 Nov 12:08 UTC, the next free day)"
+  }
+ ]
 }

@@ -1,0 +1,5 @@
+{
+ "note": "When Buffer holds more than one channel of a service, a post's plain channel name (e.g. \"youtube\") goes to the default below, matched by the end of its Buffer channel id. A post can name another with \"youtube@<id end>\". No names or handles here.",
+ "default": { "youtube": "764ea3" },
+ "known": { "youtube@764ea3": "the Agent (RiskMandate.ai) channel, since 23 Nov", "youtube@d8924f": "Dinis's second channel for related videos, added to Buffer 28 Nov" }
+}

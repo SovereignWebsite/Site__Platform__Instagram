@@ -35,7 +35,10 @@ if (!a || !a.by || !a.at || !a.where) {
   a = { by: 'standing review rule (keeper, security, counsel)', at: new Date().toISOString().slice(0, 16) + 'Z' };
 }
 const wanted = Array.isArray(post.channels) && post.channels.length ? post.channels : ['instagram'];
-for (const c of wanted) if (!['instagram', 'youtube', 'linkedin'].includes(c)) fail(`unknown channel ${c}`);
+// A channel is a service name, optionally with the end of a Buffer channel id: "youtube@d8924f" (tools/channels.json).
+const svc = (c) => c.split('@')[0];
+const chCfg = JSON.parse(readFileSync('tools/channels.json', 'utf8'));
+for (const c of wanted) if (!['instagram', 'youtube', 'linkedin'].includes(svc(c))) fail(`unknown channel ${c}`);
 // Older records hold one Instagram send; newer ones hold one record per channel.
 if (post.hold) fail(`post is on hold: ${post.hold}`);
 const sent = post.published ? { ...(post.published.channels || { instagram: post.published }) } : {};
@@ -44,7 +47,7 @@ if (post.draft === true && post.redraft !== true && post.drafts && post.drafts.c
 if (a && a.scope === 'draft' && post.draft !== true) fail('the approval covers Buffer drafts only; set "draft": true, or get the owner\'s yes to publish');
 const todo = wanted.filter((c) => !sent[c]);
 if (!todo.length) fail(`already sent to ${wanted.join(', ')}: ${JSON.stringify(post.published)}`);
-if (todo.includes('youtube') && post.kind !== 'reel') fail('YouTube takes a reel (one MP4) only');
+if (todo.some((c) => svc(c) === 'youtube') && post.kind !== 'reel') fail('YouTube takes a reel (one MP4) only');
 const kind = post.kind;
 if (!['image', 'reel', 'carousel'].includes(kind)) fail('kind must be image, reel or carousel');
 const caption = String(post.caption || (post.captions && post.captions.instagram) || '');
@@ -52,12 +55,13 @@ const caption = String(post.caption || (post.captions && post.captions.instagram
 // (LinkedIn adds the mentions footer unless "linkedin_footer": false).
 const liCfg = JSON.parse(readFileSync('tools/linkedin-mentions.json', 'utf8'));
 const textFor = (c) => (post.captions && post.captions[c] !== undefined) ? String(post.captions[c])
-  : (c === 'linkedin' && post.linkedin_footer !== false ? `${caption}\n\n${liCfg.footer}` : caption);
+  : (post.captions && post.captions[svc(c)] !== undefined) ? String(post.captions[svc(c)])
+  : (svc(c) === 'linkedin' && post.linkedin_footer !== false ? `${caption}\n\n${liCfg.footer}` : caption);
 const limits = { instagram: 2200, youtube: 5000, linkedin: 3000 };
 for (const c of todo) {
   const t = textFor(c);
   if (!t.trim()) fail(`no text for ${c}`);
-  if (t.length > limits[c]) fail(`${c} text over ${limits[c]} characters`);
+  if (t.length > limits[svc(c)]) fail(`${c} text over ${limits[svc(c)]} characters`);
   if (/[–—]/.test(t)) fail(`${c} text has an en or em dash`);
   // b.security ruling 2026-11-26__presenter-stills-in-public-posts: captions say 'synthetic presenter' and, where there is speech, 'voice made by AI'
   if (post.presenter !== false && !/synthetic presenter/i.test(t)) fail(`${c} text must say 'synthetic presenter' (or set "presenter": false when no presenter appears)`);
@@ -121,7 +125,8 @@ for (const o of orgs) {
 }
 const channelOf = {};
 for (const c of todo) {
-  const found = all.filter((x) => x.service === c);
+  const end = c.split('@')[1] || (all.filter((x) => x.service === svc(c)).length > 1 ? (chCfg.default || {})[svc(c)] : '');
+  const found = all.filter((x) => x.service === svc(c) && (!end || x.id.endsWith(end)));
   if (found.length !== 1) fail(`expected one ${c} channel in Buffer, found ${found.length}`);
   if (found[0].isQueuePaused) fail(`the ${c} queue is paused in Buffer`);
   channelOf[c] = found[0];
@@ -149,7 +154,7 @@ const liAnnotations = li.mentions.filter((m) => m.urn).map((m) => {
 meta.linkedin = { linkedin: liAnnotations.length ? { annotations: liAnnotations } : {} };
 const results = {};
 for (const c of todo) {
-  const input = { text: textFor(c), channelId: channelOf[c].id, schedulingType: 'automatic', mode, assets, metadata: meta[c] };
+  const input = { text: textFor(c), channelId: channelOf[c].id, schedulingType: 'automatic', mode, assets, metadata: meta[svc(c)] };
   // A channel may have its own time (YouTube allows 2 scheduled posts a day on this channel).
   const due = post[`${c}_due_at`] || post.due_at;
   input.mode = due ? 'customScheduled' : 'shareNow';
