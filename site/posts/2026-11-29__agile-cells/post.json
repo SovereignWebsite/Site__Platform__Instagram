@@ -62,5 +62,30 @@
   "where": "c.productions-cells session (relayed 29 Nov 00:09 UTC)",
   "scope": "draft",
   "words": "Amazing, I am signing this off; phase this for a good time tomorrow (29 Nov, daytime). Nothing is published until he says yes to the exact drafts."
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b6e1e5d4376bde3ec8b2d",
+    "scheduled_for": "2026-11-29T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
+    "from_draft": true
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b6e1f5e276ead9fe58bf4",
+    "scheduled_for": "2026-11-29T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
+    "from_draft": true
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b6e215e276ead9fe58d64",
+    "scheduled_for": "2026-11-29T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
+    "from_draft": true
+   }
+  }
  }
 }

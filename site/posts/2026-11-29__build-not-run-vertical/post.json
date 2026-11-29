@@ -42,26 +42,31 @@
     "via": "buffer",
     "buffer_post_id": "6b0b739e5e276ead9fe7d100",
     "sent_at": "2026-11-29T00:36:46Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174",
+    "url": "https://www.instagram.com/reel/DgTjwFIMAuS/"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0b73a95e276ead9fe7d404",
     "sent_at": "2026-11-29T00:36:57Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532603818304315392"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0b73b364285fb3374cc3f8",
     "sent_at": "2026-11-29T00:37:07Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174",
+    "url": "https://www.youtube.com/shorts/jXvbi6KAJ7Q"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0b73b61a50ad40507db05b",
     "sent_at": "2026-11-29T00:37:10Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174",
+    "url": "https://www.youtube.com/shorts/a9Ogcs0Po9E"
    }
   }
- }
+ },
+ "note": "Dinis asked to pause (a remake was planned) about 10 minutes after these went live; removing them is his call."
 }
