@@ -70,21 +70,26 @@
     "buffer_post_id": "6b0b6e1e5d4376bde3ec8b2d",
     "scheduled_for": "2026-11-29T13:00:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.instagram.com/reel/DgU45f9TBcq/",
+    "sent_at": "2026-11-29T13:02:17Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0b6e1f5e276ead9fe58bf4",
     "scheduled_for": "2026-11-29T13:00:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532790720479416320",
+    "sent_at": "2026-11-29T13:01:00Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0b6e215e276ead9fe58d64",
     "scheduled_for": "2026-11-29T13:00:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207374136",
-    "from_draft": true
+    "from_draft": true,
+    "error": "You have hit the daily video upload limit for an unverified YouTube account. Verify your account and retry."
    }
   }
  }
