@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-29T00:42Z",
+  "updated": "2026-11-29T00:46Z",
   "reels": [
     {
       "id": "2026-11-29__build-not-run-vertical",
@@ -52,15 +52,15 @@
       "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__agile-cells-landscape/cover.jpg",
       "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__agile-cells-landscape/video.mp4",
       "duration_s": 83,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-29T15:00:00Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
         "instagram": false,
-        "youtube": false
+        "youtube": true
       },
       "credits": "Agile Cells v0.6, landscape, by c.productions-cells, signed off by Dinis Cruz; recorded by Dinis and sent by SG/Send. File agile-cells-v0.6-1280x720.mp4, SHA-256 960400fb1122096cfa3e23fb666c1c056485bf4a191f5c7d7162c1602871d744, 28,524,021 bytes, 82.54 s, 60 fps. Same caption as the vertical.",
       "sources": null

@@ -55,5 +55,23 @@
   "where": "c.productions-cells session (relayed 29 Nov 00:09 UTC)",
   "scope": "draft",
   "words": "Everything looks good, I think, from my side (landscape recording); a good slot on 29 Nov; published only on his yes to the exact drafts."
+ },
+ "published": {
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b6f6fc2c05b6cf4b3256a",
+    "scheduled_for": "2026-11-29T15:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207888932",
+    "from_draft": true
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b6f701a50ad40507bf5a2",
+    "scheduled_for": "2026-11-29T15:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207888932",
+    "from_draft": true
+   }
+  }
  }
 }
