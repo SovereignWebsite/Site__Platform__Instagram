@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-29T16:20Z",
+  "updated": "2026-11-29T16:29Z",
   "reels": [
     {
       "id": "2026-11-29__build-not-run-vertical",
@@ -95,7 +95,7 @@
       "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__agile-cells-landscape/video.mp4",
       "duration_s": 83,
       "state": "sent",
-      "published_at": "2026-11-29T15:00:00Z",
+      "published_at": "2026-11-30T15:00:00Z",
       "channels": {
         "instagram": null,
         "youtube": null

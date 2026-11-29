@@ -43,7 +43,22 @@
   "words": "Everything looks good, I think, from my side (landscape recording); a good slot on 29 Nov; published only on his yes to the exact drafts."
  },
  "published": {
-  "channels": {}
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0c52d0fdca5b4894e3efab",
+    "scheduled_for": "2026-11-30T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46284217645",
+    "retry": true
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0c52d229c771e720bab2c5",
+    "scheduled_for": "2026-11-30T15:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46284217645",
+    "retry": true
+   }
+  }
  },
  "failed_sends": [
   {
