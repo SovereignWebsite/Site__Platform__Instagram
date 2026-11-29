@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "media": [
+  "video.mp4"
+ ],
+ "cover": "cover.jpg",
+ "thumbnail_offset_ms": 500,
+ "presenter": false,
+ "linkedin_footer": false,
+ "must_include": [
+  "Voice made by AI"
+ ],
+ "alt": [
+  "One page, one door, two worlds (AWS developer debrief 01, vertical): an animated film drawn in code showing a static web page that signs AWS calls in the browser and sends them to real AWS or a synthetic twin. AI voice, no people."
+ ],
+ "captions": {
+  "instagram": "One web page. Real AWS, or a twin of AWS you can break safely. Same code.\n\nA developer debrief on aws.platform.sovereignweb.site, an unofficial static site (not made or endorsed by Amazon Web Services):\n\n1. Sign in with Google. AWS STS trades the ID token for credentials that last one hour, accepted only for this site and only for you.\n2. The page signs every AWS call itself, with Signature Version 4 in WebCrypto. No SDK, no server.\n3. One door sends each call to real AWS or to a synthetic twin that answers in AWS's own formats. In twin mode, a test checks that no call reaches AWS.\n4. Nothing changes AWS by surprise: every change is a plan, a diff you approve.\n\nDrawn in code in the browser. Voice made by AI. Sources on the film's page.\n\nFilm: https://aws-debrief-01.video.cells.sovereignweb.site/video/\nSite: https://aws.platform.sovereignweb.site\n\nVoice made by AI (Mistral Voxtral). Pictures drawn in code; no people, no real account data; twin data is synthetic.",
+  "linkedin": "One web page. Real AWS, or a twin of AWS you can break safely. Same code.\n\nA developer debrief on aws.platform.sovereignweb.site, an unofficial static site (not made or endorsed by Amazon Web Services):\n\n1. Sign in with Google. AWS STS trades the ID token for credentials that last one hour, accepted only for this site and only for you.\n2. The page signs every AWS call itself, with Signature Version 4 in WebCrypto. No SDK, no server.\n3. One door sends each call to real AWS or to a synthetic twin that answers in AWS's own formats. In twin mode, a test checks that no call reaches AWS.\n4. Nothing changes AWS by surprise: every change is a plan, a diff you approve.\n\nDrawn in code in the browser. Voice made by AI. Sources on the film's page.\n\nFilm: https://aws-debrief-01.video.cells.sovereignweb.site/video/\nSite: https://aws.platform.sovereignweb.site\n\nVoice made by AI (Mistral Voxtral). Pictures drawn in code; no people, no real account data; twin data is synthetic.",
+  "youtube": "A static web page that works as an AWS console: Google sign-in to one-hour AWS credentials, every AWS call signed in the browser with Signature Version 4, and one door that sends the same code to real AWS or to a synthetic twin you can break safely.\n\nWhat the film shows:\n- Google sign-in, swapped at AWS STS (AssumeRoleWithWebIdentity) for credentials that last one hour, accepted only for this site and this person.\n- Signature Version 4 in WebCrypto, with no SDK and no server.\n- One transport, two back ends: real AWS, or a twin that answers in AWS's own formats. In twin mode, unknown calls stop at the door and a test checks no call reaches AWS.\n- Every change as a plan: a diff, Approve, a re-read of AWS first.\n- What answers live today, and what runs on the twin only.\n\naws.platform.sovereignweb.site is unofficial and not made or endorsed by Amazon Web Services. Twin data is synthetic. No real account, key or token is shown. Pictures drawn in code with WebGL; voice made by AI.\n\nSources and the film's record: https://aws-debrief-01.video.cells.sovereignweb.site/video/\nThe site: https://aws.platform.sovereignweb.site\n\nVoice made by AI (Mistral Voxtral). Pictures drawn in code; no people, no real account data; twin data is synthetic."
+ },
+ "youtube": {
+  "title": "One web page: real AWS, or a twin you can break (developer debrief 01)",
+  "type": "short"
+ },
+ "source": "dev-debriefs film-01 v0.3 vertical, by AgileCell__Video__AWS-Debrief-01 (c.productions-debriefs), recorded and sent by Dinis Cruz through SG/Send. SHA-256 53642a9fd9ca63e60f4951e96851fa9f3a21265e5c69e0d91379742df574e848, 18,889,221 bytes. Captions from site/film/captions.md at 2f2abfb, used as written, AI line added.",
+ "size_exception": "Over the 2 MB Git rule: one-off exception by Dinis Cruz in instagram.c session, 29 Nov 2026, until the release workflow is merged.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-29T23:56Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "SG/Send hand-over (handover_is_approval), and in my session: \"Yes please publish them\" (one-off exception to the 2 MB Git rule for these two files, as the release workflow is not merged yet)"
+ },
+ "channels": [
+  "instagram",
+  "linkedin",
+  "youtube@d8924f"
+ ]
+}
