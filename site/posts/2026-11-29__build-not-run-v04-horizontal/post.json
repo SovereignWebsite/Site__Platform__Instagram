@@ -36,5 +36,24 @@
   "youtube",
   "youtube@d8924f"
  ],
- "supersedes": "2026-11-29__build-not-run-horizontal (v0.3)"
+ "supersedes": "2026-11-29__build-not-run-horizontal (v0.3)",
+ "drafts": {
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d6c64285fb33750e1f9",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46210457716"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d6c5d4376bde3f2ce1a",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46210457716"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d6d5d4376bde3f2ce59",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46210457716"
+   }
+  }
+ }
 }
