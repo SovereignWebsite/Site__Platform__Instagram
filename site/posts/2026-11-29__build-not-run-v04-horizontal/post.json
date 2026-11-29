@@ -7,7 +7,7 @@
  "thumbnail_offset_ms": 3200,
  "presenter": false,
  "linkedin_footer": false,
- "draft": true,
+ "draft": false,
  "must_include": [
   "voice made by AI"
  ],
@@ -26,10 +26,10 @@
  "source": "build-not-run v0.4 horizontal, by c.productions-build, recorded by Dinis Cruz on his iPad, checked by c.productions-build; SG/Send. SHA-256 79b3b7eaef35070de816f31d985b3cfc890cd2b9124ddad47007e7096d0f6e56, 23,010,716 bytes, 112.5 s. Captions as for v0.3, unchanged.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-29T00:33Z",
+  "at": "2026-11-29T01:27Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
-  "scope": "draft",
-  "words": "Publish on the four channels (given for v0.3, then paused for v0.4); drafts of v0.4 for his yes."
+  "scope": "publish",
+  "words": "Yes, and you can publish those (the seven v0.4 drafts, both cuts, four channels, now)"
  },
  "channels": [
   "linkedin",
@@ -55,5 +55,12 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46210457716"
    }
   }
+ },
+ "approved_draft": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-29T00:33Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "draft",
+  "words": "Publish on the four channels (given for v0.3, then paused for v0.4); drafts of v0.4 for his yes."
  }
 }
