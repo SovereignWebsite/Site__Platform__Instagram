@@ -35,5 +35,33 @@
   "linkedin",
   "youtube",
   "youtube@d8924f"
- ]
+ ],
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b739e5e276ead9fe7d100",
+    "sent_at": "2026-11-29T00:36:46Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b73a95e276ead9fe7d404",
+    "sent_at": "2026-11-29T00:36:57Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b73b364285fb3374cc3f8",
+    "sent_at": "2026-11-29T00:37:07Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b73b61a50ad40507db05b",
+    "sent_at": "2026-11-29T00:37:10Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46207153174"
+   }
+  }
+ }
 }
