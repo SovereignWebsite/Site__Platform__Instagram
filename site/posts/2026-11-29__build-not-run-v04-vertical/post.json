@@ -68,5 +68,37 @@
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
   "scope": "draft",
   "words": "Publish on the four channels (given for v0.3, then paused for v0.4); drafts of v0.4 for his yes."
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d0ac2c05b6cf4b8bc48",
+    "sent_at": "2026-11-29T01:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
+    "from_draft": true
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d0a1a50ad405081e1eb",
+    "sent_at": "2026-11-29T01:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
+    "from_draft": true
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d0b6deb644351f438b2",
+    "sent_at": "2026-11-29T01:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
+    "from_draft": true
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0b7d0c1a50ad405081e232",
+    "sent_at": "2026-11-29T01:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
+    "from_draft": true
+   }
+  }
  }
 }
