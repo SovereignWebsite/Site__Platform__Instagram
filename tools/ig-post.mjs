@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 // Publish one approved post to Instagram through Buffer's API (developers.buffer.com).
 // Buffer is a Meta partner and publishes through Instagram's official API.
 // Run only by .github/workflows/instagram-post.yml.
@@ -69,13 +70,27 @@ for (const c of todo) {
   for (const m of post.must_include || []) if (!t.includes(m)) fail(`${c} text lacks "${m}"`);
 }
 if (post.youtube && post.youtube.isAiGenerated === false) fail('YouTube posts must keep the AI-content label (isAiGenerated)');
-const media = post.media || [];
+// A video can live as a GitHub release asset instead of a file in the repository (files over 2 MB stay out of Git):
+// post.media_release = { url, sha256, bytes }. The file is fetched and checked against its hash before Buffer sees the URL.
+const rel = post.media_release || null;
+if (rel && !(/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\/download\/[^/]+\/[a-z0-9._-]+\.mp4$/i.test(rel.url || '') && /^[0-9a-f]{64}$/.test(rel.sha256 || ''))) fail('media_release needs a GitHub release download url ending .mp4 and a sha256');
+const media = rel ? [rel.url.split('/').pop()] : (post.media || []);
 if (!media.length) fail('no media');
+let relBuf = null;
+if (rel) {
+  const r = await fetch(rel.url, { redirect: 'follow' });
+  if (!r.ok) fail(`release asset not reachable: ${rel.url} (${r.status})`);
+  relBuf = Buffer.from(await r.arrayBuffer());
+  const h = createHash('sha256').update(relBuf).digest('hex');
+  if (h !== rel.sha256) fail(`release asset hash ${h} does not match ${rel.sha256}`);
+  if (rel.bytes && relBuf.length !== rel.bytes) fail(`release asset is ${relBuf.length} bytes, expected ${rel.bytes}`);
+  console.log(`release asset checked: ${relBuf.length} bytes, sha256 matches`);
+}
 if (kind === 'carousel' && (media.length < 2 || media.length > 10)) fail('a carousel has 2 to 10 items');
 if (kind === 'reel' && (media.length !== 1 || !/\.mp4$/i.test(media[0]))) fail('a reel is one MP4');
 for (const m of media) {
   if (!/^[a-z0-9._-]+\.(jpe?g|mp4)$/i.test(m)) fail(`media must be JPEG or MP4 in the post folder: ${m}`);
-  const s = readFileSync(`site/posts/${id}/${m}`);
+  const s = relBuf || readFileSync(`site/posts/${id}/${m}`);
   // Metadata check: in a JPEG, the whole file; in an MP4, only its 'moov' box (where tags live), never the media data.
   const scope = /\.mp4$/i.test(m) ? moovOf(s) : s;
   for (const k of ['Exif\0', 'http://ns.adobe.com/xap', 'Photoshop 3.0', '\xa9ART', '\xa9nam', '\xa9cmt', '\xa9day']) if (scope.indexOf(Buffer.from(k, 'latin1')) !== -1) fail(`${m} carries metadata (${JSON.stringify(k)}); strip EXIF and authoring fields before upload`);
@@ -94,7 +109,7 @@ const mode = post.due_at ? 'customScheduled' : 'shareNow';
 // Each channel still to send needs its own future time (post.<channel>_due_at) or the shared due_at, or none (now).
 for (const c of todo) { const d = post[`${c}_due_at`] || post.due_at; if (d && !(Date.parse(d) > Date.now())) fail(`${c} time ${d} is not in the future`); }
 
-const urls = media.map(m => `${SITE}/posts/${id}/${m}`);
+const urls = rel ? [rel.url] : media.map(m => `${SITE}/posts/${id}/${m}`);
 console.log(`post ${id}: ${kind}, ${urls.length} item(s), caption ${caption.length} chars, ${mode}${post.due_at ? ' ' + post.due_at : ''}`);
 console.log(`approved by ${a.by} at ${a.at}`);
 for (const u of urls) {
