@@ -29,7 +29,7 @@
   "at": "2026-11-29T00:33Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
   "scope": "publish",
-  "words": "the other one goes ... later today at 1 and 3 (Agile Cells drafts as read back: vertical 13:00, landscape 15:00 UTC)"
+  "words": "the other one goes ... later today at 1 and 3 (Agile Cells drafts as read back: vertical 13:00, landscape 15:00 UTC) | confirmed again after the pause: Okay, you can book those. The Agile cell is fine."
  },
  "channels": [
   "linkedin",
@@ -55,6 +55,5 @@
   "where": "c.productions-cells session (relayed 29 Nov 00:09 UTC)",
   "scope": "draft",
   "words": "Everything looks good, I think, from my side (landscape recording); a good slot on 29 Nov; published only on his yes to the exact drafts."
- },
- "hold": "Held after Dinis asked to pause (29 Nov 00:4x UTC) until he confirms the 15:00 UTC slot."
+ }
 }
