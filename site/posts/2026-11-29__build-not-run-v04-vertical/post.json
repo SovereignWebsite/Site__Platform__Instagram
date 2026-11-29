@@ -76,28 +76,32 @@
     "buffer_post_id": "6b0b7d0ac2c05b6cf4b8bc48",
     "sent_at": "2026-11-29T01:30:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.instagram.com/reel/DgTpnD3Sk2v/"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0b7d0a1a50ad405081e1eb",
     "sent_at": "2026-11-29T01:30:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532616504534683648"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0b7d0b6deb644351f438b2",
     "sent_at": "2026-11-29T01:30:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.youtube.com/shorts/ulYJTCO0D7w"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0b7d0c1a50ad405081e232",
     "sent_at": "2026-11-29T01:30:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46211261342",
-    "from_draft": true
+    "from_draft": true,
+    "url": "https://www.youtube.com/shorts/H-YfQkvPEPY"
    }
   }
  }

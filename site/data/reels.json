@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-29T01:30Z",
+  "updated": "2026-11-29T01:32Z",
   "reels": [
     {
       "id": "2026-11-29__build-not-run-vertical",
@@ -34,8 +34,8 @@
       "state": "sent",
       "published_at": "2026-11-29T01:30:00Z",
       "channels": {
-        "instagram": null,
-        "youtube": null
+        "instagram": "https://www.instagram.com/reel/DgTpnD3Sk2v/",
+        "youtube": "https://www.youtube.com/shorts/ulYJTCO0D7w"
       },
       "sent_to": {
         "instagram": true,
@@ -56,7 +56,7 @@
       "published_at": "2026-11-29T01:30:00Z",
       "channels": {
         "instagram": null,
-        "youtube": null
+        "youtube": "https://www.youtube.com/watch?v=m5v2SAoY-QQ"
       },
       "sent_to": {
         "instagram": false,
