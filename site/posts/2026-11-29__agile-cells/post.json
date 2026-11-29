@@ -7,7 +7,7 @@
  "thumbnail_offset_ms": 6500,
  "presenter": false,
  "linkedin_footer": false,
- "draft": true,
+ "draft": false,
  "must_include": [
   "Voice made by AI"
  ],
@@ -23,14 +23,14 @@
   "title": "Agile Cells: a way to make Agile scale",
   "type": "short"
  },
- "due_at": "2026-11-29T13:08:00Z",
+ "due_at": "2026-11-29T13:00:00Z",
  "source": "Agile Cells v0.6, vertical, by c.productions-cells (Site__Agent__Studio, productions/agile-cells), signed off by Dinis Cruz; recorded by Dinis and sent by SG/Send. File agile-cells-v0.6-720x1280.mp4, SHA-256 7a949bef81d13fe111a5e23d3babc34f4e89c99146c24c76472fd0b3d83e2b64, 29,773,480 bytes, 82.54 s, 59.94 fps. Caption from c.productions-cells, used as written on every channel.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-11-29T00:09Z",
-  "where": "c.productions-cells session (relayed 29 Nov 00:09 UTC)",
-  "scope": "draft",
-  "words": "Amazing, I am signing this off; phase this for a good time tomorrow (29 Nov, daytime). Nothing is published until he says yes to the exact drafts."
+  "at": "2026-11-29T00:33Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "the other one goes ... later today at 1 and 3 (Agile Cells drafts as read back: vertical 13:00, landscape 15:00 UTC)"
  },
  "channels": [
   "instagram",
@@ -55,5 +55,12 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46205279244"
    }
   }
+ },
+ "approved_draft": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-29T00:09Z",
+  "where": "c.productions-cells session (relayed 29 Nov 00:09 UTC)",
+  "scope": "draft",
+  "words": "Amazing, I am signing this off; phase this for a good time tomorrow (29 Nov, daytime). Nothing is published until he says yes to the exact drafts."
  }
 }
