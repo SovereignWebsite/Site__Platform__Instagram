@@ -25,7 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Mask the share code
-        run: echo "::add-mask::${{ inputs.send_code }}"
+        env:
+          SEND_CODE: ${{ inputs.send_code }}
+        run: echo "::add-mask::$SEND_CODE"
       - uses: actions/checkout@v4
         with:
           ref: dev
