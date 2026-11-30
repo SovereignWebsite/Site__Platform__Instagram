@@ -1,7 +1,28 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-29T16:29Z",
+  "updated": "2026-11-30T09:49Z",
   "reels": [
+    {
+      "id": "2026-11-30__how-we-publish",
+      "title": "How we publish: one yes, three platforms",
+      "caption": "How we publish: one yes, three platforms, automatically. This is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint. Every agent works in a lane written in our agent beh",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/video.mp4",
+      "duration_s": 91,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "How we publish (social-posting) v0.4 portrait, by c.productions-social and its cell; recorded and sent by Dinis Cruz through SG/Send (checked by c.productions). File social-posting-v0.4-720x1280.mp4, SHA-256 86e0deda36153d1c7b586a340d177586fab3903aec6f3eb2bb7ccd62d93714f6, 39,567,738 bytes, 91.25 s. Captions from Site__Agent__Studio site/productions/social-posting/posting.json at 3ace7da, used as written.",
+      "sources": null
+    },
     {
       "id": "2026-11-29__build-not-run-vertical",
       "title": "We use AI to write the film, not to be the film",
@@ -84,6 +105,48 @@
         "youtube": true
       },
       "credits": "build-not-run v0.3 horizontal, by c.productions-build (Site__Agent__Studio, productions/build-not-run), signed off by Dinis Cruz and recorded on his iPad; vault 5q2erx8p. SHA-256 edacee049c9681de70205c768d994daa87b87d93104f495be0b1cadc6a7f12eb, 23,977,804 bytes, 112.5 s. Captions from c.productions-build, used as written, with its AI line added.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-29__aws-debrief-vertical",
+      "title": "One web page: real AWS, or a twin you can break (developer debrief 01)",
+      "caption": "One web page. Real AWS, or a twin of AWS you can break safely. Same code. A developer debrief on aws.platform.sovereignweb.site, an unofficial static site (not made or endorsed by Amazon Web Services):",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__aws-debrief-vertical/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__aws-debrief-vertical/video.mp4",
+      "duration_s": 87,
+      "state": "sent",
+      "published_at": "2026-11-30T00:00:23Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": false
+      },
+      "credits": "dev-debriefs film-01 v0.3 vertical, by AgileCell__Video__AWS-Debrief-01 (c.productions-debriefs), recorded and sent by Dinis Cruz through SG/Send. SHA-256 53642a9fd9ca63e60f4951e96851fa9f3a21265e5c69e0d91379742df574e848, 18,889,221 bytes. Captions from site/film/captions.md at 2f2abfb, used as written, AI line added.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-29__aws-debrief-landscape",
+      "title": "One web page: real AWS, or a twin you can break (developer debrief 01)",
+      "caption": "One web page. Real AWS, or a twin of AWS you can break safely. Same code. A developer debrief on aws.platform.sovereignweb.site, an unofficial static site (not made or endorsed by Amazon Web Services):",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__aws-debrief-landscape/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-29__aws-debrief-landscape/video.mp4",
+      "duration_s": 87,
+      "state": "sent",
+      "published_at": "2026-11-30T00:01:46Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "dev-debriefs film-01 v0.3 landscape, by AgileCell__Video__AWS-Debrief-01 (c.productions-debriefs), recorded and sent by Dinis Cruz through SG/Send. SHA-256 7e8f308d301e9c576252f62bdb429f9398117f29bf18e08b2a13e9f0d6e00bdb, 19,609,526 bytes. Captions from site/film/captions.md at 2f2abfb, used as written, AI line added.",
       "sources": null
     },
     {

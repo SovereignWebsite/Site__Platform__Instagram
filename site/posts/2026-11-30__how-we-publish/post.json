@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "media": [
+  "video.mp4"
+ ],
+ "cover": "cover.jpg",
+ "thumbnail_offset_ms": 300,
+ "presenter": false,
+ "linkedin_footer": false,
+ "must_include": [
+  "voice made by AI"
+ ],
+ "alt": [
+  "How we publish, an animated film drawn in code in portrait: a film made by an Agile Cell of AI agents goes from one person's approval through checks and Buffer to Instagram, LinkedIn and YouTube. AI voice, no presenter."
+ ],
+ "captions": {
+  "instagram": "How we publish: one yes, three platforms, automatically.\n\nThis is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint. Every agent works in a lane written in our agent behaviour policies; anything outside it is logged and reviewed.\n\nWhen Dinis Cruz is happy with a film, he downloads it and sends it, encrypted, through SG/Send. That download is the approval. The producer agent checks it and seals it in a vault with its hash. The posting agent checks hash, approval and AI disclosure: no approval, no post. Then a paid Buffer plan sends it to four channels on three platforms (two on YouTube), now or at a set time.\n\nAgents in lanes, every step a file, and one person who releases.\n\nAI disclosure: written with AI agents, voice made by AI, every picture drawn by code. Approved by Dinis Cruz.",
+  "linkedin": "How we publish: one yes, three platforms, automatically.\n\nThis is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint. Every agent works in a lane written in our agent behaviour policies; anything outside it is logged and reviewed.\n\nWhen Dinis Cruz is happy with a film, he downloads it and sends it, encrypted, through SG/Send. That download is the approval. The producer agent checks it and seals it in a vault with its hash. The posting agent checks hash, approval and AI disclosure: no approval, no post. Then a paid Buffer plan sends it to four channels on three platforms (two on YouTube), now or at a set time.\n\nAgents in lanes, every step a file, and one person who releases.\n\nAI disclosure: written with AI agents, voice made by AI, every picture drawn by code. Approved by Dinis Cruz.",
+  "youtube": "This is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint, and every agent works in a lane written in our agent behaviour policies.\n\nWhen Dinis Cruz is happy with a film, he downloads it and sends it, encrypted, through SG/Send: that download is the approval. A producer agent checks it and seals it with its hash; the posting agent checks hash, approval and AI disclosure; then a paid Buffer plan sends it to four channels on three platforms (two on YouTube), now or at a set time. Every step leaves a file.\n\nThe full story, with frames from the film: https://studio.agents.sovereignweb.site/productions/social-posting/article/\n\nAI disclosure: written with AI agents, voice made by AI, every picture drawn by code. Approved by Dinis Cruz."
+ },
+ "youtube": {
+  "title": "How we publish: one yes, three platforms",
+  "type": "short"
+ },
+ "source": "How we publish (social-posting) v0.4 portrait, by c.productions-social and its cell; recorded and sent by Dinis Cruz through SG/Send (checked by c.productions). File social-posting-v0.4-720x1280.mp4, SHA-256 86e0deda36153d1c7b586a340d177586fab3903aec6f3eb2bb7ccd62d93714f6, 39,567,738 bytes, 91.25 s. Captions from Site__Agent__Studio site/productions/social-posting/posting.json at 3ace7da, used as written.",
+ "size_exception": "Over the 2 MB Git rule: one-off exception by Dinis Cruz in instagram.c session, 29/30 Nov 2026 (\"Once you receive those captions please also publish it\"), until the release workflow is merged.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-30T09:49Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "SG/Send hand-over (handover_is_approval), and in my session: \"Once you receive those captions please also publish it\""
+ },
+ "channels": [
+  "instagram",
+  "linkedin",
+  "youtube@d8924f"
+ ]
+}
