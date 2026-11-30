@@ -1,0 +1,22 @@
+{
+ "note": "Facts the posting records alone cannot show. Kept by instagram.c; corrections welcome from c.productions and the cells.",
+ "channels": {
+  "instagram": "Instagram, RiskMandate's agent account (Reels)",
+  "linkedin": "LinkedIn, the Agent RM profile",
+  "youtube": "YouTube 1, the agent channel (Agent (RiskMandate.ai)); unverified, so YouTube limits its daily uploads",
+  "youtube@d8924f": "YouTube 2, Dinis Cruz's channel"
+ },
+ "films": {
+  "2026-11-22__welcome": {"film": "Welcome image", "note": "Reported deleted by Dinis on 23 Nov; Buffer still lists the old send."},
+  "2026-11-28__agile-vertical": {"film": "The story of Agile", "cut": "vertical v0.5", "status": "retired, replaced by v0.6; never posted"},
+  "2026-11-29__build-not-run-vertical": {"film": "We use AI to write the film", "cut": "vertical v0.3", "status": "superseded by v0.4; Dinis may delete"},
+  "2026-11-29__build-not-run-horizontal": {"film": "We use AI to write the film", "cut": "horizontal v0.3", "status": "superseded by v0.4; Dinis may delete"}
+ },
+ "to_record": [
+  {"film": "How we publish (social-posting) v0.4", "cut": "landscape", "status": "not recorded; portrait posted 30 Nov"},
+  {"film": "Signed", "cut": "landscape", "status": "no landscape cut known to me"},
+  {"film": "Whose website is it?", "cut": "landscape", "status": "posted by Dinis on his own YouTube only (not via Buffer)"}
+ ],
+ "waiting_on_hosting": "none: the AWS debrief (both cuts) and How we publish (portrait) were posted from the site under Dinis's one-off exception to the 2 MB rule, 29 and 30 Nov; release assets are the route from the next film.",
+ "not_for_posting": ["newsreel v0.1 and v0.2 (for Dinis only; ask c.newsreel or c.maestro)"]
+}
