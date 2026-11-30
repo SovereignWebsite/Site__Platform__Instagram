@@ -36,12 +36,6 @@
  ],
  "published": {
   "channels": {
-   "linkedin": {
-    "via": "buffer",
-    "buffer_post_id": "6b0df14ea1eb8812cc6c5faa",
-    "sent_at": "2026-11-30T21:57:34Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46521979012"
-   },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0df15ba1eb8812cc6c643d",
@@ -49,5 +43,18 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46521979012"
    }
   }
- }
+ },
+ "failed_sends": [
+  {
+   "channel": "linkedin",
+   "via": "buffer",
+   "buffer_post_id": "6b0df14ea1eb8812cc6c5faa",
+   "sent_at": "2026-11-30T21:57:34Z",
+   "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46521979012",
+   "error": "This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+   "read_at": "2026-11-30T22:10Z"
+  }
+ ],
+ "linkedin_due_at": "2026-12-01T10:00:00Z",
+ "reschedule_note": "LinkedIn limit: rescheduled to the next day under Dinis Cruz's rule in this session (\"for those that you have the limit, just schedule it for tomorrow\")"
 }

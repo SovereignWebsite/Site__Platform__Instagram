@@ -35,5 +35,15 @@
   "instagram",
   "youtube@d8924f"
  ],
- "hold": "Buffer call timed out on 2026-11-30 22:00Z (run 46522391258); check Buffer for a post before any retry, so it is never sent twice"
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0df20134aeba7f3498faf6",
+    "sent_at": "2026-11-30T22:00:33Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46522391258",
+    "note": "created by Buffer although our call timed out; found in Buffer's post list before any retry"
+   }
+  }
+ }
 }
