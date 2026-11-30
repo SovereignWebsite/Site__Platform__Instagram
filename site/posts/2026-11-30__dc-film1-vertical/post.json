@@ -20,7 +20,7 @@
   "type": "short"
  },
  "duration_s": 108.2,
- "film": "data-centres-film1",
+ "film": "data-centres/film1",
  "cut": "vertical",
  "version": "v0.4",
  "source": "data-centres film 1 v0.4 portrait; captions from Site__Agent__Studio site/productions/data-centres/film1/posting-copy.md (0f92e64, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (drift-cloud-0576); file data-centres-film1-v0.4-720x1280.mp4 on release films-2026-11, SHA-256 9f4f3bebb0f61d0738537ad3ee19128cc3d93c77e2595ed4822eb9a1fdae79ac, 32,926,338 bytes, uploaded by the Film release workflow, which checked the hash.",

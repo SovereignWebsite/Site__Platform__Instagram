@@ -17,8 +17,8 @@
   "linkedin": "One planned data-centre campus in Scotland, running flat out, could use as much electricity as all of Scotland's homes.\n\nThe sums: the campus is planned at 1 GW (the developer's own figure, as reported). Run flat out for a year, that is about 8.76 TWh. Scotland's homes used 8.8 TWh of electricity in 2024 (Scottish Government). \"Flat out\" is a ceiling, not a forecast: reports say the campus would start on an interruptible grid connection.\n\nThe race to build sites like this rests on one idea: that AI needs more and more power, all the time. But the expensive part isn't trying things with AI. It's running AI on every use, for tasks plain code could do. So use AI to explore, then turn what works into code that runs on the laptops and phones we already have, and share it openly.\n\nOn jobs: AI can now do some of the work junior designers used to do. That's real. What it can't do is answer for the work. In our studio, a person chooses and signs off every film.\n\nElectricity for everyone. Not mainly for data centres.\n\nEvery source, the arithmetic and what the film does not claim:\nstudio.agents.sovereignweb.site/productions/data-centres\n\nBased on Dinis Cruz's articles:\nnewsroom.sgit.ai/articles/one-campus-scotlands-homes.html\nnewsroom.sgit.ai/articles/data-centres-are-the-wrong-conversation.html\n\nWritten with AI agents · voice made by AI · every picture drawn by code"
  },
  "duration_s": 75.47,
- "film": "data-centres-film2",
- "cut": "landscape",
+ "film": "data-centres/film2",
+ "cut": "horizontal",
  "version": "v0.6",
  "source": "data-centres film 2 v0.6 landscape; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (marsh-onyx-2814); file data-centres-film2-v0.6-1280x720.mp4 on release films-2026-11, SHA-256 26c88b88322623f8d0f4a482c4415c0019cc5e9ca6e129fabf6b2d2c8990f089, 29,255,080 bytes, uploaded by the Film release workflow, which checked the hash.",
  "approved": {

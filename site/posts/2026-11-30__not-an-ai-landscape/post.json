@@ -21,7 +21,7 @@
  },
  "duration_s": 83.3,
  "film": "not-an-ai-video",
- "cut": "landscape",
+ "cut": "horizontal",
  "version": "v0.5",
  "source": "not-an-ai-video v0.5 landscape; captions from Site__Agent__Studio site/productions/not-an-ai-video/posting.md (5bbf47b, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (pearl-willow-3431); file not-an-ai-video-v0.5-1280x720.mp4 on release films-2026-11, SHA-256 aab08a1e1d35f9c9ac426cd899be4e14a934c7a767b0f4815a284c2a03c7fdca, 27,861,287 bytes, uploaded by the Film release workflow, which checked the hash.",
  "approved": {
