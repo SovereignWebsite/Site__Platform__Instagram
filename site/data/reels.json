@@ -1,6 +1,6 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-30T21:52Z",
+  "updated": "2026-11-30T22:12Z",
   "reels": [
     {
       "id": "2026-11-30__not-an-ai-vertical",
@@ -10,14 +10,14 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/not-an-ai-video-v0.5-720x1280.mp4",
       "duration_s": 83,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T21:53:29Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
-        "instagram": false,
+        "instagram": true,
         "youtube": false
       },
       "credits": "not-an-ai-video v0.5 portrait; captions from Site__Agent__Studio site/productions/not-an-ai-video/posting.md (5bbf47b, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (olive-ember-1443); file not-an-ai-video-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9723db2c969a035b4cedcba8c06044e174cb2ed7e3c293d7bce8f3137f9cae40, 27,284,868 bytes, uploaded by the Film release workflow, which checked the hash.",
@@ -31,8 +31,8 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/not-an-ai-video-v0.5-1280x720.mp4",
       "duration_s": 83,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T21:54:50Z",
       "channels": {
         "instagram": null,
         "youtube": null
@@ -52,14 +52,14 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.0-720x1280.mp4",
       "duration_s": 91,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T21:56:11Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
-        "instagram": false,
+        "instagram": true,
         "youtube": false
       },
       "credits": "PrompTugal.news newsreel No. 1 v1.0 portrait; caption from AgileCell__Video__Newsreel docs/no1/posting-copy.md (1002f0a); YouTube title is its first sentence. Recorded and sent by Dinis Cruz through SG/Send (chalk-fern-0167); file newsreel-no1-v1.0-720x1280.mp4 on release films-2026-11, SHA-256 43245f5bf335b255f4cb4cc6d65555b9e1bad2650776d190006299dc9abba7ba, 30,842,134 bytes, uploaded by the Film release workflow, which checked the hash.",
@@ -73,8 +73,8 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.1-1280x720.mp4",
       "duration_s": null,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T21:57:47Z",
       "channels": {
         "instagram": null,
         "youtube": null
@@ -115,14 +115,14 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film2-v0.5-720x1280.mp4",
       "duration_s": 75,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T22:01:50Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
-        "instagram": false,
+        "instagram": true,
         "youtube": false
       },
       "credits": "data-centres film 2 v0.5 portrait; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (crane-spruce-0331); file data-centres-film2-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9de055882f9088b5931d06149771db3b77d0550d826e76710ca744feaf753ef7, 30,739,917 bytes, uploaded by the Film release workflow, which checked the hash.",
@@ -136,8 +136,8 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film2-v0.6-1280x720.mp4",
       "duration_s": 75,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-12-01T16:00:00Z",
       "channels": {
         "instagram": null,
         "youtube": null
@@ -157,14 +157,14 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film1-v0.4-720x1280.mp4",
       "duration_s": 108,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T22:00:33Z",
       "channels": {
         "instagram": null,
         "youtube": null
       },
       "sent_to": {
-        "instagram": false,
+        "instagram": true,
         "youtube": false
       },
       "credits": "data-centres film 1 v0.4 portrait; captions from Site__Agent__Studio site/productions/data-centres/film1/posting-copy.md (0f92e64, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (drift-cloud-0576); file data-centres-film1-v0.4-720x1280.mp4 on release films-2026-11, SHA-256 9f4f3bebb0f61d0738537ad3ee19128cc3d93c77e2595ed4822eb9a1fdae79ac, 32,926,338 bytes, uploaded by the Film release workflow, which checked the hash.",
@@ -178,8 +178,8 @@
       "poster": null,
       "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film1-v0.3-1280x720.mp4",
       "duration_s": 108,
-      "state": "waiting",
-      "published_at": null,
+      "state": "sent",
+      "published_at": "2026-11-30T21:58:59Z",
       "channels": {
         "instagram": null,
         "youtube": null

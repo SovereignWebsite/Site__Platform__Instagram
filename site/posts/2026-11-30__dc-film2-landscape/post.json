@@ -32,7 +32,14 @@
   "linkedin"
  ],
  "published": {
-  "channels": {}
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0df4b5781fd717b299f5e7",
+    "scheduled_for": "2026-12-01T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46524480555"
+   }
+  }
  },
  "failed_sends": [
   {
