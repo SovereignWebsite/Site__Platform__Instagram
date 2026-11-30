@@ -1,0 +1,49 @@
+# Puts one film on a GitHub release so Buffer can fetch it from a stable public URL.
+# Only by hand. Takes the SG/Send share code the owner sent, and the hash the studio gave.
+# The film is fetched, decrypted and its hash checked before anything is uploaded.
+name: Film release
+on:
+  workflow_dispatch:
+    inputs:
+      send_code:
+        description: SG/Send share code of the owner's hand-over
+        required: true
+      sha256:
+        description: SHA-256 the studio gave for the file
+        required: true
+      file:
+        description: File name on the release (name.mp4)
+        required: true
+      tag:
+        description: Release tag
+        default: films-2026-11
+permissions:
+  contents: write
+concurrency: film-release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mask the share code
+        run: echo "::add-mask::${{ inputs.send_code }}"
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch, decrypt and verify
+        env:
+          SEND_CODE: ${{ inputs.send_code }}
+          SHA: ${{ inputs.sha256 }}
+          FILE: ${{ inputs.file }}
+        run: node tools/film-release.mjs "$SHA" "$FILE"
+      - name: Upload to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          FILE: ${{ inputs.file }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target dev --title "Films $TAG" --notes "Studio films, each approved by the owner's SG/Send hand-over. Hashes are in each post's post.json."
+          gh release upload "$TAG" "$FILE"
+          echo "https://github.com/${GITHUB_REPOSITORY}/releases/download/$TAG/$FILE"
