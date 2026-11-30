@@ -34,5 +34,21 @@
  "channels": [
   "instagram",
   "youtube@d8924f"
- ]
+ ],
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b0df059a1eb8812cc6bfbfa",
+    "sent_at": "2026-11-30T21:53:29Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46521289132"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0df065cee9b4d22cff253b",
+    "sent_at": "2026-11-30T21:53:41Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46521289132"
+   }
+  }
+ }
 }

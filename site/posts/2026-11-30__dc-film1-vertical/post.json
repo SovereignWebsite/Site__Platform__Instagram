@@ -34,5 +34,6 @@
  "channels": [
   "instagram",
   "youtube@d8924f"
- ]
+ ],
+ "hold": "Buffer call timed out on 2026-11-30 22:00Z (run 46522391258); check Buffer for a post before any retry, so it is never sent twice"
 }

@@ -56,6 +56,17 @@ try {
     }
   }
 } catch (e) { out.limits_error = String(e).slice(0, 200); }
+// Recent posts per channel (read-only): to find a post Buffer created when our call timed out.
+// Only id, status, times and the first 60 characters of the public caption.
+try {
+  const orgs = (await gql('query { account { organizations { id } } }')).data.account.organizations;
+  out.recent = [];
+  for (const o of orgs) {
+    const r = await gql('query R($i: PostsInput!) { posts(input: $i, first: 40) { edges { node { id status channelId channelService createdAt dueAt sentAt text } } } }', { i: { organizationId: o.id, sort: [{ field: 'createdAt', direction: 'desc' }] } });
+    if (!r.ok) { out.recent_error = r.error.slice(0, 300); continue; }
+    for (const e of r.data.posts.edges) { const n = e.node; out.recent.push({ id: n.id, status: n.status, service: n.channelService, id_end: String(n.channelId).slice(-6), created: n.createdAt, due: n.dueAt, sent: n.sentAt, text: String(n.text || '').slice(0, 60) }); }
+  }
+} catch (e) { out.recent_error = String(e).slice(0, 200); }
 console.log('=== METRICS JSON ===');
 console.log(JSON.stringify(out));
 console.log('=== END ===');
