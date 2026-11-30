@@ -11,9 +11,10 @@ for (const id of readdirSync('site/posts').sort().reverse()) {
   if (!existsSync(f)) continue;
   const p = JSON.parse(readFileSync(f, 'utf8'));
   if (p.kind !== 'reel') continue;
-  const video = existsSync(`site/posts/${id}/video-v2.mp4`) ? 'video-v2.mp4' : p.media[0];
-  let duration = null;
-  try { duration = Math.round(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `site/posts/${id}/${video}`], { encoding: 'utf8' }))); } catch {}
+  const rel = p.media_release && p.media_release.url;
+  const video = rel ? null : existsSync(`site/posts/${id}/video-v2.mp4`) ? 'video-v2.mp4' : p.media[0];
+  let duration = Number.isFinite(p.duration_s) ? Math.round(p.duration_s) : null;
+  if (!rel) try { duration = Math.round(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `site/posts/${id}/${video}`], { encoding: 'utf8' }))); } catch {}
   const slug = pages[id] || id.split('__')[1];
   const pub = p.published || null;
   const ch = pub ? (pub.channels || { instagram: pub }) : {};
@@ -23,7 +24,7 @@ for (const id of readdirSync('site/posts').sort().reverse()) {
     caption: String(p.caption || p.captions.instagram).split('\n\n').slice(0, 2).join(' ').slice(0, 280),
     page: existsSync(`site/reels/${slug}/index.html`) ? `${SITE}/reels/${slug}/` : null,
     poster: existsSync(`site/posts/${id}/cover.jpg`) ? `${SITE}/posts/${id}/cover.jpg` : null,
-    video: `${SITE}/posts/${id}/${video}`,
+    video: rel || `${SITE}/posts/${id}/${video}`,
     duration_s: duration,
     state,
     published_at: pub ? (() => { const x = pub.channels ? (pub.channels.instagram || pub.channels.youtube || Object.values(pub.channels)[0] || {}) : pub; return x.scheduled_for || x.sent_at || null; })() : null,

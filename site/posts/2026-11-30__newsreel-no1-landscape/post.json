@@ -1,0 +1,37 @@
+{
+ "kind": "reel",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.1-1280x720.mp4",
+  "sha256": "0c6daf72dc375dbea85e645260140f28b528093f25fec847ff60d93a995fddc7",
+  "bytes": 33512134
+ },
+ "thumbnail_offset_ms": 600,
+ "presenter": true,
+ "linkedin_footer": false,
+ "must_include": [
+  "voice made by AI"
+ ],
+ "captions": {
+  "linkedin": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal. Portugal's bid for an EU AI gigafactory; a forecast jump in venture capital; the cost that holds firms back from AI; COCUS's engineering hubs in Gaia. Then the weather, from IPMA. Every line has its source on screen. Synthetic presenter; voice made by AI. Sources: PrompTugal.news, IPMA. Powered by RiskMandate, and not independent of it.",
+  "youtube": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal. Portugal's bid for an EU AI gigafactory; a forecast jump in venture capital; the cost that holds firms back from AI; COCUS's engineering hubs in Gaia. Then the weather, from IPMA. Every line has its source on screen. Synthetic presenter; voice made by AI. Sources: PrompTugal.news, IPMA. Powered by RiskMandate, and not independent of it."
+ },
+ "youtube": {
+  "title": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal.",
+  "type": "regularVideo"
+ },
+ "film": "newsreel-no1",
+ "cut": "landscape",
+ "version": "v1.1",
+ "source": "PrompTugal.news newsreel No. 1 v1.1 landscape; caption from AgileCell__Video__Newsreel docs/no1/posting-copy.md (1002f0a); YouTube title is its first sentence. Recorded and sent by Dinis Cruz through SG/Send (cedar-drift-2693); file newsreel-no1-v1.1-1280x720.mp4 on release films-2026-11, SHA-256 0c6daf72dc375dbea85e645260140f28b528093f25fec847ff60d93a995fddc7, 33,512,134 bytes, uploaded by the Film release workflow, which checked the hash.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-30T21:51Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "SG/Send hand-over cedar-drift-2693 (handover_is_approval), and in my session: \"Yes  try it\""
+ },
+ "channels": [
+  "linkedin",
+  "youtube@d8924f"
+ ]
+}

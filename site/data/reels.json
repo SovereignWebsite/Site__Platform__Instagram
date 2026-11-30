@@ -1,14 +1,56 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-30T09:49Z",
+  "updated": "2026-11-30T21:52Z",
   "reels": [
     {
-      "id": "2026-11-30__how-we-publish",
-      "title": "How we publish: one yes, three platforms",
-      "caption": "How we publish: one yes, three platforms, automatically. This is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint. Every agent works in a lane written in our agent beh",
+      "id": "2026-11-30__not-an-ai-vertical",
+      "title": "Not one frame is an AI image",
+      "caption": "You think this was made by AI. Not one frame of it is an AI image. AI wrote the code, the script and the reviews. A tablet drew every frame, the way video games are drawn.",
       "page": null,
-      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/cover.jpg",
-      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/video.mp4",
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/not-an-ai-video-v0.5-720x1280.mp4",
+      "duration_s": 83,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "not-an-ai-video v0.5 portrait; captions from Site__Agent__Studio site/productions/not-an-ai-video/posting.md (5bbf47b, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (olive-ember-1443); file not-an-ai-video-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9723db2c969a035b4cedcba8c06044e174cb2ed7e3c293d7bce8f3137f9cae40, 27,284,868 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__not-an-ai-landscape",
+      "title": "Not one frame is an AI image",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/not-an-ai-video-v0.5-1280x720.mp4",
+      "duration_s": 83,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "not-an-ai-video v0.5 landscape; captions from Site__Agent__Studio site/productions/not-an-ai-video/posting.md (5bbf47b, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (pearl-willow-3431); file not-an-ai-video-v0.5-1280x720.mp4 on release films-2026-11, SHA-256 aab08a1e1d35f9c9ac426cd899be4e14a934c7a767b0f4815a284c2a03c7fdca, 27,861,287 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__newsreel-no1-vertical",
+      "title": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal.",
+      "caption": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal. Portugal's bid for an EU AI gigafactory; a forecast jump in venture capital; the cost that holds firms back from AI; COCUS's engineering hubs in Gaia. Then the weather, from IPMA. Every line has its source on screen",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.0-720x1280.mp4",
       "duration_s": 91,
       "state": "waiting",
       "published_at": null,
@@ -20,7 +62,133 @@
         "instagram": false,
         "youtube": false
       },
+      "credits": "PrompTugal.news newsreel No. 1 v1.0 portrait; caption from AgileCell__Video__Newsreel docs/no1/posting-copy.md (1002f0a); YouTube title is its first sentence. Recorded and sent by Dinis Cruz through SG/Send (chalk-fern-0167); file newsreel-no1-v1.0-720x1280.mp4 on release films-2026-11, SHA-256 43245f5bf335b255f4cb4cc6d65555b9e1bad2650776d190006299dc9abba7ba, 30,842,134 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__newsreel-no1-landscape",
+      "title": "PrompTugal.news newsreel, No. 1: AI and tech news from Portugal.",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/newsreel-no1-v1.1-1280x720.mp4",
+      "duration_s": null,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "PrompTugal.news newsreel No. 1 v1.1 landscape; caption from AgileCell__Video__Newsreel docs/no1/posting-copy.md (1002f0a); YouTube title is its first sentence. Recorded and sent by Dinis Cruz through SG/Send (cedar-drift-2693); file newsreel-no1-v1.1-1280x720.mp4 on release films-2026-11, SHA-256 0c6daf72dc375dbea85e645260140f28b528093f25fec847ff60d93a995fddc7, 33,512,134 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__how-we-publish",
+      "title": "How we publish: one yes, three platforms",
+      "caption": "How we publish: one yes, three platforms, automatically. This is how our films reach Instagram, LinkedIn and YouTube. An Agile Cell, a small team of AI agents with one person thinking across them, makes each film in one sprint. Every agent works in a lane written in our agent beh",
+      "page": null,
+      "poster": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/cover.jpg",
+      "video": "https://instagram.platform.sovereignweb.site/posts/2026-11-30__how-we-publish/video.mp4",
+      "duration_s": 91,
+      "state": "sent",
+      "published_at": "2026-11-30T09:52:53Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": false
+      },
       "credits": "How we publish (social-posting) v0.4 portrait, by c.productions-social and its cell; recorded and sent by Dinis Cruz through SG/Send (checked by c.productions). File social-posting-v0.4-720x1280.mp4, SHA-256 86e0deda36153d1c7b586a340d177586fab3903aec6f3eb2bb7ccd62d93714f6, 39,567,738 bytes, 91.25 s. Captions from Site__Agent__Studio site/productions/social-posting/posting.json at 3ace7da, used as written.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__dc-film2-vertical",
+      "title": "One campus could use Scotland's household electricity",
+      "caption": "One planned data-centre campus in Scotland, running flat out, could use as much electricity as all of Scotland's homes. It doesn't have to be this way. Use AI to explore, then turn what works into plain code that runs on the laptops and phones we already have. Share it, so nobody",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film2-v0.5-720x1280.mp4",
+      "duration_s": 75,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "data-centres film 2 v0.5 portrait; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (crane-spruce-0331); file data-centres-film2-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9de055882f9088b5931d06149771db3b77d0550d826e76710ca744feaf753ef7, 30,739,917 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__dc-film2-landscape",
+      "title": "undefined",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film2-v0.6-1280x720.mp4",
+      "duration_s": 75,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "data-centres film 2 v0.6 landscape; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (marsh-onyx-2814); file data-centres-film2-v0.6-1280x720.mp4 on release films-2026-11, SHA-256 26c88b88322623f8d0f4a482c4415c0019cc5e9ca6e129fabf6b2d2c8990f089, 29,255,080 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__dc-film1-vertical",
+      "title": "The answer isn't a bigger data centre",
+      "caption": "Every time we talk about AI and data centres, it's a sign we're having the wrong conversation. Data centres used about 415 TWh of electricity in 2024 (IEA, as reported). The race assumes AI's answer is more power. AI is for exploring; then turn what works into plain, efficient co",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film1-v0.4-720x1280.mp4",
+      "duration_s": 108,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "data-centres film 1 v0.4 portrait; captions from Site__Agent__Studio site/productions/data-centres/film1/posting-copy.md (0f92e64, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (drift-cloud-0576); file data-centres-film1-v0.4-720x1280.mp4 on release films-2026-11, SHA-256 9f4f3bebb0f61d0738537ad3ee19128cc3d93c77e2595ed4822eb9a1fdae79ac, 32,926,338 bytes, uploaded by the Film release workflow, which checked the hash.",
+      "sources": null
+    },
+    {
+      "id": "2026-11-30__dc-film1-landscape",
+      "title": "The answer isn't a bigger data centre",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film1-v0.3-1280x720.mp4",
+      "duration_s": 108,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "data-centres film 1 v0.3 landscape; captions from Site__Agent__Studio site/productions/data-centres/film1/posting-copy.md (0f92e64, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (brook-maple-5214); file data-centres-film1-v0.3-1280x720.mp4 on release films-2026-11, SHA-256 35f7a922188ec7279bda7f6d86933f05229fe3a93c04d009ebddec5cf0656b93, 34,194,504 bytes, uploaded by the Film release workflow, which checked the hash.",
       "sources": null
     },
     {

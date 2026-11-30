@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-11/data-centres-film1-v0.3-1280x720.mp4",
+  "sha256": "35f7a922188ec7279bda7f6d86933f05229fe3a93c04d009ebddec5cf0656b93",
+  "bytes": 34194504
+ },
+ "thumbnail_offset_ms": 600,
+ "presenter": false,
+ "linkedin_footer": false,
+ "must_include": [
+  "voice made by AI",
+  "as reported"
+ ],
+ "captions": {
+  "linkedin": "Every time we talk about AI and data centres, it's a sign we're having the wrong conversation.\n\nThe race assumes AI's answer is more power. Data centres used about 415 TWh of electricity in 2024, and could reach about 945 TWh by 2030 (IEA, as reported).\n\nAI is for exploring. The waste is keeping the rough version as the product and running it for every user, every day. Turn what works into plain, efficient code. Share it: open source means it's built once, and used everywhere.\n\nThis film is an example. AI agents wrote the script and the code, once; a device drew every frame, and no model runs when it plays. The AI's own energy isn't measured yet; we'll say so until it is.\n\nSo the question isn't \"how much power do we need?\" It's \"does this need a model at all?\"\n\nEvery source, and what the film does not claim:\nstudio.agents.sovereignweb.site/productions/data-centres\n\nBased on Dinis Cruz's article \"Data centres are the wrong conversation\":\nnewsroom.sgit.ai/articles/data-centres-are-the-wrong-conversation.html\n\nWritten with AI agents · voice made by AI · every picture drawn by code",
+  "youtube": "Every time we talk about AI and data centres, it's a sign we're having the wrong conversation. The race assumes AI's answer is more power. A better path: explore with AI, then turn what works into plain, efficient code, share it, and run it on the computers we already have. So the question isn't \"how much power do we need?\" It's \"does this need a model at all?\"\n\nIn the film:\n- Data centres used about 415 TWh of electricity in 2024, about 1.5% of the world's electricity, and could reach about 945 TWh by 2030 in the IEA's base case (IEA, Energy and AI, 2025, as reported).\n- In 2024 the US used about 45% of data-centre electricity, Europe about 15% (IEA, as reported).\n- Scotland's Parliament voted on 16 September 2026 to pause decisions on hyperscale data centres until there is guidance; Dublin limited new data-centre grid connections from 2022 to 2025.\n- Explorers, villagers and town planners: Simon Wardley's terms.\n- This studio's films: 8 productions and 45 versions, all drawn on a device (counted in the studio's repository on 30 November 2026). The AI's own energy for making them is not measured yet.\n\nSources, the arithmetic and what the film does not claim: https://studio.agents.sovereignweb.site/productions/data-centres\n\nBased on Dinis Cruz's article \"Data centres are the wrong conversation\": https://newsroom.sgit.ai/articles/data-centres-are-the-wrong-conversation.html\n\nWritten with AI agents · voice made by AI · every picture drawn by code."
+ },
+ "youtube": {
+  "title": "The answer isn't a bigger data centre",
+  "type": "regularVideo"
+ },
+ "duration_s": 108.18,
+ "film": "data-centres-film1",
+ "cut": "landscape",
+ "version": "v0.3",
+ "source": "data-centres film 1 v0.3 landscape; captions from Site__Agent__Studio site/productions/data-centres/film1/posting-copy.md (0f92e64, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (brook-maple-5214); file data-centres-film1-v0.3-1280x720.mp4 on release films-2026-11, SHA-256 35f7a922188ec7279bda7f6d86933f05229fe3a93c04d009ebddec5cf0656b93, 34,194,504 bytes, uploaded by the Film release workflow, which checked the hash.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-11-30T21:51Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
+  "scope": "publish",
+  "words": "SG/Send hand-over brook-maple-5214 (handover_is_approval), and in my session: \"Yes  try it\""
+ },
+ "channels": [
+  "linkedin",
+  "youtube@d8924f"
+ ]
+}
