@@ -20,5 +20,5 @@ for (const id of readdirSync('site/posts').sort()) {
   const src = String(p.source || '');
   posts.push({ id, film: p.film || null, cut: p.cut || (p.kind === 'reel' ? 'vertical' : null), version: p.version || null, kind: p.kind, title: (p.youtube && p.youtube.title) || String(p.caption || (p.captions && p.captions.instagram) || '').split('\n')[0].slice(0, 100), sha256: (src.match(/[0-9a-f]{64}/g) || []), captions: 'site/posts/' + id + '/post.json (captions, caption)', previous_sends: (p.previous_sends || []).length, ...(extra.films[id] || {}), channels: rows });
 }
-writeFileSync('site/data/ledger.json', JSON.stringify({ about: 'Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.', read_at: m.read_at, channels: extra.channels, posts, to_record: extra.to_record, waiting_on_hosting: extra.waiting_on_hosting, not_for_posting: extra.not_for_posting }, null, 1) + '\n');
+writeFileSync('site/data/ledger.json', JSON.stringify({ about: 'Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.', read_at: m.read_at, channels: extra.channels, posts, to_record: extra.to_record, to_record_note: extra.to_record_note, waiting_on_hosting: extra.waiting_on_hosting, not_for_posting: extra.not_for_posting }, null, 1) + '\n');
 console.log(`ledger: ${posts.length} posts`);
