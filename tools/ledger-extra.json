@@ -105,8 +105,8 @@
  "waiting_on_hosting": "none: since 30 Nov 21:41Z films go on release films-2026-11 through .github/workflows/film-release.yml (Dinis Cruz's yes in instagram.c session); all eight films received by then are posted or booked.",
  "not_for_posting": [
   "newsreel v0.1 and v0.2 (for Dinis only)",
-  "newsreel No. 1 portrait robin-creek-5783 (replaced by v1.0, chalk-fern-0167)",
-  "data-centres film 2 v0.3 portrait ocean-pine-5378 (superseded by v0.5)",
+  "newsreel No. 1 portrait (replaced by v1.0)",
+  "data-centres film 2 v0.3 portrait (superseded by v0.5)",
   "agile-history v0.5 vertical (retired, replaced by v0.6)"
  ],
  "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id (film: null).",

@@ -20,13 +20,13 @@
  "film": "data-centres/film2",
  "cut": "horizontal",
  "version": "v0.6",
- "source": "data-centres film 2 v0.6 landscape; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (marsh-onyx-2814); file data-centres-film2-v0.6-1280x720.mp4 on release films-2026-11, SHA-256 26c88b88322623f8d0f4a482c4415c0019cc5e9ca6e129fabf6b2d2c8990f089, 29,255,080 bytes, uploaded by the Film release workflow, which checked the hash.",
+ "source": "data-centres film 2 v0.6 landscape; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send; file data-centres-film2-v0.6-1280x720.mp4 on release films-2026-11, SHA-256 26c88b88322623f8d0f4a482c4415c0019cc5e9ca6e129fabf6b2d2c8990f089, 29,255,080 bytes, uploaded by the Film release workflow, which checked the hash.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-11-30T21:51Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
   "scope": "publish",
-  "words": "SG/Send hand-over marsh-onyx-2814 (handover_is_approval), and in my session: \"Yes  try it\""
+  "words": "SG/Send hand-over (handover_is_approval), and in my session: \"Yes  try it\""
  },
  "channels": [
   "linkedin"

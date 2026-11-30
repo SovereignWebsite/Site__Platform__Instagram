@@ -24,13 +24,13 @@
  "film": "data-centres/film2",
  "cut": "vertical",
  "version": "v0.5",
- "source": "data-centres film 2 v0.5 portrait; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send (crane-spruce-0331); file data-centres-film2-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9de055882f9088b5931d06149771db3b77d0550d826e76710ca744feaf753ef7, 30,739,917 bytes, uploaded by the Film release workflow, which checked the hash.",
+ "source": "data-centres film 2 v0.5 portrait; captions from Site__Agent__Studio site/productions/data-centres/film2/posting-copy.md (375bc51, unchanged at 70bcbe6). Recorded and sent by Dinis Cruz through SG/Send; file data-centres-film2-v0.5-720x1280.mp4 on release films-2026-11, SHA-256 9de055882f9088b5931d06149771db3b77d0550d826e76710ca744feaf753ef7, 30,739,917 bytes, uploaded by the Film release workflow, which checked the hash.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-11-30T21:51Z",
   "where": "https://claude.ai/code/session_01Kw9UwBf2gRkufCCnZs335u",
   "scope": "publish",
-  "words": "SG/Send hand-over crane-spruce-0331 (handover_is_approval), and in my session: \"Yes  try it\""
+  "words": "SG/Send hand-over (handover_is_approval), and in my session: \"Yes  try it\""
  },
  "channels": [
   "instagram",
