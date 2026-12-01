@@ -424,7 +424,7 @@
   },
   {
    "id": "2026-11-24__web-summit-galaxy",
-   "film": "web-summit-galaxy",
+   "film": "web-summit-galaxy-reel",
    "cut": "vertical",
    "version": null,
    "kind": "reel",
@@ -433,6 +433,7 @@
    "captions": "site/posts/2026-11-24__web-summit-galaxy/post.json (captions, caption)",
    "previous_sends": 0,
    "state": "current",
+   "note": "studio.c's Reel of 24 Nov (presenter Rowan, approved by Dinis 24 Nov 10:47Z). Related to, not the same film as, the Studio production web-summit-galaxy ('A galaxy of agents', a WebGL scene briefed 27 Nov; status review, not published as at 1 Dec). Corrected by b.social at studio.b's evidence.",
    "channels": [
     {
      "channel": "instagram",

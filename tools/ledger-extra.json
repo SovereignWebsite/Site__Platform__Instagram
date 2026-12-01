@@ -126,7 +126,8 @@
    "film": "update-1845"
   },
   "2026-11-24__web-summit-galaxy": {
-   "film": "web-summit-galaxy"
+   "film": "web-summit-galaxy-reel",
+   "note": "studio.c's Reel of 24 Nov (presenter Rowan, approved by Dinis 24 Nov 10:47Z). Related to, not the same film as, the Studio production web-summit-galaxy ('A galaxy of agents', a WebGL scene briefed 27 Nov; status review, not published as at 1 Dec). Corrected by b.social at studio.b's evidence."
   },
   "2026-11-24__why-websites": {
    "film": "why-websites"
@@ -146,6 +147,6 @@
   "data-centres film 2 v0.3 portrait (superseded by v0.5)",
   "agile-history v0.5 vertical (retired, replaced by v0.6)"
  ],
- "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id, so their film is the post's own name (the part of the id after the date), not a production. If the studio names any of them differently, change it here. State is one of current, retired, superseded, deleted (default current). A 'skipped' channel entry marks a deliberate gap with its reason; a standing channel with no entry is an unmarked gap. Changed by b.social, 1 Dec 2026, at Dinis's word (conductor.b brief 2026-12-01__published-page).",
+ "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id, so their film is the post's own name (the part of the id after the date, with '-reel' where it would collide with a Studio production), not a production. If the studio names any of them differently, change it here. State is one of current, retired, superseded, deleted (default current). A 'skipped' channel entry marks a deliberate gap with its reason; a standing channel with no entry is an unmarked gap. Changed by b.social, 1 Dec 2026, at Dinis's word (conductor.b brief 2026-12-01__published-page).",
  "to_record_note": "Only what instagram.c knows from hand-overs received. c.productions holds the recording plan; Signed and Whose website is it? landscape are left off because no landscape cut is known to be planned."
 }
