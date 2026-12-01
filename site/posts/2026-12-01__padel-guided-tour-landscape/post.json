@@ -33,5 +33,27 @@
  "youtube": {
   "title": "A guided tour of padel in six short lessons (Padel Studio)",
   "type": "regularVideo"
+ },
+ "drafts": {
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b0f4722a547c92df8192229",
+    "saved_at": "2026-12-01T22:17Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46757796922"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b0f47235cc14d2c869fa175",
+    "saved_at": "2026-12-01T22:17Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46757796922"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b0f4724a547c92df81923b0",
+    "saved_at": "2026-12-01T22:17Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46757796922"
+   }
+  }
  }
 }
