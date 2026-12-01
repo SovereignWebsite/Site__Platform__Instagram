@@ -1,0 +1,37 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 600,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 156.2,
+ "film": "padel-studio/lesson-tour",
+ "version": "v0.5",
+ "draft": true,
+ "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d). The MP4s are b.padel.studio's own recordings of that version (not re-encodes of Dinis's WebMs), chosen as the media by Dinis about 20:50Z; shared through SG/Send and put on the release by film-release.yml with their hashes checked. Caption text from b.padel.studio, adapted by b.social. Voice: ElevenLabs stock voice 'Alice'. 'Voice made by AI' is on screen top right for the whole film.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-01T21:55Z",
+  "where": "https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg",
+  "scope": "draft",
+  "words": "Relayed, not typed in this session. Dinis, in b.padel.studio's session (19:55Z, approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json): \"yes approved, draft the caption, b.social's usual channels\". Dinis, in conductor.b's session (about 21:55Z): \"account c is currently not operational, so we send it from here\". Drafts only: his yes to publish the exact version is still to come."
+ },
+ "cut": "vertical",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/padel-guided-tour-v0.5-portrait.mp4",
+  "sha256": "261c196aaf4c5d652e48c8f6cdb13ec857d3318f3dab9a93ab2a002ab49f1b51",
+  "bytes": 12012042
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+  "youtube": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching"
+ },
+ "youtube": {
+  "title": "A guided tour of padel in six short lessons (Padel Studio)",
+  "type": "short"
+ }
+}
