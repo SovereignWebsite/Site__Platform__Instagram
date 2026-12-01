@@ -6,9 +6,24 @@ const extra = JSON.parse(readFileSync('tools/ledger-extra.json', 'utf8'));
 const live = {};
 for (const p of m.posts || []) if (!p.channel.endsWith('(draft)')) live[`${p.id}|${p.channel}`] = p;
 const posts = [];
+// A fixed state for every post: current, retired, superseded or deleted (set per post in tools/ledger-extra.json; default current).
+const STATES = ['current', 'retired', 'superseded', 'deleted'];
+// A deliberate gap: a standing channel with no send, where a written rule explains why. Anything else stays an unmarked gap.
+// Rules (each cites its source): ig-post.mjs (YouTube takes a Reel only); instagram.c's guide of 1 Dec 2026 (portrait films go to
+// Instagram and YouTube Shorts; LinkedIn takes landscape only); tools/channels.json (YouTube 2 was added to Buffer on 28 Nov).
+const skippedFor = (id, p, have) => Object.keys(extra.channels).filter((c) => !have.includes(c)).map((c) => {
+  const svc = c.split('@')[0]; const cut = p.cut || (p.kind === 'reel' ? 'vertical' : null);
+  let reason = null;
+  if (svc === 'youtube' && p.kind !== 'reel') reason = 'YouTube takes a Reel (one MP4) only (tools/ig-post.mjs)';
+  else if (c === 'youtube@d8924f' && id.slice(0, 10) < '2026-11-28') reason = 'This YouTube channel was added to Buffer on 28 Nov 2026 (tools/channels.json), after this post';
+  else if (c === 'instagram' && cut === 'horizontal') reason = 'Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)';
+  else if (c === 'linkedin' && cut === 'vertical') reason = 'LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)';
+  return reason ? { channel: c, status: 'skipped', url: null, at: null, reason } : null;
+}).filter(Boolean);
 for (const id of readdirSync('site/posts').sort()) {
   const f = `site/posts/${id}/post.json`; if (!existsSync(f)) continue;
   const p = JSON.parse(readFileSync(f, 'utf8'));
+  if (p.draft === true && !p.published && !extra.films[id]) { console.log(`not in the ledger yet (drafts only): ${id}`); continue; }
   const chans = [...new Set([...(p.channels || ['instagram']), ...Object.keys((p.published && p.published.channels) || {})])];
   const rows = chans.map((c) => {
     const rec = ((p.published && p.published.channels) || {})[c] || null;
@@ -18,7 +33,8 @@ for (const id of readdirSync('site/posts').sort()) {
     return { channel: c, status, url: (b && b.link) || (rec && rec.url) || null, at: (b && b.sent_at) || (rec && (rec.sent_at || rec.scheduled_for)) || null, reason: b && b.publish_error ? b.publish_error.message : null };
   });
   const src = String(p.source || '');
-  posts.push({ id, film: p.film || null, cut: p.cut || (p.kind === 'reel' ? 'vertical' : null), version: p.version || null, kind: p.kind, title: (p.youtube && p.youtube.title) || String(p.caption || (p.captions && p.captions.instagram) || '').split('\n')[0].slice(0, 100), sha256: (src.match(/[0-9a-f]{64}/g) || []), captions: 'site/posts/' + id + '/post.json (captions, caption)', previous_sends: (p.previous_sends || []).length, ...(extra.films[id] || {}), channels: rows });
+  posts.push({ id, film: p.film || null, cut: p.cut || (p.kind === 'reel' ? 'vertical' : null), version: p.version || null, kind: p.kind, title: (p.youtube && p.youtube.title) || String(p.caption || (p.captions && p.captions.instagram) || '').split('\n')[0].slice(0, 100), sha256: (src.match(/[0-9a-f]{64}/g) || []), captions: 'site/posts/' + id + '/post.json (captions, caption)', previous_sends: (p.previous_sends || []).length, state: 'current', ...(extra.films[id] || {}), channels: [...rows, ...skippedFor(id, p, chans)] });
+  if (!STATES.includes(posts[posts.length - 1].state)) throw new Error(`state of ${id} must be one of ${STATES.join(', ')}`);
 }
 // SG/Send share ids (word-word-1234) are decryption keys: never publish one.
 const SHARE_ID = /\b[a-z]{3,8}-[a-z]{3,8}-\d{4}\b/;

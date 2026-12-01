@@ -9,25 +9,29 @@
  "films": {
   "2026-11-22__welcome": {
    "film": "Welcome image",
-   "note": "Reported deleted by Dinis on 23 Nov; Buffer still lists the old send."
+   "note": "Reported deleted by Dinis on 23 Nov; Buffer still lists the old send.",
+   "state": "deleted"
   },
   "2026-11-28__agile-vertical": {
    "film": "agile-history",
    "cut": "vertical",
    "status": "retired, replaced by v0.6; never posted",
-   "version": "v0.5-vertical"
+   "version": "v0.5-vertical",
+   "state": "retired"
   },
   "2026-11-29__build-not-run-vertical": {
    "film": "build-not-run",
    "cut": "vertical",
    "status": "superseded by v0.4; Dinis may delete",
-   "version": "v0.3"
+   "version": "v0.3",
+   "state": "superseded"
   },
   "2026-11-29__build-not-run-horizontal": {
    "film": "build-not-run",
    "cut": "horizontal",
    "status": "superseded by v0.4; Dinis may delete",
-   "version": "v0.3"
+   "version": "v0.3",
+   "state": "superseded"
   },
   "2026-11-27__whose-website": {
    "film": "sovereign-story (cl-6.studio deck)",
@@ -93,6 +97,39 @@
    "film": "social-posting",
    "cut": "vertical",
    "version": "v0.4"
+  },
+  "2026-11-22__team-intro": {
+   "film": "team-intro"
+  },
+  "2026-11-22__welcome-reel": {
+   "film": "welcome-reel"
+  },
+  "2026-11-23__behaviour-policies": {
+   "film": "behaviour-policies"
+  },
+  "2026-11-23__intro-riskmandate": {
+   "film": "intro-riskmandate"
+  },
+  "2026-11-23__update-0200": {
+   "film": "update-0200"
+  },
+  "2026-11-23__update-0645": {
+   "film": "update-0645"
+  },
+  "2026-11-23__update-1045": {
+   "film": "update-1045"
+  },
+  "2026-11-23__update-2245": {
+   "film": "update-2245"
+  },
+  "2026-11-24__update-1845": {
+   "film": "update-1845"
+  },
+  "2026-11-24__web-summit-galaxy": {
+   "film": "web-summit-galaxy"
+  },
+  "2026-11-24__why-websites": {
+   "film": "why-websites"
   }
  },
  "to_record": [
@@ -109,6 +146,6 @@
   "data-centres film 2 v0.3 portrait (superseded by v0.5)",
   "agile-history v0.5 vertical (retired, replaced by v0.6)"
  ],
- "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id (film: null).",
+ "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id, so their film is the post's own name (the part of the id after the date), not a production. If the studio names any of them differently, change it here. State is one of current, retired, superseded, deleted (default current). A 'skipped' channel entry marks a deliberate gap with its reason; a standing channel with no entry is an unmarked gap. Changed by b.social, 1 Dec 2026, at Dinis's word (conductor.b brief 2026-12-01__published-page).",
  "to_record_note": "Only what instagram.c knows from hand-overs received. c.productions holds the recording plan; Signed and Whose website is it? landscape are left off because no landscape cut is known to be planned."
 }
