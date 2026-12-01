@@ -1,0 +1,257 @@
+{
+ "about": "Gaps in the publishing ledger that no written rule explains: a post with no entry for a standing channel. Each has reason null. Whoever knows why it was left out (or that it is a mistake to fix) fills the reason here; b.social then turns a deliberate one into a 'skipped' entry (tools/ledger-extra.json) and a mistake into a send. Nothing here is guessed. Rule-explained gaps are already 'skipped' in site/data/ledger.json.",
+ "made_by": "b.social@SovereignWebsite.dinis, 1 Dec 2026, from site/data/ledger.json at commit 7d66ae1",
+ "count": 25,
+ "gaps": [
+  {
+   "post": "2026-11-22__welcome",
+   "channel": "linkedin",
+   "kind": "image",
+   "cut": null,
+   "version": null,
+   "film": "Welcome image",
+   "state": "deleted",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__agile-horizontal",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.5",
+   "film": "agile-history",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__agile-horizontal",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.5",
+   "film": "agile-history",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__agile-vertical",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.5-vertical",
+   "film": "agile-history",
+   "state": "retired",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__agile-vertical-v06",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.6-vertical",
+   "film": "agile-history",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__session-refresh-landscape",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.8",
+   "film": "session-refresh",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-28__session-refresh-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.8",
+   "film": "session-refresh",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__agile-cells",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.6",
+   "film": "agile-cells",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__agile-cells-landscape",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.6",
+   "film": "agile-cells",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__agile-cells-landscape",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.6",
+   "film": "agile-cells",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__aws-debrief-landscape",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.3",
+   "film": "dev-debriefs/film-01",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__aws-debrief-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.3",
+   "film": "dev-debriefs/film-01",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__aws-debrief-vertical",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.3",
+   "film": "dev-debriefs/film-01",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__build-not-run-horizontal",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.3",
+   "film": "build-not-run",
+   "state": "superseded",
+   "reason": null
+  },
+  {
+   "post": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "instagram",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.4",
+   "film": "build-not-run",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__dc-film1-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.3",
+   "film": "data-centres/film1",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__dc-film1-vertical",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.4",
+   "film": "data-centres/film1",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__dc-film2-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.6",
+   "film": "data-centres/film2",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__dc-film2-landscape",
+   "channel": "youtube@d8924f",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.6",
+   "film": "data-centres/film2",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__dc-film2-vertical",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.5",
+   "film": "data-centres/film2",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__how-we-publish",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.4",
+   "film": "social-posting",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__newsreel-no1-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v1.1",
+   "film": "newsreel",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__newsreel-no1-vertical",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v1.0",
+   "film": "newsreel",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__not-an-ai-landscape",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "horizontal",
+   "version": "v0.5",
+   "film": "not-an-ai-video",
+   "state": "current",
+   "reason": null
+  },
+  {
+   "post": "2026-11-30__not-an-ai-vertical",
+   "channel": "youtube",
+   "kind": "reel",
+   "cut": "vertical",
+   "version": "v0.5",
+   "film": "not-an-ai-video",
+   "state": "current",
+   "reason": null
+  }
+ ]
+}
