@@ -1,0 +1,31 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 600,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 87.83,
+ "film": "promptugal-showreel",
+ "version": "vertical-v1",
+ "draft": false,
+ "cut": "vertical",
+ "source": "PrompTugal.news showreel, vertical 9:16 master (b.showreel, AgileCell__Video__PrompTugal-Showreel). 1080x1920, 30 fps, H.264 + AAC, 87.83 s, -14.5 LUFS, metadata stripped, English subtitles burned in, label 'Presenters and voices made by AI' on screen. Delivered by SG/Send transfer sealed to b.social (not signed), put on the release by film-release.yml with its hash checked (run 46892453030). Release file sha256 48f4599d255a44a4b995db71013371079f0c0d545ea6c61dddd4e71160e21868. Caption from b.showreel, same text as the landscape showreel posted earlier today with the presenter and voice wording adjusted for the tool's checks. Music: Branco de Alentejo, made with Suno; licence, Dinis (2 Dec): \"yes, we have the license is given to us ... So that's fine. We already published it.\"",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T13:33Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"you should be receiving the promptugal reel , can you publish that first (now)\". The reel is the vertical showreel cut that Dinis approved in b.showreel's session (\"render the vertical master for instagram, that one is perfect\"). Channel: Instagram only (b.showreel: a YouTube Short only if Dinis says yes to YouTube; not LinkedIn)."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-vertical-v1.mp4",
+  "sha256": "48f4599d255a44a4b995db71013371079f0c0d545ea6c61dddd4e71160e21868",
+  "bytes": 90425402
+ },
+ "channels": [
+  "instagram"
+ ],
+ "captions": {
+  "instagram": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI"
+ },
+ "status": "Sending now on Dinis's typed word (see approved)."
+}
