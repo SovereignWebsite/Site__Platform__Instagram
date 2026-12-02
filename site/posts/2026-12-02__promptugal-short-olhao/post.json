@@ -6,15 +6,15 @@
  "duration_s": 17.1,
  "film": "PrompTugal.news Shorts: the Ria Formosa, Olhão",
  "version": "v1",
- "draft": false,
+ "draft": true,
  "cut": "vertical",
  "source": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/olhao-the-ai-path-runs-through-the-fish-farm.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891756947). Release file sha256 90451b61e2b87d07c65bead0703c6cb09ec5908e689610b62502db068a1bf296. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-02T13:47Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
-  "scope": "publish",
-  "words": "Typed in b.social's session: \"perfect, and can you schedule the shots for 2, 3 and 4 pm\" (2 Dec 2026, Lisbon time = UTC: 14:00, 15:00, 16:00), for the three approved Shorts in the order AWS, Alcoutim, Olhao. Exact captions, titles and channels (Instagram, YouTube agent channel, YouTube youtube@d8924f) were shown to him in this session. Earlier, relayed by b.showreel.shorts:  (about 13:20 UTC, in its session): \"'The shellfish harvester on the Ria Formosa:' is also great\""
+  "scope": "draft",
+  "words": "Typed in b.social's session: \"perfect, and can you schedule the shots for 2, 3 and 4 pm\" (2 Dec 2026, Lisbon time = UTC: 14:00, 15:00, 16:00), for the three approved Shorts in the order AWS, Alcoutim, Olhao. Exact captions, titles and channels (Instagram, YouTube agent channel, YouTube youtube@d8924f) were shown to him in this session. Earlier, relayed by b.showreel.shorts:  (about 13:20 UTC, in its session): \"'The shellfish harvester on the Ria Formosa:' is also great\" PAUSED 2026-12-02T15:09Z: Dinis saw the live Reels on Instagram (grid cover crops the top and bottom, the full-screen view crops the sides and the word captions collide with Instagram's username and caption area) and wrote: \"Let's reissue these (and the next ones) with the fix\". The Buffer posts are returned to drafts until re-rendered files with safe zones arrive."
  },
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-olhao-v1.mp4",
@@ -34,28 +34,25 @@
   "title": "Olhão's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
   "type": "short"
  },
- "due_at": "2026-12-02T16:00:00Z",
- "status": "SCHEDULED in Buffer for 2026-12-02T16:00:00Z on Dinis's yes (see approved).",
- "published": {
+ "status": "PAUSED as Buffer drafts (layout fix needed); not scheduled.",
+ "drafts": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b102217f4880db4f6213291",
-    "scheduled_for": "2026-12-02T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46895623013"
+    "saved_at": "2026-12-02T15:09Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b10221803f7dad14f0e019b",
-    "scheduled_for": "2026-12-02T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46895623013"
+    "saved_at": "2026-12-02T15:09Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b10221903f7dad14f0e01dd",
-    "scheduled_for": "2026-12-02T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46895623013"
+    "saved_at": "2026-12-02T15:09Z"
    }
   }
- }
+ },
+ "redraft": true
 }
