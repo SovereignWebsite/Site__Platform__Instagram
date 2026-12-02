@@ -14,7 +14,7 @@
   "at": "2026-12-02T15:40Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: 2026-12-02T17:00:00Z. LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T16:30:00Z."
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: 2026-12-02T17:00:00Z. LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T16:30:00Z. LATEST (typed, same session): \"for the videos that we don't have an landscape version (like the shorts), please also post them on LinkedIn\": LinkedIn added at the same time as the other channels (LinkedIn's own help page allows video aspect ratios from 1:2.4 to 2.4:1, so 9:16 is inside it). The Instagram and YouTube posts of this Short already went out on their schedule, so LinkedIn is sent now."
  },
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-cash-machine-v3.mp4",
@@ -23,18 +23,19 @@
  },
  "channels": [
   "instagram",
+  "linkedin",
   "youtube",
   "youtube@d8924f"
  ],
  "captions": {
   "instagram": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #NewsShorts #AI",
-  "youtube": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #NewsShorts #AI"
+  "youtube": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #NewsShorts #AI",
+  "linkedin": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #NewsShorts #AI"
  },
  "youtube": {
   "title": "The 13.6% cash machine, and grandma's advice | PrompTugal.news Shorts",
   "type": "short"
  },
- "due_at": "2026-12-02T16:30:00Z",
  "status": "SCHEDULED in Buffer for 2026-12-02T16:30:00Z on Dinis's yes (see approved).",
  "published": {
   "channels": {
