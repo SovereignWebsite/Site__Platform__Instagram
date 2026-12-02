@@ -6,14 +6,14 @@
  "duration_s": 156.2,
  "film": "padel-studio/lesson-tour",
  "version": "v0.5",
- "draft": true,
+ "draft": false,
  "source": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d). The MP4s are b.padel.studio's own recordings of that version (not re-encodes of Dinis's WebMs), chosen as the media by Dinis about 20:50Z; shared through SG/Send and put on the release by film-release.yml with their hashes checked. Caption text from b.padel.studio, adapted by b.social. Voice: ElevenLabs stock voice 'Alice'. 'Voice made by AI' is on screen top right for the whole film.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-01T21:55Z",
-  "where": "https://claude.ai/code/session_01Kw9UwBrWEfUnBbb4gCS9cg",
-  "scope": "draft",
-  "words": "Relayed, not typed in this session. Dinis, in b.padel.studio's session (19:55Z, approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json): \"yes approved, draft the caption, b.social's usual channels\". Dinis, in conductor.b's session (about 21:55Z): \"account c is currently not operational, so we send it from here\". Drafts only: his yes to publish the exact version is still to come."
+  "at": "2026-12-02T03:46Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"yes publish the padel drafts now\" (to publish all six Buffer drafts of the padel guided tour v0.5, now). Earlier, relayed: Dinis, in b.padel.studio's session (19:55Z, approval record Site__Sport__Padel site/studio/films/lesson-tour/v0.5/approval.json): \"yes approved, draft the caption, b.social's usual channels\". Dinis, in conductor.b's session (about 21:55Z): \"account c is currently not operational, so we send it from here\". Drafts only: his yes to publish the exact version is still to come."
  },
  "cut": "vertical",
  "media_release": {
@@ -55,5 +55,6 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46757622441"
    }
   }
- }
+ },
+ "status": "PUBLISHING: Dinis's yes to publish the six Buffer drafts now, typed in b.social's session at 2026-12-02T03:46Z. The same Buffer drafts are switched to publish (instagram-post.yml, dry_run false)."
 }
