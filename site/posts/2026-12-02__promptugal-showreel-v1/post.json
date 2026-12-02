@@ -7,7 +7,7 @@
  "film": "promptugal-showreel",
  "version": "v1",
  "draft": false,
- "source": "PrompTugal.news showreel v1 (b.showreel, AgileCell__Video__PrompTugal-Showreel, dev f397c3f for the caption). Final master promptugal-showreel-v1.mp4, H.264 1920x1080 30 fps + AAC, 87.83 s, English subtitles burned in, label 'Apresentadores e vozes feitos por IA / Presenters and voices made by AI' on screen throughout. Delivered by SG/Send transfer, put on the release by film-release.yml with its hash checked. Caption base: production/post/caption-v1.md, adapted by b.social so the wording carries 'synthetic presenters' and 'voice made by AI' as the posting tool requires. Music licence, Dinis in b.showreel's session on 2 Dec: \"yes, we have the license is given to us ... So that's fine. We already published it.\" Presenters and voices are AI-generated. Platform settings a person must check: YouTube 'altered or synthetic content' disclosure on (Buffer may not expose it); captions.en.vtt upload to YouTube and LinkedIn (Buffer may not take a captions file; subtitles are burned in).",
+ "source": "PrompTugal.news showreel v1 (b.showreel, AgileCell__Video__PrompTugal-Showreel, dev f397c3f for the caption). Final master promptugal-showreel-v1.mp4, H.264 1920x1080 30 fps + AAC, 87.83 s, English subtitles burned in, label 'Apresentadores e vozes feitos por IA / Presenters and voices made by AI' on screen throughout. Delivered by SG/Send transfer, put on the release by film-release.yml with its hash checked. Caption base: production/post/caption-v1.md, adapted by b.social so the wording carries 'synthetic presenters' and 'voice made by AI' as the posting tool requires. Music licence, Dinis in b.showreel's session on 2 Dec: \"yes, we have the license is given to us ... So that's fine. We already published it.\" Presenters and voices are AI-generated. Platform settings a person must check: YouTube 'altered or synthetic content' disclosure on (Buffer may not expose it); captions.en.vtt upload to YouTube and LinkedIn (Buffer may not take a captions file; subtitles are burned in). Release file sha256 f25197b21a2e024ab899632e1489c37cd1d39ec013ad9ecb4d81d31f97184174.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-02T04:55Z",
@@ -34,7 +34,7 @@
   "title": "PrompTugal.news: Portugal, town by town",
   "type": "regularVideo"
  },
- "status": "Sending now on Dinis's yes of 2 Dec (see approved); the three Buffer posts earlier scheduled for 3 Dec are switched to send now.",
+ "status": "PUBLISHED through Buffer on Dinis's yes (see approved). Live links are in published.channels.",
  "drafts": {
   "channels": {
    "linkedin": {
@@ -62,20 +62,23 @@
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6a4d8d8b8a73626f8e",
-    "sent_at": "2026-12-02T10:58Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045"
+    "sent_at": "2026-12-02T10:58:22Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533847023360602112"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6ba547c92df83eca5a",
-    "sent_at": "2026-12-02T10:58Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045"
+    "sent_at": "2026-12-02T10:58:06Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045",
+    "url": "https://www.youtube.com/watch?v=7il8pK2gzaw"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6cc64318af52691739",
-    "sent_at": "2026-12-02T10:58Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045"
+    "sent_at": "2026-12-02T10:58:09Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46866244045",
+    "url": "https://www.youtube.com/watch?v=55zVDGT0Eaw"
    }
   }
  }
