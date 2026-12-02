@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 600,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 87.83,
+ "film": "promptugal-showreel",
+ "version": "v1",
+ "draft": true,
+ "source": "PrompTugal.news showreel v1 (b.showreel, AgileCell__Video__PrompTugal-Showreel, dev f397c3f for the caption). Final master promptugal-showreel-v1.mp4, H.264 1920x1080 30 fps + AAC, 87.83 s, English subtitles burned in, label 'Apresentadores e vozes feitos por IA / Presenters and voices made by AI' on screen throughout. Delivered by SG/Send transfer, put on the release by film-release.yml with its hash checked. Caption base: production/post/caption-v1.md, adapted by b.social so the wording carries 'synthetic presenters' and 'voice made by AI' as the posting tool requires. Music licence, Dinis in b.showreel's session on 2 Dec: \"yes, we have the license is given to us ... So that's fine. We already published it.\" Presenters and voices are AI-generated. Platform settings a person must check: YouTube 'altered or synthetic content' disclosure on (Buffer may not expose it); captions.en.vtt upload to YouTube and LinkedIn (Buffer may not take a captions file; subtitles are burned in).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T04:20Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "draft",
+  "words": "Channels and time, typed in b.social's session: \"both YouTube channels, tomorrow 9am Lisbon time and linkedin too, right?\" (3 Dec 2026, 09:00 Lisbon = 09:00Z). Relayed by b.showreel from Dinis: v0.5 is final as it is, 'this version is perfect as it is'. Drafts only: his yes to this exact file, caption, channels and time is still to come."
+ },
+ "cut": "horizontal",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-v1.mp4",
+  "sha256": "f25197b21a2e024ab899632e1489c37cd1d39ec013ad9ecb4d81d31f97184174",
+  "bytes": 92243461
+ },
+ "channels": [
+  "linkedin",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "linkedin": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: https://promptugal.news\n\nThe presenters are synthetic presenters and each voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.",
+  "youtube": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: https://promptugal.news\n\nThe presenters are synthetic presenters and each voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence."
+ },
+ "youtube": {
+  "title": "PrompTugal.news: Portugal, town by town",
+  "type": "regularVideo"
+ },
+ "due_at": "2026-12-03T09:00:00Z",
+ "status": "DRAFT. Not approved to publish; waiting for Dinis's yes on the exact file, caption, channels and time."
+}
