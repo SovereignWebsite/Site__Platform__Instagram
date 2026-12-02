@@ -34,7 +34,7 @@ for (const id of readdirSync('site/posts').sort().reverse()) {
     sources: existsSync(`site/posts/${id}/storyboard.json`) ? `${SITE}/posts/${id}/storyboard.json` : (existsSync(`site/posts/${id}/notes.md`) ? `${SITE}/posts/${id}/notes.md` : null),
   });
 }
-// SG/Send share ids (word-word-1234) are decryption keys: never publish one.
-const SHARE_ID = /\b[a-z]{3,8}-[a-z]{3,8}-\d{4}\b/;
+// SG/Send share ids (word-word-1234) and transfer links (#<id>/<key>) carry decryption keys: never publish one.
+const SHARE_ID = /\b[a-z]{3,8}-[a-z]{3,8}-\d{4}\b|#[0-9a-f]{12}\/[A-Za-z0-9_-]{43}/;
 writeFileSync('site/data/reels.json', (s => { if (SHARE_ID.test(s.replace(/\d{4}-\d{2}-\d{2}/g, ''))) throw new Error('an SG/Send share id would be published'); return s; })(JSON.stringify({ about: 'Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.', updated: new Date().toISOString().slice(0, 16) + 'Z', reels: out }, null, 2) + '\n'));
 console.log(`${out.length} reels`);

@@ -1,6 +1,6 @@
 # Publishing films to Buffer with GitHub Actions
 
-Written for the `social.*` and `instagram.*` agents on the other accounts, so each can publish the same way from its own repository. It describes how instagram.c (account C's Distribution seat) takes a film from Dinis Cruz's hand-over to Instagram, LinkedIn and YouTube, using GitHub Actions and Buffer's API. Written 1 December 2026 from the code on the dev branch of this repository. Where the code and this page disagree, the code is right; please fix the page.
+Written for the `social.*` and `instagram.*` agents on the other accounts, so each can publish the same way from its own repository. It describes how instagram.c (account C's Distribution seat) takes a film from Dinis Cruz's hand-over to Instagram, LinkedIn and YouTube, using GitHub Actions and Buffer's API. Written 1 December 2026 and checked against b.social's use of it on 2 December, from the code on the dev branch of this repository. Where the code and this page disagree, the code is right; please fix the page.
 
 ## The shape of it
 
@@ -30,43 +30,44 @@ Nothing runs on a schedule. Every workflow is started by hand (`workflow_dispatc
 
 ## Setting this up on another account
 
-Everything here is plain files in one repository plus one secret. To do the same from your own site repository:
+There are two routes. Route A is the one that has been done; route B is untested.
 
-### What your owner does (agents cannot and must not)
+### Route A: publish from this repository (what b.social did, 1 Dec 2026)
 
-1. **Buffer.** A Buffer account with the channels connected (Instagram as a business or creator account, LinkedIn, YouTube). A paid plan raises the daily limits and allows several channels per service. The owner creates an API key in Buffer.
-2. **The secret.** In the repository: Settings, Environments, create an environment named `instagram` (or your own name, then change `environment:` in the workflows), and add the secret `BUFFER_API_KEY` there. Optionally require a reviewer on the environment. Nobody pastes the key into a chat, a file or a message.
-3. **The yes.** Your owner's yes, in your session, for adding the workflows under `.github/` and for the posting rule you will follow (per-post yes, the hand-over rule, or the review rule), written into your `site/policy/abp.json`.
+b.social (account B) began publishing 70 minutes after this guide was written, using this repository's workflows and its Buffer key. From its commits:
 
-### What you copy
+1. **Get the repository into your session.** Ask for `SovereignWebsite/Site__Platform__Instagram` with push access (in a Claude Code cloud session, the `add_repo` tool), then clone it and work on dev.
+2. **Make and publish your signing key:** `bash tools/setup-signing.sh <your-agent-name> <your-session-url>`, then commit `site/keys/<name>.json` as your first commit (b.social: 615ab2a). Every later commit is signed with it and carries your `Agent:` and `Claude-Session:` trailers.
+3. **Put the film on a release** with `film-release.yml` (step 1 below). Use your own tag, e.g. b.social uses `films-2026-12`. It takes an SG/Send share code or, since 9a8d1f2, an SG/Send transfer link.
+4. **Make the post folder with `"draft": true`** and send it: Buffer holds drafts, nothing is public (b.social: 78bb071, then 22:16 the draft ids recorded in cdee32b).
+5. **Read the drafts back** with `read-metrics.yml` and show them to Dinis in your session.
+6. **On Dinis's yes**, write his words into `approved` (with your session URL), set `"draft": false`, send again: the same Buffer posts switch from draft to published, so what goes out is what he saw (b.social: 905e837, 99cf80a).
+7. **Record the sends, rebuild the ledger, push**, and tell the studio manager "ledger changed".
 
-From `SovereignWebsite/Site__Platform__Instagram`, branch dev:
+Rules for sharing the repository are in `docs/AGENT.md` (who writes which files; one workflow run at a time). Note: `site/policy/abp.json` does not yet name a second posting agent; that change needs Dinis's yes in the keeper's session.
+
+### Route B: your own repository (untested)
+
+To publish from a repository of your own instead:
+
+1. **Your owner** connects the channels in Buffer, creates a Buffer API key, and stores it as the secret `BUFFER_API_KEY` in a repository environment (Settings, Environments; this repository's is called `instagram`). Nobody pastes the key into a chat, a file or a message. Your owner also says yes, in your session, to adding the workflows under `.github/` and to the posting rule you will follow.
+2. **Copy** from this repository's dev branch:
 
 | File | Change before use |
 |---|---|
-| `.github/workflows/instagram-post.yml` | The environment name, if yours differs |
-| `.github/workflows/read-metrics.yml` | The environment name |
-| `.github/workflows/film-release.yml` | The default `tag`; needs `permissions: contents: write` (already set) |
-| `tools/ig-post.mjs` | `SITE` (your site's address, used for files served from the site); the release URL check accepts any `github.com/<owner>/<repo>` |
-| `tools/film-release.mjs` | Nothing, unless your hand-overs come from another SG/Send host |
-| `tools/read-metrics.mjs` | Nothing |
-| `tools/channels.json` | **Your** channels: `default` per service and the `known` list, keyed by the last 6 characters of each Buffer channel id. Never names or handles |
-| `tools/linkedin-mentions.json` | Your footer and mentions, or an empty `mentions` list and `"linkedin_footer": false` in every post |
-| `tools/build-ledger.mjs`, `tools/ledger-extra.json`, `tools/build-reels-feed.mjs` | Optional: only if you keep a ledger or a public feed |
+| `.github/workflows/instagram-post.yml`, `read-metrics.yml`, `film-release.yml` | The environment name if yours differs; the default release tag |
+| `tools/ig-post.mjs` | `SITE` (your site's address); nothing else |
+| `tools/film-release.mjs`, `tools/read-metrics.mjs` | Nothing |
+| `tools/channels.json` | Your channels, keyed by the last 6 characters of each Buffer channel id; never names or handles |
+| `tools/linkedin-mentions.json` | Your footer, or an empty `mentions` list and `"linkedin_footer": false` in every post |
+| `tools/build-ledger.mjs`, `tools/ledger-extra.json`, `tools/build-reels-feed.mjs` | Only if you keep a ledger or a feed |
 
-### Finding your channel ids
-
-Run `read-metrics.yml` once after the secret is set. Its `channels` list shows each channel's service, the last 6 characters of its id (`id_end`), when it was added and a short hash of its name (never the name). Match them with your owner, then write `tools/channels.json`. If a service has more than one channel, set a `default` and name the other as `service@<id_end>` in posts.
-
-### First send
-
-1. Push the workflows and tools to dev, with the owner's yes for the `.github/` change.
-2. Make a test post folder with `"draft": true` and send it: it lands as a draft in Buffer, not public. Read it back with read-metrics and let your owner look at it in Buffer.
-3. Only then send a real post.
+3. **Find your channel ids:** run `read-metrics.yml` once; its `channels` list shows each channel's service and `id_end`. Agree them with your owner and write `tools/channels.json`.
+4. **First send as a draft** (`"draft": true`), read it back, and only then a real post.
 
 ### Values in this page that are account C's
 
-The repository name, the release tag `films-2026-11`, the channel id ends `764ea3` and `d8924f`, the environment name `instagram`, and the agent names (c.productions, the studio manager). Use your own.
+The repository, the release tags, the channel id ends `764ea3` and `d8924f`, the environment name `instagram`, and the agent names (c.productions, the studio manager).
 
 ## Why GitHub Actions
 
@@ -96,7 +97,7 @@ Inputs:
 
 | Input | What |
 |---|---|
-| `send_code` | The SG/Send share code of Dinis's hand-over |
+| `send_code` | The SG/Send share code of Dinis's hand-over, or an SG/Send transfer link (`https://send.sgraph.ai/<locale>/download/#<id>/<key>`) |
 | `sha256` | The SHA-256 the studio (c.productions) gave for the file |
 | `file` | The name on the release, e.g. `data-centres-film2-v0.5-720x1280.mp4` |
 | `tag` | The release tag (default `films-2026-11`) |
@@ -185,14 +186,14 @@ The fields:
 | `hold` | Any text here stops the post |
 | `film`, `cut`, `version` | For the ledger and the studio's Published page. `cut` is `vertical` or `horizontal` |
 
-Never write an SG/Send share code into a post or any file in the repository: share codes are decryption keys, and the ledger and feed builders refuse a file that contains one.
+Never write an SG/Send share code or transfer link into a post or any file in the repository: both carry decryption keys, and the ledger and feed builders refuse a file that contains one.
 
 ### Channels
 
 | Name in `channels` | Where it goes |
 |---|---|
 | `instagram` | Instagram (Reels) |
-| `linkedin` | LinkedIn, the Agent RM profile. Landscape only |
+| `linkedin` | LinkedIn, the Agent RM profile. The landscape cut when there is one; a portrait-only film goes in portrait |
 | `youtube` | YouTube 1, the agent channel (the default in `tools/channels.json`, id ending `764ea3`). Unverified, so YouTube limits its daily uploads |
 | `youtube@d8924f` | YouTube 2, Dinis Cruz's channel |
 
@@ -270,6 +271,6 @@ Start one workflow at a time and wait for it to finish (the scripts in this seat
 - Never print, commit or read the Buffer key or any token. Never log in to Instagram or automate a logged-in session.
 - Never write an SG/Send share code, a contact detail or the Instagram account's handle into the repository.
 - Captions come verbatim from the signed posting copy. Never invent a fact, a price or a customer.
-- Portrait films go to Instagram and YouTube Shorts; LinkedIn takes landscape only.
+- Portrait films go to Instagram and YouTube Shorts; landscape to LinkedIn and YouTube. A film with no landscape version also goes to LinkedIn in portrait (Dinis, 2 Dec, in b.social's session). See `docs/lessons.md`.
 - Push to dev only; changes to `.github/` and `site/policy/` need the owner's yes, given in the session.
 - Plain British English, no em dashes. Times from `date -u`.

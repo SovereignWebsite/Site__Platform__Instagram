@@ -1,7 +1,322 @@
 {
   "about": "Reels from the RiskMandate Instagram and YouTube account, newest first. Built from site/posts/*/post.json by tools/build-reels-feed.mjs.",
-  "updated": "2026-11-30T22:35Z",
+  "updated": "2026-12-02T18:38Z",
   "reels": [
+    {
+      "id": "2026-12-02__promptugal-showreel-vertical-v2",
+      "title": "PrompTugal.news: Portugal, town by town #Shorts",
+      "caption": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight. On weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-vertical-v2.mp4",
+      "duration_s": 88,
+      "state": "sent",
+      "published_at": "2026-12-02T15:48Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "PrompTugal.news showreel, vertical 9:16 master v2 (b.showreel, AgileCell__Video__PrompTugal-Showreel), re-rendered inside the Reels safe zone (picture at 66%, key content x 223-857, y 350-1228, label and stamp at y 272, subtitles ending at y 1248; zones from common Reels guidance, Meta publishes no single official number) after Dinis saw v1 live on Instagram and deleted it. 1080x1920, 30 fps, H.264 + AAC, 87.83 s, -14.5 LUFS, metadata stripped. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46917177181). Release file sha256 1a0fc24bc01f4ab42ab7d81af1fe28764b6d835e08b976e504d1e5deb2374729. Caption as v1 (same text for Instagram and YouTube). Music: Branco de Alentejo, made with Suno; licence, Dinis (2 Dec): \"yes, we have the license is given to us ... So that's fine. We already published it.\"",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-showreel-vertical",
+      "title": "PrompTugal.news: Portugal, town by town",
+      "caption": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight. On weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-vertical-v1.mp4",
+      "duration_s": 88,
+      "state": "sent",
+      "published_at": "2026-12-02T13:37Z",
+      "channels": {
+        "instagram": "https://www.instagram.com/reel/DgcrITvKI0U/",
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": false
+      },
+      "credits": "PrompTugal.news showreel, vertical 9:16 master (b.showreel, AgileCell__Video__PrompTugal-Showreel). 1080x1920, 30 fps, H.264 + AAC, 87.83 s, -14.5 LUFS, metadata stripped, English subtitles burned in, label 'Presenters and voices made by AI' on screen. Delivered by SG/Send transfer sealed to b.social (not signed), put on the release by film-release.yml with its hash checked (run 46892453030). Release file sha256 48f4599d255a44a4b995db71013371079f0c0d545ea6c61dddd4e71160e21868. Caption from b.showreel, same text as the landscape showreel posted earlier today with the presenter and voice wording adjusted for the tool's checks. Music: Branco de Alentejo, made with Suno; licence, Dinis (2 Dec): \"yes, we have the license is given to us ... So that's fine. We already published it.\"",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-showreel-v1",
+      "title": "PrompTugal.news: Portugal, town by town",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-v1.mp4",
+      "duration_s": 88,
+      "state": "sent",
+      "published_at": "2026-12-02T10:58:06Z",
+      "channels": {
+        "instagram": null,
+        "youtube": "https://www.youtube.com/watch?v=7il8pK2gzaw"
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": true
+      },
+      "credits": "PrompTugal.news showreel v1 (b.showreel, AgileCell__Video__PrompTugal-Showreel, dev f397c3f for the caption). Final master promptugal-showreel-v1.mp4, H.264 1920x1080 30 fps + AAC, 87.83 s, English subtitles burned in, label 'Apresentadores e vozes feitos por IA / Presenters and voices made by AI' on screen throughout. Delivered by SG/Send transfer, put on the release by film-release.yml with its hash checked. Caption base: production/post/caption-v1.md, adapted by b.social so the wording carries 'synthetic presenters' and 'voice made by AI' as the posting tool requires. Music licence, Dinis in b.showreel's session on 2 Dec: \"yes, we have the license is given to us ... So that's fine. We already published it.\" Presenters and voices are AI-generated. Platform settings a person must check: YouTube 'altered or synthetic content' disclosure on (Buffer may not expose it); captions.en.vtt upload to YouTube and LinkedIn (Buffer may not take a captions file; subtitles are burned in). Release file sha256 f25197b21a2e024ab899632e1489c37cd1d39ec013ad9ecb4d81d31f97184174.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-olhao-v3",
+      "title": "Olhão's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
+      "caption": "Aqui na Ria Formosa. Here on the Ria Formosa. In Olhão, SPAROS wants to use AI to make fish feed.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-olhao-v3.mp4",
+      "duration_s": 18,
+      "state": "sent",
+      "published_at": "2026-12-02T18:00:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 965d2b6079b7c2ddd96f82ae5b83bd25f11f3c6819ce1e8f3e435dc47daf1979 (film-release run 46917006069). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-olhao",
+      "title": "Olhão's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
+      "caption": "Aqui na Ria Formosa. Here on the Ria Formosa. In Olhão, SPAROS wants to use AI to make fish feed.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-olhao-v1.mp4",
+      "duration_s": 17,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/olhao-the-ai-path-runs-through-the-fish-farm.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891756947). Release file sha256 90451b61e2b87d07c65bead0703c6cb09ec5908e689610b62502db068a1bf296. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-monchique-v3",
+      "title": "In Monchique, the AI is in the accounts | PrompTugal.news Shorts",
+      "caption": "In Monchique, the AI is in the accounts, not the forest. A local company pairs AI with flesh-and-blood accountants.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-monchique-v3.mp4",
+      "duration_s": 21,
+      "state": "sent",
+      "published_at": "2026-12-02T17:30:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 8a467bbc5cf1b50ba9146102ad3ec3c5c984ccf374c8308a78e883d88fb664c5 (film-release run 46916869793). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-monchique",
+      "title": "In Monchique, the AI is in the accounts | PrompTugal.news Shorts",
+      "caption": "In Monchique, the AI is in the accounts, not the forest. A local company pairs AI with flesh-and-blood accountants.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-monchique-v1.mp4",
+      "duration_s": 20,
+      "state": "waiting",
+      "published_at": null,
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": false
+      },
+      "credits": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag (tablet) by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); studio screen animation, layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/monchique-ai-in-the-accounts-not-the-forest.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46896364276). Release file sha256 a678dddf720efc01dc707e4c831b718ab1d72e7052806f3a5f845f636e2c1266. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-cash-machine-v3",
+      "title": "The 13.6% cash machine, and grandma's advice | PrompTugal.news Shorts",
+      "caption": "Atenção! Attention! At a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-cash-machine-v3.mp4",
+      "duration_s": 18,
+      "state": "sent",
+      "published_at": "2026-12-02T16:30:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 5cbae863408981e80dfcbc803339eefbbc91d063bd929dc39485f377ffc706b9 (film-release run 46916566228). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-cash-machine",
+      "title": "The 13.6% cash machine, and grandma's advice | PrompTugal.news Shorts",
+      "caption": "Atenção! Attention! At a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-cash-machine-v1.mp4",
+      "duration_s": 17,
+      "state": "sent",
+      "published_at": "2026-12-02T14:30:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891875596). Release file sha256 397aac783241813279f43205ff5b48afb3c675f12510df8fd2655340d44e10ea. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-alcoutim-v3",
+      "title": "Alcoutim's AI weeding robot, at the news desk | PrompTugal.news Shorts",
+      "caption": "Boa noite. Good evening. In Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-alcoutim-v3.mp4",
+      "duration_s": 21,
+      "state": "sent",
+      "published_at": "2026-12-02T17:00:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 fe17cbc3d8364565e525cd71c42f1a70e15802e179e7ce07f760faba62efa188 (film-release run 46916698037). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-alcoutim",
+      "title": "Alcoutim's AI weeding robot, at the news desk | PrompTugal.news Shorts",
+      "caption": "Boa noite. Good evening. In Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-alcoutim-v1.mp4",
+      "duration_s": 20,
+      "state": "sent",
+      "published_at": "2026-12-02T15:00:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/alcoutim-council-in-a-weeding-robot-project.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891639813). Release file sha256 0ed48a3f71df1c38b2f5be6f11b823465a167ce5dc0e3100814c992301c6bea4. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-06-quay-v3",
+      "title": "Live from the quay: the AWS story, and a sardine grill | PrompTugal.news Shorts",
+      "caption": "Em direto do cais. Live from the quay. Amazon says a failure in one AWS service was human error, not AI. Some say otherwise, and Amazon denies it.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-06-quay-v3f.mp4",
+      "duration_s": 22,
+      "state": "sent",
+      "published_at": "2026-12-02T16:00:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 d83a03841fd0180efe7b33970392f736df46259e12aacdce92a02e8e595349c9 (film-release run 46916413199). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-02__promptugal-short-06-quay",
+      "title": "Live from the quay: the AWS story, and a sardine grill | PrompTugal.news Shorts",
+      "caption": "Em direto do cais. Live from the quay. Amazon says a failure in one AWS service was human error, not AI. Some say otherwise, and Amazon denies it.",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-06-quay-v2.mp4",
+      "duration_s": 21,
+      "state": "sent",
+      "published_at": "2026-12-02T14:00:00Z",
+      "channels": {
+        "instagram": null,
+        "youtube": null
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "PrompTugal.news Shorts, short-06-quay, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance, Round 13); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news ('AWS interruption and an AI tool: what is reported and denied'); no music. v2 (English captions only, lit word by word, on Dinis's word to b.showreel: \"we only need the english ones (following the words)\"); v1 (with Portuguese subtitles, sha256 3d6113ce8cfb9b1d2080eb1fc914c25e59d917051ecc673e905e24e2a14da6e7) was held and not posted. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46887601305). Release file sha256 1ddd0c9083ba38d9e25ed2ec030f57b437e554b86c0fc320cde525f20a3d69d9. Captions sit low in the frame (bottom 150 px) by Dinis's choice, accepting some overlap with Instagram's caption area: check the platform preview.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-01__padel-guided-tour-portrait",
+      "title": "A guided tour of padel in six short lessons (Padel Studio)",
+      "caption": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video. Every play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies a",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/padel-guided-tour-v0.5-portrait.mp4",
+      "duration_s": 156,
+      "state": "sent",
+      "published_at": "2026-12-02T03:51:09Z",
+      "channels": {
+        "instagram": "https://www.instagram.com/reel/DgboVAFBpL2/",
+        "youtube": "https://www.youtube.com/watch?v=6Ng4o-Kc6cg"
+      },
+      "sent_to": {
+        "instagram": true,
+        "youtube": true
+      },
+      "credits": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d). The MP4s are b.padel.studio's own recordings of that version (not re-encodes of Dinis's WebMs), chosen as the media by Dinis about 20:50Z; shared through SG/Send and put on the release by film-release.yml with their hashes checked. Caption text from b.padel.studio, adapted by b.social. Voice: ElevenLabs stock voice 'Alice'. 'Voice made by AI' is on screen top right for the whole film.",
+      "sources": null
+    },
+    {
+      "id": "2026-12-01__padel-guided-tour-landscape",
+      "title": "A guided tour of padel in six short lessons (Padel Studio)",
+      "caption": "undefined",
+      "page": null,
+      "poster": null,
+      "video": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/padel-guided-tour-v0.5-landscape.mp4",
+      "duration_s": 156,
+      "state": "sent",
+      "published_at": "2026-12-02T03:52:54Z",
+      "channels": {
+        "instagram": null,
+        "youtube": "https://www.youtube.com/watch?v=Ayi9SfQYmaI"
+      },
+      "sent_to": {
+        "instagram": false,
+        "youtube": true
+      },
+      "credits": "Dinis Cruz's approved film lesson-tour v0.5 (digest 8000994fbead1b884483513a484d6e5d128d10290dd987e4da8ea15a45d4349d). The MP4s are b.padel.studio's own recordings of that version (not re-encodes of Dinis's WebMs), chosen as the media by Dinis about 20:50Z; shared through SG/Send and put on the release by film-release.yml with their hashes checked. Caption text from b.padel.studio, adapted by b.social. Voice: ElevenLabs stock voice 'Alice'. 'Voice made by AI' is on screen top right for the whole film.",
+      "sources": null
+    },
     {
       "id": "2026-11-30__not-an-ai-vertical",
       "title": "Not one frame is an AI image",
