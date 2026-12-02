@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 300,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 20.6,
+ "film": "PrompTugal.news Shorts: the news desk, Alcoutim",
+ "version": "v3",
+ "draft": false,
+ "cut": "vertical",
+ "source": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 fe17cbc3d8364565e525cd71c42f1a70e15802e179e7ce07f760faba62efa188 (film-release run 46916698037). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T15:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: 2026-12-02T18:00:00Z. LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T17:00:00Z."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-alcoutim-v3.mp4",
+  "sha256": "fe17cbc3d8364565e525cd71c42f1a70e15802e179e7ce07f760faba62efa188",
+  "bytes": 3806391
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.\n\nNow there's a helper who never complains about his back!\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #Alcoutim #NewsShorts #AI",
+  "youtube": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.\n\nNow there's a helper who never complains about his back!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/alcoutim-council-in-a-weeding-robot-project.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Alcoutim #NewsShorts #AI"
+ },
+ "youtube": {
+  "title": "Alcoutim's AI weeding robot, at the news desk | PrompTugal.news Shorts",
+  "type": "short"
+ },
+ "due_at": "2026-12-02T17:00:00Z",
+ "status": "SCHEDULED in Buffer for 2026-12-02T17:00:00Z on Dinis's yes (see approved)."
+}

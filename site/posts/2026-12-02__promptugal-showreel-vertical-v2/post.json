@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 600,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 87.83,
+ "film": "promptugal-showreel",
+ "version": "vertical-v2",
+ "draft": false,
+ "cut": "vertical",
+ "source": "PrompTugal.news showreel, vertical 9:16 master v2 (b.showreel, AgileCell__Video__PrompTugal-Showreel), re-rendered inside the Reels safe zone (picture at 66%, key content x 223-857, y 350-1228, label and stamp at y 272, subtitles ending at y 1248; zones from common Reels guidance, Meta publishes no single official number) after Dinis saw v1 live on Instagram and deleted it. 1080x1920, 30 fps, H.264 + AAC, 87.83 s, -14.5 LUFS, metadata stripped. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46917177181). Release file sha256 1a0fc24bc01f4ab42ab7d81af1fe28764b6d835e08b976e504d1e5deb2374729. Caption as v1 (same text for Instagram and YouTube). Music: Branco de Alentejo, made with Suno; licence, Dinis (2 Dec): \"yes, we have the license is given to us ... So that's fine. We already published it.\"",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T15:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: now. Typed earlier: \"you also need to publish the main PrompTugal reel on youtube\". LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T18:30:00Z."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-vertical-v2.mp4",
+  "sha256": "1a0fc24bc01f4ab42ab7d81af1fe28764b6d835e08b976e504d1e5deb2374729",
+  "bytes": 77910890
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI",
+  "youtube": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI"
+ },
+ "status": "SCHEDULED in Buffer for 2026-12-02T18:30:00Z on Dinis's yes (see approved).",
+ "youtube": {
+  "title": "PrompTugal.news: Portugal, town by town #Shorts",
+  "type": "short"
+ },
+ "due_at": "2026-12-02T18:30:00Z"
+}

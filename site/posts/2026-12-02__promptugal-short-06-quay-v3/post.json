@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 300,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 21.68,
+ "film": "PrompTugal.news Shorts: live from the quay (AWS)",
+ "version": "v3",
+ "draft": false,
+ "cut": "vertical",
+ "source": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 d83a03841fd0180efe7b33970392f736df46259e12aacdce92a02e8e595349c9 (film-release run 46916413199). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T15:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: 2026-12-02T16:00:00Z. LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T16:00:00Z."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-06-quay-v3f.mp4",
+  "sha256": "d83a03841fd0180efe7b33970392f736df46259e12aacdce92a02e8e595349c9",
+  "bytes": 5664353
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Em direto do cais. Live from the quay.\n\nAmazon says a failure in one AWS service was human error, not AI. Some say otherwise, and Amazon denies it.\n\nAnd the sardine grill? That wasn't AI either.\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #NewsShorts #AI",
+  "youtube": "Em direto do cais. Live from the quay.\n\nAmazon says a failure in one AWS service was human error, not AI. Some say otherwise, and Amazon denies it.\n\nAnd the sardine grill? That wasn't AI either.\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/aws-interruption-and-ai-tool-reported-and-denied.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #NewsShorts #AI"
+ },
+ "youtube": {
+  "title": "Live from the quay: the AWS story, and a sardine grill | PrompTugal.news Shorts",
+  "type": "short"
+ },
+ "status": "SCHEDULED in Buffer for 2026-12-02T16:00:00Z on Dinis's yes (see approved).",
+ "due_at": "2026-12-02T16:00:00Z"
+}

@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 300,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 17.68,
+ "film": "PrompTugal.news Shorts: the Ria Formosa, Olhão",
+ "version": "v3",
+ "draft": false,
+ "cut": "vertical",
+ "source": "v3, re-rendered by b.showreel.shorts with Instagram safe zones (brand, flags, title, presenter, AI label and word captions inside x 65 to 955, y 270 to 1250; story card inside the grid's centre 3:4 crop; right 120 px clear) and a 0.6 s held first frame with no caption lit, so thumbnail_offset_ms 300 is a clean cover. Zones from common Reels guidance (Meta publishes no single official number). Replaces the earlier versions Dinis had seen live and deleted. Same captions and title. Release file sha256 965d2b6079b7c2ddd96f82ae5b83bd25f11f3c6819ce1e8f3e435dc47daf1979 (film-release run 46917006069). Original source: PrompTugal.news Shorts, from the showreel cell (b.showreel.shorts); presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); no music.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T15:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: 2026-12-02T20:00:00Z. LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T18:00:00Z."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-olhao-v3.mp4",
+  "sha256": "965d2b6079b7c2ddd96f82ae5b83bd25f11f3c6819ce1e8f3e435dc47daf1979",
+  "bytes": 3677232
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olhão, SPAROS wants to use AI to make fish feed.\n\nThe fish, for now, have declined to comment.\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #Olhao #RiaFormosa #NewsShorts #AI",
+  "youtube": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olhão, SPAROS wants to use AI to make fish feed.\n\nThe fish, for now, have declined to comment.\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/olhao-the-ai-path-runs-through-the-fish-farm.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Olhao #RiaFormosa #NewsShorts #AI"
+ },
+ "youtube": {
+  "title": "Olhão's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
+  "type": "short"
+ },
+ "status": "SCHEDULED in Buffer for 2026-12-02T18:00:00Z on Dinis's yes (see approved).",
+ "due_at": "2026-12-02T18:00:00Z"
+}
