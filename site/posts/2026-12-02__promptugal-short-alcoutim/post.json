@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 4000,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 20.0,
+ "film": "PrompTugal.news Shorts: the news desk, Alcoutim",
+ "version": "v1",
+ "draft": true,
+ "cut": "vertical",
+ "source": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/alcoutim-council-in-a-weeding-robot-project.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891639813). Release file sha256 0ed48a3f71df1c38b2f5be6f11b823465a167ce5dc0e3100814c992301c6bea4. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T13:20Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "draft",
+  "words": "Relayed by b.showreel.shorts from Dinis (about 13:20 UTC, in its session): \"'The farmer at the news desk' is great, can you create the version for publishing and release it?\". Typed in b.social's session: \"every hour the other shorts that I have approved\". Drafts only: his yes to this exact post is still to be confirmed in b.social's session."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-alcoutim-v1.mp4",
+  "sha256": "0ed48a3f71df1c38b2f5be6f11b823465a167ce5dc0e3100814c992301c6bea4",
+  "bytes": 4703150
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.\n\nNow there's a helper who never complains about his back!\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #Alcoutim #NewsShorts #AI",
+  "youtube": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a partner in a project for an AI robot that removes weeds without herbicides.\n\nNow there's a helper who never complains about his back!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/alcoutim-council-in-a-weeding-robot-project.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Alcoutim #NewsShorts #AI"
+ },
+ "youtube": {
+  "title": "Alcoutim's AI weeding robot, at the news desk | PrompTugal.news Shorts",
+  "type": "short"
+ },
+ "due_at": "2026-12-02T16:20:00Z",
+ "status": "DRAFT. Waiting for Dinis's yes on the exact post in b.social's session."
+}

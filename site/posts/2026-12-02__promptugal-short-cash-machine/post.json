@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 4000,
+ "presenter": true,
+ "linkedin_footer": false,
+ "duration_s": 17.1,
+ "film": "PrompTugal.news Shorts: the cash machine",
+ "version": "v1",
+ "draft": true,
+ "cut": "vertical",
+ "source": "PrompTugal.news Shorts, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news (https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html); no music. English captions only, lit word by word. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46891875596). Release file sha256 397aac783241813279f43205ff5b48afb3c675f12510df8fd2655340d44e10ea. Captions sit low in the frame (bottom 150 px) by Dinis's choice: check the platform preview.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-02T13:20Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "draft",
+  "words": "Relayed by b.showreel.shorts from Dinis (about 13:20 UTC, in its session): \"almost perfect, it is just the word 'local' being clipped at the end\" (fixed: the full approved recording restored; he is to see the corrected version). Typed in b.social's session: \"every hour the other shorts that I have approved\". Drafts only: his yes to this exact post is still to be confirmed in b.social's session."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-cash-machine-v1.mp4",
+  "sha256": "397aac783241813279f43205ff5b48afb3c675f12510df8fd2655340d44e10ea",
+  "bytes": 4303554
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #NewsShorts #AI",
+  "youtube": "Atenção! Attention!\n\nAt a cash machine in Portugal, the machine wanted to convert to pounds at 13.6% more.\n\nGrandma's advice: always choose the local currency!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/atm-currency-conversion-portugal-mark-up.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #NewsShorts #AI"
+ },
+ "youtube": {
+  "title": "The 13.6% cash machine, and grandma's advice | PrompTugal.news Shorts",
+  "type": "short"
+ },
+ "due_at": "2026-12-02T18:20:00Z",
+ "status": "DRAFT. Waiting for Dinis's yes on the exact post in b.social's session."
+}
