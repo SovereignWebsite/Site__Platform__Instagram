@@ -10,10 +10,10 @@
  "source": "PrompTugal.news showreel v1 (b.showreel, AgileCell__Video__PrompTugal-Showreel, dev f397c3f for the caption). Final master promptugal-showreel-v1.mp4, H.264 1920x1080 30 fps + AAC, 87.83 s, English subtitles burned in, label 'Apresentadores e vozes feitos por IA / Presenters and voices made by AI' on screen throughout. Delivered by SG/Send transfer, put on the release by film-release.yml with its hash checked. Caption base: production/post/caption-v1.md, adapted by b.social so the wording carries 'synthetic presenters' and 'voice made by AI' as the posting tool requires. Music licence, Dinis in b.showreel's session on 2 Dec: \"yes, we have the license is given to us ... So that's fine. We already published it.\" Presenters and voices are AI-generated. Platform settings a person must check: YouTube 'altered or synthetic content' disclosure on (Buffer may not expose it); captions.en.vtt upload to YouTube and LinkedIn (Buffer may not take a captions file; subtitles are burned in).",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-02T04:25Z",
+  "at": "2026-12-02T04:55Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session: \"yes\", in answer to the exact post (promptugal-showreel-v1.mp4 sha256 f25197b2…4174, the caption as shown, LinkedIn, YouTube agent channel and YouTube youtube@d8924f, scheduled 3 Dec 2026 09:00 Lisbon = 09:00Z). Earlier, same session: \"both YouTube channels, tomorrow 9am Lisbon time and linkedin too, right?\". Relayed by b.showreel: caption-v1.md approved (\"Yes, those changes look good\"); music licence (\"yes, we have the license is given to us ... So that's fine. We already published it.\")."
+  "words": "Typed in b.social's session: \"yes\", in answer to the exact post (promptugal-showreel-v1.mp4 sha256 f25197b2…4174, the caption as shown, LinkedIn, YouTube agent channel and YouTube youtube@d8924f, scheduled 3 Dec 2026 09:00 Lisbon = 09:00Z). Earlier, same session: \"both YouTube channels, tomorrow 9am Lisbon time and linkedin too, right?\". Relayed by b.showreel: caption-v1.md approved (\"Yes, those changes look good\"); music licence (\"yes, we have the license is given to us ... So that's fine. We already published it.\"). CHANGED the same session, 2 Dec: Dinis asked to publish today instead (\"can you change that to publish today 2nd of December?\") and then \"Now is 10:54 am and a good time to post\": send now, same file, caption and channels, replacing the 3 Dec 09:00Z schedule (the three Buffer posts are switched to send now)."
  },
  "cut": "horizontal",
  "media_release": {
@@ -34,25 +34,26 @@
   "title": "PrompTugal.news: Portugal, town by town",
   "type": "regularVideo"
  },
- "due_at": "2026-12-03T09:00:00Z",
- "status": "SCHEDULED in Buffer for 2026-12-03T09:00Z on Dinis's yes (see approved). Live links are added once it has gone out.",
- "scheduled": {
-  "due_at": "2026-12-03T09:00:00Z",
+ "status": "Sending now on Dinis's yes of 2 Dec (see approved); the three Buffer posts earlier scheduled for 3 Dec are switched to send now.",
+ "drafts": {
   "channels": {
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6a4d8d8b8a73626f8e",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715",
+    "saved_at": "2026-12-02T04:30Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6ba547c92df83eca5a",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715",
+    "saved_at": "2026-12-02T04:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0f9d6cc64318af52691739",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46809496715",
+    "saved_at": "2026-12-02T04:30Z"
    }
   }
  }
