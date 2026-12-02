@@ -56,26 +56,29 @@
    }
   }
  },
- "status": "PUBLISHED through Buffer on Dinis's yes (see approved). Live links are added to the ledger when Buffer returns them.",
+ "status": "PUBLISHED through Buffer on Dinis's yes (see approved). Live links are in published.channels.",
  "published": {
   "channels": {
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b0f4722a547c92df8192229",
     "sent_at": "2026-12-02T03:52:43Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533740001428357121"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b0f47235cc14d2c869fa175",
     "sent_at": "2026-12-02T03:52:54Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260",
+    "url": "https://www.youtube.com/watch?v=Ayi9SfQYmaI"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b0f4724a547c92df81923b0",
     "sent_at": "2026-12-02T03:52:56Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46805717260",
+    "url": "https://www.youtube.com/watch?v=fb_fwFd9_2c"
    }
   }
  }

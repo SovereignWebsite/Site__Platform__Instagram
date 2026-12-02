@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-02T03:54Z",
+ "read_at": "2026-12-02T03:59Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -1414,22 +1414,22 @@
     {
      "channel": "linkedin",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:52:43Z",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533740001428357121",
+     "at": "2026-12-02T03:53:06.992Z",
      "reason": null
     },
     {
      "channel": "youtube",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:52:54Z",
+     "url": "https://www.youtube.com/watch?v=Ayi9SfQYmaI",
+     "at": "2026-12-02T03:52:55.485Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:52:56Z",
+     "url": "https://www.youtube.com/watch?v=fb_fwFd9_2c",
+     "at": "2026-12-02T03:52:57.992Z",
      "reason": null
     },
     {
@@ -1458,22 +1458,22 @@
     {
      "channel": "instagram",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:51:09Z",
+     "url": "https://www.instagram.com/reel/DgboVAFBpL2/",
+     "at": "2026-12-02T03:52:05.517Z",
      "reason": null
     },
     {
      "channel": "youtube",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:51:19Z",
+     "url": "https://www.youtube.com/watch?v=6Ng4o-Kc6cg",
+     "at": "2026-12-02T03:51:20.835Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": null,
-     "at": "2026-12-02T03:51:21Z",
+     "url": "https://www.youtube.com/watch?v=wtt80mMhp-o",
+     "at": "2026-12-02T03:51:23.128Z",
      "reason": null
     },
     {
