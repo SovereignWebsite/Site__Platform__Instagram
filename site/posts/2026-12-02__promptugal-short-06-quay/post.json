@@ -11,10 +11,10 @@
  "source": "PrompTugal.news Shorts, short-06-quay, from the showreel cell (AgileCell__Video__PrompTugal-Showreel, b.showreel.shorts). Presenter clip and end gag by higgsfield-portfolio.b (Higgsfield Seedance, Round 13); voice ElevenLabs (voice made by AI); layout and captions b.showreel.shorts; story PrompTugal.news ('AWS interruption and an AI tool: what is reported and denied'); no music. v2 (English captions only, lit word by word, on Dinis's word to b.showreel: \"we only need the english ones (following the words)\"); v1 (with Portuguese subtitles, sha256 3d6113ce8cfb9b1d2080eb1fc914c25e59d917051ecc673e905e24e2a14da6e7) was held and not posted. Delivered by SG/Send transfer sealed to b.social, put on the release by film-release.yml with its hash checked (run 46887601305). Release file sha256 1ddd0c9083ba38d9e25ed2ec030f57b437e554b86c0fc320cde525f20a3d69d9. Captions sit low in the frame (bottom 150 px) by Dinis's choice, accepting some overlap with Instagram's caption area: check the platform preview.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-02T13:23Z",
+  "at": "2026-12-02T13:47Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session: \"if you have the latest version of the AWS short you can process it now (just schedule it for a couple hours from now)\". The latest version is v2 (English captions only, sha256 1ddd0c90…69d9), shown to him with its exact captions, title and channels (Instagram, YouTube agent channel, YouTube youtube@d8924f) in the same session. Earlier relayed by b.showreel from Dinis: \"ok, the promptugal news short is perfect now, can you publish it (via buffer) to instagram and YouTube?\"."
+  "words": "Typed in b.social's session: \"if you have the latest version of the AWS short you can process it now (just schedule it for a couple hours from now)\". The latest version is v2 (English captions only, sha256 1ddd0c90…69d9), shown to him with its exact captions, title and channels (Instagram, YouTube agent channel, YouTube youtube@d8924f) in the same session. Earlier relayed by b.showreel from Dinis: \"ok, the promptugal news short is perfect now, can you publish it (via buffer) to instagram and YouTube?\". RESCHEDULED: Typed in b.social's session: \"perfect, and can you schedule the shots for 2, 3 and 4 pm\" (2 Dec 2026, Lisbon time = UTC: 14:00, 15:00, 16:00), for the three approved Shorts in the order AWS, Alcoutim, Olhao. Exact captions, titles and channels (Instagram, YouTube agent channel, YouTube youtube@d8924f) were shown to him in this session. The three Buffer posts made earlier for 15:20Z are edited to 14:00Z."
  },
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-short-06-quay-v2.mp4",
@@ -34,27 +34,24 @@
   "title": "Live from the quay: the AWS story, and a sardine grill | PrompTugal.news Shorts",
   "type": "short"
  },
- "status": "SCHEDULED in Buffer for 2026-12-02T15:20:00Z on Dinis's yes (see approved).",
- "due_at": "2026-12-02T15:20:00Z",
- "published": {
+ "status": "SCHEDULED in Buffer for 14:00Z on Dinis's yes (see approved).",
+ "due_at": "2026-12-02T14:00:00Z",
+ "drafts": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b101c33cab76a50fc38c434",
-    "scheduled_for": "2026-12-02T15:20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46891158449"
+    "saved_at": "2026-12-02T13:47Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b101c33aca318e85e6cbec6",
-    "scheduled_for": "2026-12-02T15:20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46891158449"
+    "saved_at": "2026-12-02T13:47Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b101c3468fa7a42c5208fd4",
-    "scheduled_for": "2026-12-02T15:20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46891158449"
+    "saved_at": "2026-12-02T13:47Z"
    }
   }
  }
