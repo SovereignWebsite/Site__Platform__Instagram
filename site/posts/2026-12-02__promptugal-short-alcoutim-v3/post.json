@@ -42,20 +42,23 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b103cbf21ccc4eab7853816",
-    "scheduled_for": "2026-12-02T17:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577",
+    "url": "https://www.instagram.com/reel/DgdCvsAgott/",
+    "sent_at": "2026-12-02T17:01Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b103cbf97b71983f27eed03",
-    "scheduled_for": "2026-12-02T17:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577",
+    "url": "https://www.youtube.com/watch?v=FOOIvFEP56o",
+    "sent_at": "2026-12-02T17:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b103cc0e614dbf9f27e69bd",
-    "scheduled_for": "2026-12-02T17:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577",
+    "url": "https://www.youtube.com/watch?v=wJ4-YGqImlI",
+    "sent_at": "2026-12-02T17:01Z"
    }
   }
  },
