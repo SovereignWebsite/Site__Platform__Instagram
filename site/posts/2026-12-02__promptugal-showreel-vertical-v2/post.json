@@ -14,7 +14,7 @@
   "at": "2026-12-02T15:40Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: now. Typed earlier: \"you also need to publish the main PrompTugal reel on youtube\". LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T18:30:00Z."
+  "words": "Typed in b.social's session: \"ok, please post them\" (2 Dec 2026), after the plan shown to him in the same session: the fixed vertical showreel now to Instagram and YouTube (the 'main PrompTugal reel on youtube', his words), then the five fixed Shorts one an hour from 16:00 UTC (= Lisbon time), in the order AWS, cash machine, Alcoutim, Monchique, Olhao; Instagram plus both YouTube channels. Dinis had also written: \"Let's reissue these (and the next ones) with the fix\" and deleted the earlier posts himself. Planned time: now. Typed earlier: \"you also need to publish the main PrompTugal reel on youtube\". LATEST (typed, same session): \"as you received them and on a 30m each scheadule\": in the order received (AWS, cash machine, Alcoutim, Monchique, Olhao, then the vertical showreel v2), 30 minutes apart from 16:00 UTC. This post: 2026-12-02T18:30:00Z. LATEST (typed, same session): \"you can publish the vertical showrell now to youtube\": YouTube (both channels) now; Instagram stays at 18:30Z in the 30-minute sequence."
  },
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/promptugal-showreel-vertical-v2.mp4",
@@ -30,10 +30,10 @@
   "instagram": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI",
   "youtube": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI"
  },
- "status": "SCHEDULED in Buffer for 2026-12-02T18:30:00Z on Dinis's yes (see approved).",
+ "status": "YouTube sent now; Instagram scheduled in Buffer for 2026-12-02T18:30:00Z on Dinis's yes (see approved).",
  "youtube": {
   "title": "PrompTugal.news: Portugal, town by town #Shorts",
   "type": "short"
  },
- "due_at": "2026-12-02T18:30:00Z"
+ "instagram_due_at": "2026-12-02T18:30:00Z"
 }
