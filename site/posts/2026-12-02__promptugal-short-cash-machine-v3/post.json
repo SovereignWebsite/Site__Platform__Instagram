@@ -35,5 +35,27 @@
   "type": "short"
  },
  "due_at": "2026-12-02T16:30:00Z",
- "status": "SCHEDULED in Buffer for 2026-12-02T16:30:00Z on Dinis's yes (see approved)."
+ "status": "SCHEDULED in Buffer for 2026-12-02T16:30:00Z on Dinis's yes (see approved).",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b103c8ed6a04e456add4435",
+    "scheduled_for": "2026-12-02T16:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46917894920"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b103c8ee614dbf9f27e5634",
+    "scheduled_for": "2026-12-02T16:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46917894920"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b103c8f21ccc4eab78527aa",
+    "scheduled_for": "2026-12-02T16:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46917894920"
+   }
+  }
+ }
 }

@@ -30,7 +30,7 @@
   "instagram": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI",
   "youtube": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: promptugal.news\n\nEach synthetic presenter and voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.\n\n#PrompTugal #Portugal #Algarve #AI"
  },
- "status": "Sending now (first) on Dinis's yes (see approved).",
+ "status": "Sent through Buffer on Dinis's yes (see approved).",
  "youtube": {
   "title": "PrompTugal.news: Portugal, town by town #Shorts",
   "type": "short"
@@ -48,16 +48,12 @@
     "buffer_post_id": "6b103d3bf5d48b7418a2d6bd",
     "sent_at": "2026-12-02T15:46Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918490652"
-   }
-  }
- },
- "drafts": {
-  "channels": {
+   },
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b103d37f5d48b7418a2d57b",
-    "saved_at": "2026-12-02T15:47Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918490652"
+    "sent_at": "2026-12-02T15:48Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918897893"
    }
   }
  }
