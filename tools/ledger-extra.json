@@ -133,13 +133,7 @@
    "film": "why-websites"
   }
  },
- "to_record": [
-  {
-   "film": "How we publish (social-posting) v0.4",
-   "cut": "horizontal",
-   "status": "no landscape recording received by instagram.c; portrait posted 30 Nov"
-  }
- ],
+ "to_record": [],
  "waiting_on_hosting": "none: since 30 Nov 21:41Z films go on release films-2026-11 through .github/workflows/film-release.yml (Dinis Cruz's yes in instagram.c session); all eight films received by then are posted or booked.",
  "not_for_posting": [
   "newsreel v0.1 and v0.2 (for Dinis only)",
@@ -148,5 +142,5 @@
   "agile-history v0.5 vertical (retired, replaced by v0.6)"
  ],
  "films_note": "Posts before 27 Nov are studio.c Reels and the intro images; they have no studio production id, so their film is the post's own name (the part of the id after the date, with '-reel' where it would collide with a Studio production), not a production. If the studio names any of them differently, change it here. State is one of current, retired, superseded, deleted (default current). A 'skipped' channel entry marks a deliberate gap with its reason; a standing channel with no entry is an unmarked gap. Changed by b.social, 1 Dec 2026, at Dinis's word (conductor.b brief 2026-12-01__published-page).",
- "to_record_note": "Only what instagram.c knows from hand-overs received. c.productions holds the recording plan; Signed and Whose website is it? landscape are left off because no landscape cut is known to be planned."
+ "to_record_note": "Only what instagram.c knows from hand-overs received. c.productions holds the recording plan. How we publish horizontal is not coming (Dinis Cruz, 3 Dec 2026, relayed by c.productions: \"I already have the code trade on Instagram, so I don't think we need it\")."
 }
