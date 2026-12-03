@@ -59,6 +59,12 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/46918051577",
     "url": "https://www.youtube.com/watch?v=wJ4-YGqImlI",
     "sent_at": "2026-12-02T17:01Z"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b10bc7403a0b41ee9c6e559",
+    "scheduled_for": "2026-12-03T10:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47006270470"
    }
   }
  },
