@@ -25,7 +25,7 @@ const d = createDecipheriv('aes-256-gcm', key, enc.subarray(0, 12));
 d.setAuthTag(enc.subarray(enc.length - 16));
 const plain = Buffer.concat([d.update(enc.subarray(12, enc.length - 16)), d.final()]);
 if (plain.subarray(0, 6).toString() !== 'SGMETA') fail('not an SG/Send file');
-const o = plain[6] === 0 ? 7 : 6; // the transfer API writes SGMETA plus a zero byte
+const o = link ? 7 : 6; // the transfer API writes SGMETA plus a zero byte; an old share code does not
 const n = plain.readUInt32BE(o);
 const meta = JSON.parse(plain.subarray(o + 4, o + 4 + n).toString());
 const file = plain.subarray(o + 4 + n);
