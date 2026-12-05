@@ -36,5 +36,27 @@
   "scope": "publish",
   "words": "Typed in b.social's session (5 Dec 2026): \"Yep, you can. So you can upload them. I approve them, and let's get them live. They look really, really good.\" (answering b.social's question whether it may upload the two verified films from the vault, after feet-fables.deck.b relayed his word: schedule 'How this was made' v1.0 for Saturday 5 Dec, 09:00 UTC: YouTube both cuts, LinkedIn landscape only, Instagram portrait only). Text without third-company names, as feet-fables.deck.b agreed; both YouTube channels. Planned time 09:00 UTC."
  },
- "status": "SCHEDULED in Buffer for 2026-12-05T09:00:00Z on Dinis's yes (see approved)."
+ "status": "SCHEDULED in Buffer for 2026-12-05T09:00:00Z on Dinis's yes (see approved).",
+ "published": {
+  "channels": {
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b1370a97dfe7571aa1c611b",
+    "scheduled_for": "2026-12-05T09:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47465032718"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b1370a97dfe7571aa1c615b",
+    "scheduled_for": "2026-12-05T09:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47465032718"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b1370aa791eaf0af2414895",
+    "scheduled_for": "2026-12-05T09:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47465032718"
+   }
+  }
+ }
 }
