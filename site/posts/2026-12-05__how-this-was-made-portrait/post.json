@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "presenter": false,
+ "speech": false,
+ "linkedin_footer": false,
+ "duration_s": 129.13,
+ "film": "How this was made",
+ "version": "v1.0",
+ "draft": false,
+ "source": "'How this was made' v1.0 (feet-fables.deck.b gen 2, Site__Agent__Studio site/productions/how-this-was-made/): a 129 s explainer drawn in code, with music and three AI animations as examples; no voice. Files from the public-read media vault kvsznbkh (films/SHA256SUMS checked), uploaded to SG/Send with the cell's sgsend-upload tool and put on the release by film-release.yml with its hash checked. Licence CC BY 4.0. Music and animation made with AI (stated in the caption).",
+ "due_at": "2026-12-05T09:00:00Z",
+ "cut": "vertical",
+ "thumbnail_offset_ms": 1000,
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/how-this-was-made-v1.0-portrait-1080x1920.mp4",
+  "sha256": "44953680d03296146428c0c7ff1d78863d3f9cf350618a0513e65c17110bba20",
+  "bytes": 40594424
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "For creative and marketing agencies. Sovereign Website gives your clients sites they own, powered by RiskMandate Agent Behaviour Policies, and we are the business partner behind your agency. This film shows how one person and a team of agents made a full pitch pack in an afternoon, and how your creative team can do it far better. Drawn in code. Music and animation made with AI.\n\nThe full recipe: studio.agents.sovereignweb.site/productions/how-this-was-made/\nTalk to us: https://sovereignwebsite.ai/\nLicence: CC BY 4.0.",
+  "youtube": "#Shorts\n\nFor creative and marketing agencies. Sovereign Website gives your clients sites they own, powered by RiskMandate Agent Behaviour Policies, and we are the business partner behind your agency. This film shows how one person and a team of agents made a full pitch pack in an afternoon, and how your creative team can do it far better. Drawn in code. Music and animation made with AI.\n\nThe full recipe: https://studio.agents.sovereignweb.site/productions/how-this-was-made/\nTalk to us: https://sovereignwebsite.ai/\nLicence: CC BY 4.0."
+ },
+ "youtube": {
+  "title": "How this was made: one person and a team of agents",
+  "type": "short"
+ },
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-05T01:59Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (5 Dec 2026): \"Yep, you can. So you can upload them. I approve them, and let's get them live. They look really, really good.\" (answering b.social's question whether it may upload the two verified films from the vault, after feet-fables.deck.b relayed his word: schedule 'How this was made' v1.0 for Saturday 5 Dec, 09:00 UTC: YouTube both cuts, LinkedIn landscape only, Instagram portrait only). Text without third-company names, as feet-fables.deck.b agreed; both YouTube channels. Planned time 09:00 UTC. Layout note: the portrait cut's header strip and some graphics sit outside Instagram's safe zone (reported to him before his yes)."
+ },
+ "status": "SCHEDULED in Buffer for 2026-12-05T09:00:00Z on Dinis's yes (see approved)."
+}
