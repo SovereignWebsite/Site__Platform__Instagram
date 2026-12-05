@@ -34,6 +34,28 @@
   "title": "A padel player's reel, made with AI | Padel Studio #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first).",
- "speech": false
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "speech": false,
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b142c00a0f36ef161ecac6b",
+    "sent_at": "2026-12-05T15:21Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b142c0bb72dcf877c4321b7",
+    "sent_at": "2026-12-05T15:21Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b142c0dd6128a66acb793d8",
+    "sent_at": "2026-12-05T15:21Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+   }
+  }
+ }
 }
