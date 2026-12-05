@@ -1,0 +1,38 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 600,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 33.9,
+ "film": "padel-studio/player-reel",
+ "version": "v0.11",
+ "draft": false,
+ "cut": "vertical",
+ "source": "Player reel v0.11 from the Padel Studio, 9:16, 1080x1920, H.264 + AAC, 33.9 s, 28449306 bytes. Delivered by Dinis Cruz as an SG/Send share (old-style code, dev.send.sgraph.ai), fetched and decrypted by film-release.yml with its hash checked (run 47535350379). Release file sha256 95294869ffa58295b2b57c774628205733dec0b6f83b6a09709daaf342f89996. Dinis posted this cut on his own Instagram, with the player's permission, and the player reshared it (Dinis, 5 Dec, typed in b.social's session). So Instagram is not in channels. The film's own credits name the player and his Instagram handle; the post text does not name him, because Dinis's word covers the Instagram post and I was not told it covers naming him here.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-05T15:10Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (5 Dec 2026): \"here is the better version \\\"cocoa-gold-0808\\\" can you also publish this on the you tube channels and linkedin?\", then \"now\", then \"i.e. not scheduled\". So: YouTube (both channels) and LinkedIn, immediately, with no due_at. He also wrote: \"that is an SG/Send share\" (the code is the SG/Send share). Caption and title were drafted by b.social (Dinis gave none) and are reported to him in this session as sent."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/padel-player-reel-v0.11.mp4",
+  "sha256": "95294869ffa58295b2b57c774628205733dec0b6f83b6a09709daaf342f89996",
+  "bytes": 28449306
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "A padel player's reel, made with AI: his own photos and match video, set to music, in 34 seconds.\n\nMade by the Padel Studio. The photos and video are the player's own; the background and the music (made with Suno) are AI-generated.\n\n#Shorts #padel #padeltennis #AI",
+  "linkedin": "A padel player's reel, made with AI: his own photos and match video, set to music, in 34 seconds.\n\nMade by the Padel Studio. The photos and video are the player's own; the background and the music (made with Suno) are AI-generated.\n\n#padel #padeltennis #AI"
+ },
+ "youtube": {
+  "title": "A padel player's reel, made with AI | Padel Studio #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
