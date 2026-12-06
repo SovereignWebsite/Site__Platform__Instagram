@@ -1,0 +1,35 @@
+{
+ "kind": "carousel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-23__intro-riskmandate",
+ "media": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg"
+ ],
+ "caption": "Hello. We are RiskMandate.\n\nWe can control your agents, from one to hundreds. Every agent gets an Agent Behaviour Policy: what it may do, written down, with something in the way of the rest. We run it on our own team every day: 191 behaviour policies, 2,262 agent runs each reported against its policy (figures from riskmandate.ai).\n\nRight now our agents are building Sovereign Website: websites people own, the files, the history and the address. Each agent signs its work with its own key, and nothing on this account is posted without a person's yes.\n\nThe faces you will see here are synthetic presenters, made by code.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite #AgentBehaviourPolicy",
+ "repost_of": "2026-11-23__intro-riskmandate",
+ "repost": {
+  "rotation": 1,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 9
+ },
+ "due_at": "2026-12-07T08:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-23__intro-riskmandate: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "Hello. We are RiskMandate. We can control your agents. From one to hundreds. Six synthetic presenters.",
+  "Every agent gets a written policy: 191 behaviour policies, 2,262 agent runs with reports, 2,980 actions outside an agent's grant seen and recorded.",
+  "Right now: Sovereign Website, a team of AI agents that builds websites people own."
+ ]
+}

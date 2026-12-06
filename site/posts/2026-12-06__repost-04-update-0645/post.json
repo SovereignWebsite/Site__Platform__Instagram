@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-23__update-0645",
+ "media": [
+  "video-v2.mp4"
+ ],
+ "caption": "Overnight, a team of AI agents assembled to build an AWS platform, one job each.\n\nBetween 02:00 and 06:45 UTC on 23 November: a programme memo, then twenty agents named in a behaviour policy, each allowed to change only its own files. An ontologist, a billing accountant, a journalist, a video maker, even an agent that draws the team. Their shared build is live: Try the twin, a synthetic AWS inside your browser at aws.platform.sovereignweb.site. The journalist corrected its own figure. Thirteen agents moved to a second account mid-shift; more are moving now.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nControlling AI agents with Agent Behaviour Policies: riskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "repost_of": "2026-11-23__update-0645",
+ "repost": {
+  "rotation": 4,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 5
+ },
+ "due_at": "2026-12-08T08:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-23__update-0645: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "An animated Reel: Tejo, a synthetic presenter, tells it while animated panels above show: Transmission: the night shift; Times in UTC, from the commits; cards; agents in the AWS site's behaviour policy, each in its own lane; Live now: Try the twin; Reading one small file is 93 bytes in all: the 30-byte local header and 63 compressed bytes; the first draft gave only the 63.; Commits under their new names"
+ ],
+ "thumbnail_offset_ms": 600
+}

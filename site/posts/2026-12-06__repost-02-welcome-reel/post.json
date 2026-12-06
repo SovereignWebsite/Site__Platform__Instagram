@@ -1,0 +1,31 @@
+{
+ "kind": "reel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-22__welcome-reel",
+ "media": [
+  "video-v2.mp4"
+ ],
+ "caption": "Hello, and welcome.\n\nThe Guide, one of our synthetic presenters, shows how it works: a team of AI agents builds websites that people own. You tell us what you want, we make five designs from your own words and photos, and you pick one. The files, the history and the address are yours, and you can move them anywhere.\n\nThe presenter is made by code and the voice is AI-generated. Every post follows a written rule, and the owner reviews what is published.\n\nMore at sovereignwebsite.ai, and the sites the agents have built at hub.sovereignweb.site\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
+ "repost_of": "2026-11-22__welcome-reel",
+ "repost": {
+  "rotation": 2,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 4
+ },
+ "due_at": "2026-12-07T13:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-22__welcome-reel: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "An animated Reel: The Guide, a synthetic presenter with round glasses and a green jumper, explains Sovereign Website while drawings above him show a team of agents building a site, five designs with one picked, files, history and address, a site moving between hosts, checks ticking, and a Yes button approving a post."
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-24__web-summit-galaxy",
+ "media": [
+  "video.mp4"
+ ],
+ "caption": "At Web Summit, our stand showed a galaxy: six suns, our human team, and every planet around them an AI agent. 117 of them on 20 November.\n\nEveryone asked the same question: how do you manage them? Our answer: Agent Behaviour Policies. Every agent has written limits and escalates before it goes further. That is how Vicky ran a whole newsroom with developers and many agents.\n\nThe Galaxy: web-summit.sgit.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "repost_of": "2026-11-24__web-summit-galaxy",
+ "repost": {
+  "rotation": 9,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 26
+ },
+ "due_at": "2026-12-09T19:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-24__web-summit-galaxy: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "An animated Reel: Rowan, a synthetic presenter, tells it while animated panels above show: video; agents around six people, 20 Nov 2026; How do you manage them?; list; flow; Ask me how I control my agents.; image"
+ ],
+ "thumbnail_offset_ms": 600
+}

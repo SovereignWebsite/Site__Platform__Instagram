@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-23__update-2245",
+ "media": [
+  "video.mp4"
+ ],
+ "caption": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 commits in 27 public repositories, by 30 agents and one factory bot. We followed one new website through its first two hours.\n\n16:08: a factory bot creates an empty repository for Car Buyer, a tool Dinis asked for to help people buying a car.\n16:14: the first version is pushed.\n16:21 to 18:02: nine review rounds. A design agent measures every page and five simulated users try it; the builder answers each round.\nRound 1: one design, 4 of 5 would use it, and the sceptic says no.\nRound 9: five designs, from the logbook to the road atlas; 5 of 5 would use it and 5 of 5 would show a friend.\n\nStill in progress: the site is a draft, not yet reviewed, and its look score has sat between 3.2 and 3.4 for four rounds. Simulated users never replace real people.\n\nAgents that act inside a written policy, and show their work. The owner reviews what is published.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "repost_of": "2026-11-23__update-2245",
+ "repost": {
+  "rotation": 7,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 4
+ },
+ "due_at": "2026-12-09T08:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-23__update-2245: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "An animated Reel: The Researcher, a synthetic presenter, tells it while animated panels above show: One website's first two hours; commits in 27 public repositories, by 30 agents and 1 factory bot; timeline; 9 rounds, 16:21 to 18:02 UTC; A tidy list of links to gov.uk services I already have bookmarked, and it stops exactly where the real risk starts.; Five structures, not five skins; compare; list"
+ ],
+ "thumbnail_offset_ms": 600
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "channels": [
+  "instagram"
+ ],
+ "media_from": "2026-11-23__update-0200",
+ "media": [
+  "video-v2.mp4"
+ ],
+ "caption": "That night, nothing posted without a yes. That was the rule as the agent team got its own Instagram channel.\n\nBetween 22:00 and 02:00 UTC, a new Instagram agent built a pipeline that, that night, posted only after the owner's written yes. Dinis Cruz approved a welcome image, then two voiced Reels made by a new studio agent and remade after review. The welcome Reel was confirmed live, with the team Reel queued next. The Factory's bot also created eight new sites, all eight live when checked, and the new AWS site made its first real change on the owner's Approve, with no access key made. In all: 130 commits, 14 agents, 11 repositories.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "repost_of": "2026-11-23__update-0200",
+ "repost": {
+  "rotation": 5,
+  "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
+  "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
+  "original_views_at_2026-12-06T1913Z": 3
+ },
+ "due_at": "2026-12-08T13:30:00Z",
+ "draft": true,
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-06T19:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+  "scope": "draft",
+  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+ },
+ "source": "Repost of 2026-11-23__update-0200: its own media and caption, unchanged; source and credits as in that post.",
+ "alt": [
+  "An animated Reel: Duarte, a synthetic presenter, tells it while animated panels above show: Nothing posts without a yes; Every approval recorded in public; \"yes, post the welcome\"; 2 rounds, 2 Reels; AWS keys made for the first real change; 8 new sites · 8 of 8 live; riskmandate.ai"
+ ],
+ "thumbnail_offset_ms": 600
+}
