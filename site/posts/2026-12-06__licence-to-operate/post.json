@@ -37,5 +37,21 @@
   "scope": "draft",
   "words": "that license to operate ... That is worthwhile a post, right? Without a video, just that, including the YouTube, right? Including LinkedIn ... can you work on this and publish these now? (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
  },
- "source": "Made by cl-3.social@dinis on 6 Dec 2026: HTML rendered with Playwright, from the review files in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/ (license.json 7160bdb). Fonts are system fonts. No people, no photographs."
+ "source": "Made by cl-3.social@dinis on 6 Dec 2026: HTML rendered with Playwright, from the review files in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/ (license.json 7160bdb). Fonts are system fonts. No people, no photographs.",
+ "drafts": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15b81953f3e69d92e518ac",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47691940952",
+    "saved_at": "2026-12-06T19:32Z"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b15b81a0b3f568c37d4da6b",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47691940952",
+    "saved_at": "2026-12-06T19:32Z"
+   }
+  }
+ }
 }
