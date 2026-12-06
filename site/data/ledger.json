@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-03T14:25Z",
+ "read_at": "2026-12-06T19:13Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -22,23 +22,23 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
+     "status": "sent",
      "url": "https://www.instagram.com/reel/DgHfXi7hCml/",
-     "at": "2026-11-24T08:08:00Z",
+     "at": "2026-11-24T08:08:57.457Z",
      "reason": null
     },
     {
      "channel": "youtube",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-11-26T12:08:00Z",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/5Tl8kbYBuT8",
+     "at": "2026-11-26T12:08:02.464Z",
      "reason": null
     },
     {
      "channel": "linkedin",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-11-26T08:38:00Z",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531637462142586880",
+     "at": "2026-11-26T08:38:22.582Z",
      "reason": null
     },
     {
@@ -65,9 +65,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "not yet",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/p/DgD7igSn88v/",
+     "at": "2026-11-22T22:57:25.759Z",
      "reason": null
     },
     {
@@ -102,21 +102,21 @@
      "channel": "instagram",
      "status": "sent",
      "url": "https://www.instagram.com/reel/DgFsnAvqT18/",
-     "at": "2026-11-23T15:25:14Z",
+     "at": "2026-11-23T15:26:09.788Z",
      "reason": null
     },
     {
      "channel": "youtube",
      "status": "sent",
      "url": "https://www.youtube.com/shorts/9nIQYOPfMYE",
-     "at": "2026-11-23T15:25:24Z",
+     "at": "2026-11-23T15:25:26.620Z",
      "reason": null
     },
     {
      "channel": "linkedin",
      "status": "sent",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659812137701376",
-     "at": "2026-11-23T15:53:10Z",
+     "at": "2026-11-23T15:53:32.637Z",
      "reason": null
     },
     {
@@ -1953,6 +1953,127 @@
      "url": null,
      "at": null,
      "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-landscape",
+   "film": "How this was made",
+   "cut": "horizontal",
+   "version": "v1.0",
+   "kind": "reel",
+   "title": "How this was made: one person and a team of agents",
+   "sha256": [],
+   "captions": "site/posts/2026-12-05__how-this-was-made-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534904909339492352",
+     "at": "2026-12-05T09:02:02.544Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=qUkqhkOyIU0",
+     "at": "2026-12-05T09:00:45.855Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=ql4wLqt_igI",
+     "at": "2026-12-05T09:00:46.079Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-portrait",
+   "film": "How this was made",
+   "cut": "vertical",
+   "version": "v1.0",
+   "kind": "reel",
+   "title": "How this was made: one person and a team of agents",
+   "sha256": [],
+   "captions": "site/posts/2026-12-05__how-this-was-made-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dgj6IjJMa6-/",
+     "at": "2026-12-05T09:01:49.732Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/Vg9xdMBTRvE",
+     "at": "2026-12-05T09:00:41.118Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/fkdP3kIvUnc",
+     "at": "2026-12-05T09:00:48.133Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05__padel-player-reel-v0-11",
+   "film": "padel-studio/player-reel",
+   "cut": "vertical",
+   "version": "v0.11",
+   "kind": "reel",
+   "title": "A padel player's reel, made with AI | Padel Studio #Shorts",
+   "sha256": [
+    "95294869ffa58295b2b57c774628205733dec0b6f83b6a09709daaf342f89996"
+   ],
+   "captions": "site/posts/2026-12-05__padel-player-reel-v0-11/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/AjvwkEvDP9Q",
+     "at": "2026-12-05T15:26:48.179Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/CFfGRjr0iCg",
+     "at": "2026-12-05T15:21:48.640Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535000581426524160",
+     "at": "2026-12-05T15:22:12.497Z",
+     "reason": null
     }
    ]
   }

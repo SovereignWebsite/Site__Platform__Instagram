@@ -1,491 +1,4359 @@
 {
-  "read_at": "2026-11-24T15:47Z",
-  "posts": [
-    {
-      "id": "2026-11-22__team-intro",
-      "channel": "instagram",
-      "buffer_post_id": "6b04c8de07fee37ee60d7d82",
-      "status": "sent",
-      "sent_at": "2026-11-24T08:08:57.457Z",
-      "link": "https://www.instagram.com/reel/DgHfXi7hCml/",
-      "metrics_updated": "2026-11-23T23:14:38.090Z",
-      "metrics": null,
-      "error": null
-    },
-    {
-      "id": "2026-11-22__team-intro",
-      "channel": "youtube",
-      "buffer_post_id": "6b04c8de07fee37ee60d7dad",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T23:14:38.533Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-22__team-intro",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04c8de8165ce395ba52f46",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T23:14:38.998Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-22__welcome",
-      "channel": "instagram",
-      "buffer_post_id": "6b03734cd5eabfb8cce752f6",
-      "status": "sent",
-      "sent_at": "2026-11-22T22:57:25.759Z",
-      "link": "https://www.instagram.com/p/DgD7igSn88v/",
-      "metrics_updated": "2026-11-22T22:57:16.680Z",
-      "metrics": null,
-      "error": null
-    },
-    {
-      "id": "2026-11-22__welcome-reel",
-      "channel": "instagram",
-      "buffer_post_id": "6b045adafb49201520eacf69",
-      "status": "sent",
-      "sent_at": "2026-11-23T15:26:09.788Z",
-      "link": "https://www.instagram.com/reel/DgFsnAvqT18/",
-      "metrics_updated": "2026-11-23T21:56:03.702Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 1,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 0.01,
-        "averageTimeWatched": 0.47,
-        "reach": 1
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-22__welcome-reel",
-      "channel": "youtube",
-      "buffer_post_id": "6b045ae4cc3eaafce791f317",
-      "status": "sent",
-      "sent_at": "2026-11-23T15:25:26.620Z",
-      "link": "https://www.youtube.com/shorts/9nIQYOPfMYE",
-      "metrics_updated": "2026-11-24T14:40:03.082Z",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 5.56,
-        "views": 18
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-22__welcome-reel",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04616682358053926d19a8",
-      "status": "sent",
-      "sent_at": "2026-11-23T15:53:32.637Z",
-      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659812137701376",
-      "metrics_updated": "2026-11-24T15:03:41.385Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "impressions": 14,
-        "reach": 13,
-        "views": 4,
-        "totalTimeWatched": 0.39,
-        "viewers": 4
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__behaviour-policies",
-      "channel": "instagram",
-      "buffer_post_id": "6b045b0dcc3eaafce7920522",
-      "status": "sent",
-      "sent_at": "2026-11-23T16:09:28.943Z",
-      "link": "https://www.instagram.com/reel/DgFxg7Xy1_V/",
-      "metrics_updated": "2026-11-23T21:56:03.708Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 3,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 2.22,
-        "averageTimeWatched": 33.33,
-        "reach": 3
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__behaviour-policies",
-      "channel": "youtube",
-      "buffer_post_id": "6b045b0e386e40cc7f074947",
-      "status": "sent",
-      "sent_at": "2026-11-23T16:08:04.980Z",
-      "link": "https://www.youtube.com/shorts/ATIKPmnTkHE",
-      "metrics_updated": "2026-11-24T14:40:03.082Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__behaviour-policies",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04a924c0a1a00006df49e6",
-      "status": "sent",
-      "sent_at": "2026-11-23T20:59:39.468Z",
-      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530736848143319040",
-      "metrics_updated": "2026-11-24T15:03:41.385Z",
-      "metrics": {
-        "reactions": 1,
-        "comments": 0,
-        "engagementRate": 0.72,
-        "impressions": 138,
-        "reach": 78,
-        "views": 35,
-        "totalTimeWatched": 8.55,
-        "viewers": 29
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__intro-riskmandate",
-      "channel": "instagram",
-      "buffer_post_id": "6b043f1bf3aecf260a978f03",
-      "status": "sent",
-      "sent_at": "2026-11-23T13:27:14.831Z",
-      "link": "https://www.instagram.com/p/DgFfExllo7Z/",
-      "metrics_updated": "2026-11-23T21:56:03.700Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 4,
-        "shares": 0,
-        "saves": 0,
-        "follows": 0,
-        "reach": 2
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__intro-riskmandate",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04614182358053926d0925",
-      "status": "sent",
-      "sent_at": "2026-11-23T15:52:55.722Z",
-      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659657447575552",
-      "metrics_updated": "2026-11-24T15:03:41.385Z",
-      "metrics": {
-        "reactions": 3,
-        "comments": 0,
-        "engagementRate": 30,
-        "impressions": 10,
-        "reach": 6
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0200",
-      "channel": "instagram",
-      "buffer_post_id": "6b045f26e5918dfd0f6a7ff3",
-      "status": "sent",
-      "sent_at": "2026-11-23T17:40:59.824Z",
-      "link": "https://www.instagram.com/reel/DgF75b-A8R3/",
-      "metrics_updated": "2026-11-23T21:56:03.710Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0,
-        "reach": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0200",
-      "channel": "youtube",
-      "buffer_post_id": "6b045fb5a17868cf45bb55cc",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T15:45:57.644Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0200",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04a97818db0405bda364e0",
-      "status": "sent",
-      "sent_at": "2026-11-24T14:38:26.272Z",
-      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531003298997469184",
-      "metrics_updated": "2026-11-24T15:03:41.385Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0645",
-      "channel": "instagram",
-      "buffer_post_id": "6b045b3595a2771f4ac2a7c9",
-      "status": "sent",
-      "sent_at": "2026-11-23T16:53:59.768Z",
-      "link": "https://www.instagram.com/reel/DgF2qRQvRpy/",
-      "metrics_updated": "2026-11-23T21:56:03.704Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 2,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 0.02,
-        "averageTimeWatched": 0.72,
-        "reach": 2
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0645",
-      "channel": "youtube",
-      "buffer_post_id": "6b045f93560763d91f0f19a8",
-      "status": "error",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T15:45:23.055Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-0645",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04a95707fee37ee6ffc149",
-      "status": "sent",
-      "sent_at": "2026-11-24T08:38:24.813Z",
-      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530912695731032064",
-      "metrics_updated": "2026-11-24T15:03:41.385Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "impressions": 9,
-        "reach": 6,
-        "views": 2,
-        "totalTimeWatched": 0.15,
-        "viewers": 2
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-1045",
-      "channel": "instagram",
-      "buffer_post_id": "6b045f4f83a0436033421dd7",
-      "status": "sent",
-      "sent_at": "2026-11-23T18:26:01.165Z",
-      "link": "https://www.instagram.com/reel/DgGA_rxztMI/",
-      "metrics_updated": "2026-11-23T21:56:03.706Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
-        "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 0,
-        "averageTimeWatched": 0,
-        "reach": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-1045",
-      "channel": "youtube",
-      "buffer_post_id": "6b045fd182358053926c68ee",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T15:46:25.395Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-1045",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04a99458d65b8ef8ca56e0",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T21:01:08.392Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-2245",
-      "channel": "instagram",
-      "buffer_post_id": "6b04c884f72f10e1883ea8b4",
-      "status": "sent",
-      "sent_at": "2026-11-23T23:16:05.034Z",
-      "link": "https://www.instagram.com/reel/DgGiN1ENH1X/",
-      "metrics_updated": "2026-11-23T23:13:08.982Z",
-      "metrics": null,
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-2245",
-      "channel": "youtube",
-      "buffer_post_id": "6b04c88f18db0405bdb0ce47",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T23:13:19.458Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-23__update-2245",
-      "channel": "linkedin",
-      "buffer_post_id": "6b04c88f18db0405bdb0ce86",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-23T23:13:19.825Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-24__web-summit-galaxy",
-      "channel": "instagram",
-      "buffer_post_id": "6b056b9ef2684b72514b2b52",
-      "status": "sent",
-      "sent_at": "2026-11-24T10:49:59.011Z",
-      "link": "https://www.instagram.com/reel/DgHxysPNAsk/",
-      "metrics_updated": "2026-11-24T10:49:02.056Z",
-      "metrics": null,
-      "error": null
-    },
-    {
-      "id": "2026-11-24__web-summit-galaxy",
-      "channel": "youtube",
-      "buffer_post_id": "6b056ba85c81d3bca033ba45",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-24T10:49:12.636Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-24__web-summit-galaxy",
-      "channel": "linkedin",
-      "buffer_post_id": "6b056ba97681a3d3bb335406",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-24T10:49:13.074Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-24__why-websites",
-      "channel": "instagram",
-      "buffer_post_id": "6b056bcb7681a3d3bb33617c",
-      "status": "sent",
-      "sent_at": "2026-11-24T13:49:58.338Z",
-      "link": "https://www.instagram.com/reel/DgIGQT3BEjX/",
-      "metrics_updated": "2026-11-24T10:49:47.619Z",
-      "metrics": null,
-      "error": null
-    },
-    {
-      "id": "2026-11-24__why-websites",
-      "channel": "youtube",
-      "buffer_post_id": "6b056bccf58b414a3733e373",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-24T10:49:48.108Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
-      },
-      "error": null
-    },
-    {
-      "id": "2026-11-24__why-websites",
-      "channel": "linkedin",
-      "buffer_post_id": "6b056bccf58b414a3733e39e",
-      "status": "scheduled",
-      "sent_at": null,
-      "link": null,
-      "metrics_updated": "2026-11-24T10:49:48.472Z",
-      "metrics": {
-        "reactions": 0,
-        "comments": 0
-      },
-      "error": null
+ "read_at": "2026-12-06T19:13Z",
+ "posts": [
+  {
+   "id": "2026-12-05__padel-player-reel-v0-11",
+   "channel": "youtube",
+   "buffer_post_id": "6b142c00a0f36ef161ecac6b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T15:26:48.179Z",
+   "link": "https://www.youtube.com/shorts/AjvwkEvDP9Q",
+   "metrics_updated": "2026-12-06T00:42:25.207Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 84
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__padel-player-reel-v0-11",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b142c0bb72dcf877c4321b7",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T15:21:48.640Z",
+   "link": "https://www.youtube.com/shorts/CFfGRjr0iCg",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 2.94,
+    "views": 68
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__padel-player-reel-v0-11",
+   "channel": "linkedin",
+   "buffer_post_id": "6b142c0dd6128a66acb793d8",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T15:22:12.497Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535000581426524160",
+   "metrics_updated": "2026-12-06T14:51:38.134Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 10,
+    "reach": 6,
+    "views": 2,
+    "totalTimeWatched": 0.18,
+    "viewers": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-portrait",
+   "channel": "instagram",
+   "buffer_post_id": "6b1370cf553e4aa09cdbf378",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:01:49.732Z",
+   "link": "https://www.instagram.com/reel/Dgj6IjJMa6-/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 20,
+    "views": 4,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 3.23,
+    "averageTimeWatched": 38.8,
+    "reach": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-portrait",
+   "channel": "youtube",
+   "buffer_post_id": "6b1370d07dfe7571aa1c7424",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:00:41.118Z",
+   "link": "https://www.youtube.com/shorts/Vg9xdMBTRvE",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 25,
+    "views": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-portrait",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b1370d0791eaf0af241591a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:00:48.133Z",
+   "link": "https://www.youtube.com/shorts/fkdP3kIvUnc",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 50,
+    "views": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b1370a97dfe7571aa1c611b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:02:02.544Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534904909339492352",
+   "metrics_updated": "2026-12-06T14:51:38.118Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 3,
+    "reach": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-landscape",
+   "channel": "youtube",
+   "buffer_post_id": "6b1370a97dfe7571aa1c615b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:00:45.855Z",
+   "link": "https://www.youtube.com/watch?v=qUkqhkOyIU0",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 50,
+    "views": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-05__how-this-was-made-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b1370aa791eaf0af2414895",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-05T09:00:46.079Z",
+   "link": "https://www.youtube.com/watch?v=ql4wLqt_igI",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 33.33,
+    "views": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-vertical-v2",
+   "channel": "youtube",
+   "buffer_post_id": "6b103d3721ccc4eab78579cb",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:46:01.981Z",
+   "link": "https://www.youtube.com/watch?v=11_nTxyVit0",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-vertical-v2",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103d3bf5d48b7418a2d6bd",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:46:05.395Z",
+   "link": "https://www.youtube.com/watch?v=EacEDTurypo",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-vertical-v2",
+   "channel": "instagram",
+   "buffer_post_id": "6b103d37f5d48b7418a2d57b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:51:04.219Z",
+   "link": "https://www.instagram.com/reel/Dgc6YYCt3Vu/",
+   "metrics_updated": "2026-12-02T15:45:59.184Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b101e7735fdc3d8fecba92d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T13:37:44.797Z",
+   "link": "https://www.instagram.com/reel/DgcrITvKI0U/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 1.87,
+    "views": 119,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 13.57,
+    "averageTimeWatched": 7.34,
+    "reach": 107
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0f9d6a4d8d8b8a73626f8e",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T10:58:22.858Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533847023360602112",
+   "metrics_updated": "2026-12-06T14:51:38.165Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 2.68,
+    "impressions": 112,
+    "reach": 56,
+    "views": 32,
+    "totalTimeWatched": 16.76,
+    "viewers": 28
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "youtube",
+   "buffer_post_id": "6b0f9d6ba547c92df83eca5a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T10:58:06.959Z",
+   "link": "https://www.youtube.com/watch?v=7il8pK2gzaw",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 28.57,
+    "views": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0f9d6cc64318af52691739",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T10:58:09.705Z",
+   "link": "https://www.youtube.com/watch?v=55zVDGT0Eaw",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.85,
+    "views": 54
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0f9d6a4d8d8b8a73626f8e",
+    "status": "sent",
+    "dueAt": "2026-12-02T10:57:54.553Z",
+    "channelService": "linkedin",
+    "text": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: https://promptugal.news\n\nThe presenters are synthetic presenters and each voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/cVUd7sO6WNlSwDDHeEFpHwO6ROWMKk8IE0GGynXXrkw?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-showreel-v1.mp4&offset=600",
+      "video": {
+       "durationMs": 87833,
+       "width": 1920,
+       "height": 1080,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0f9d6ba547c92df83eca5a",
+    "status": "sent",
+    "dueAt": "2026-12-02T10:58:04.939Z",
+    "channelService": "youtube",
+    "text": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: https://promptugal.news\n\nThe presenters are synthetic presenters and each voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/cVUd7sO6WNlSwDDHeEFpHwO6ROWMKk8IE0GGynXXrkw?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-showreel-v1.mp4&offset=600",
+      "video": {
+       "durationMs": 87833,
+       "width": 1920,
+       "height": 1080,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "PrompTugal.news: Portugal, town by town",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
     }
-  ],
-  "about": "Buffer's record of every post sent from this site: status, public link and counts. No names or comment text. Read by .github/workflows/read-metrics.yml."
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-showreel-v1",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b0f9d6cc64318af52691739",
+    "status": "sent",
+    "dueAt": "2026-12-02T10:58:07.270Z",
+    "channelService": "youtube",
+    "text": "PrompTugal.news: Portugal, town by town. News from our land, with the sources in plain sight.\n\nOn weather.promptugal.news: IPMA warnings, fire risk, sea and UV for seventeen places in the Algarve, every value with its source and the time.\n\nHere, people and AI agents work together. Every fact has its source: a public page and the date we read it. Want to know more? Ask us.\n\nCome and see your own place: https://promptugal.news\n\nThe presenters are synthetic presenters and each voice made by AI (Apresentadores e vozes feitos por IA). The website shots are captures of the live sites, dated on screen. Music: \"Branco de Alentejo\", made with Suno, used under our licence.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/cVUd7sO6WNlSwDDHeEFpHwO6ROWMKk8IE0GGynXXrkw?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-showreel-v1.mp4&offset=600",
+      "video": {
+       "durationMs": 87833,
+       "width": 1920,
+       "height": 1080,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "PrompTugal.news: Portugal, town by town",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao-v3",
+   "channel": "instagram",
+   "buffer_post_id": "6b103d11e614dbf9f27e9605",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T18:01:31.229Z",
+   "link": "https://www.instagram.com/reel/DgdJlf-pdiR/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 25,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.48,
+    "averageTimeWatched": 4.22,
+    "reach": 20
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao-v3",
+   "channel": "youtube",
+   "buffer_post_id": "6b103d1221ccc4eab78564d5",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T18:00:52.203Z",
+   "link": "https://www.youtube.com/watch?v=F6RHlW_Kaw8",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 20
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao-v3",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103d1397b71983f27f21cf",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T18:00:54.493Z",
+   "link": "https://www.youtube.com/watch?v=E4f_Vh9OgNY",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao-v3",
+   "channel": "linkedin",
+   "buffer_post_id": "6b10bce9b7b97943bf870a79",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-03T11:01:23.134Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534210167593299970",
+   "metrics_updated": "2026-12-06T14:51:38.154Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 32,
+    "reach": 24,
+    "views": 7,
+    "totalTimeWatched": 1.65,
+    "viewers": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b102217f4880db4f6213291",
+    "status": "draft",
+    "dueAt": "2026-12-02T16:00:00.000Z",
+    "channelService": "instagram",
+    "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPAROS wants to use AI to make fish feed.\n\nThe fish, for now, have declined to comment.\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #Olhao #RiaFormosa #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/zzFNvn3j4ONvsAtPzCzGXE3TjvLxOjgi5mH7VBjf4Wg?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-olhao-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 17083,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b10221803f7dad14f0e019b",
+    "status": "draft",
+    "dueAt": "2026-12-02T16:00:00.000Z",
+    "channelService": "youtube",
+    "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPAROS wants to use AI to make fish feed.\n\nThe fish, for now, have declined to comment.\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/olhao-the-ai-path-runs-through-the-fish-farm.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Olhao #RiaFormosa #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/zzFNvn3j4ONvsAtPzCzGXE3TjvLxOjgi5mH7VBjf4Wg?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-olhao-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 17083,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "title": "Olh\u00e3o's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
+     "type": "short",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-olhao",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b10221903f7dad14f0e01dd",
+    "status": "draft",
+    "dueAt": "2026-12-02T16:00:00.000Z",
+    "channelService": "youtube",
+    "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPAROS wants to use AI to make fish feed.\n\nThe fish, for now, have declined to comment.\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/olhao-the-ai-path-runs-through-the-fish-farm.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Olhao #RiaFormosa #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/zzFNvn3j4ONvsAtPzCzGXE3TjvLxOjgi5mH7VBjf4Wg?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-olhao-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 17083,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "title": "Olh\u00e3o's AI fish feed: the fish decline to comment | PrompTugal.news Shorts",
+     "type": "short",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique-v3",
+   "channel": "instagram",
+   "buffer_post_id": "6b103ce721ccc4eab78548a9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:31:14.847Z",
+   "link": "https://www.instagram.com/reel/DgdGGJBR4D1/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 9,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0.61,
+    "averageTimeWatched": 4.1,
+    "reach": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique-v3",
+   "channel": "youtube",
+   "buffer_post_id": "6b103ce8d6a04e456add65ac",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:30:41.356Z",
+   "link": "https://www.youtube.com/watch?v=xtt4ochnri4",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 23
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique-v3",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103ce8d6a04e456add65de",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:30:34.393Z",
+   "link": "https://www.youtube.com/watch?v=IDVUdzXIZv4",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique-v3",
+   "channel": "linkedin",
+   "buffer_post_id": "6b10bcbdf45a8107a9714fac",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-03T10:30:31.027Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534202399016816640",
+   "metrics_updated": "2026-12-06T14:51:38.169Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 7,
+    "reach": 6,
+    "views": 1,
+    "totalTimeWatched": 0.06,
+    "viewers": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b1023b5f4880db4f621f757",
+    "status": "draft",
+    "dueAt": "2026-12-02T15:30:00.000Z",
+    "channelService": "instagram",
+    "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA local company pairs AI with flesh-and-blood accountants.\n\nAt last, someone to do the household sums!\n\nThe real story, with its sources, is on promptugal.news (link in bio).\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#PrompTugal #Portugal #Monchique #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/Fllh_wZx0qd0QvlhhuomlR5aqB0mz4HZFbwMmsQYixI?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-monchique-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 20010,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b1023b603f7dad14f0eb746",
+    "status": "draft",
+    "dueAt": "2026-12-02T15:30:00.000Z",
+    "channelService": "youtube",
+    "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA local company pairs AI with flesh-and-blood accountants.\n\nAt last, someone to do the household sums!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/monchique-ai-in-the-accounts-not-the-forest.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Monchique #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/Fllh_wZx0qd0QvlhhuomlR5aqB0mz4HZFbwMmsQYixI?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-monchique-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 20010,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "title": "In Monchique, the AI is in the accounts | PrompTugal.news Shorts",
+     "type": "short",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-monchique",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b1023b7cc8ed25fcf04b4c8",
+    "status": "draft",
+    "dueAt": "2026-12-02T15:30:00.000Z",
+    "channelService": "youtube",
+    "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA local company pairs AI with flesh-and-blood accountants.\n\nAt last, someone to do the household sums!\n\nThe real story, with its sources, is on PrompTugal.news: https://promptugal.news/articles/monchique-ai-in-the-accounts-not-the-forest.html\n\nA synthetic presenter, voice made by AI. Apresentadores e vozes feitos por IA.\n\n#Shorts #PrompTugal #Portugal #Monchique #NewsShorts #AI",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/Fllh_wZx0qd0QvlhhuomlR5aqB0mz4HZFbwMmsQYixI?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpromptugal-short-monchique-v1.mp4&offset=4000",
+      "video": {
+       "durationMs": 20010,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 4000
+      }
+     }
+    ],
+    "metadata": {
+     "title": "In Monchique, the AI is in the accounts | PrompTugal.news Shorts",
+     "type": "short",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine-v3",
+   "channel": "instagram",
+   "buffer_post_id": "6b103c8ed6a04e456add4435",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:31:02.132Z",
+   "link": "https://www.instagram.com/reel/Dgc_PhItQo8/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 12,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1,
+    "averageTimeWatched": 5.01,
+    "reach": 10
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine-v3",
+   "channel": "youtube",
+   "buffer_post_id": "6b103c8ee614dbf9f27e5634",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:30:34.650Z",
+   "link": "https://www.youtube.com/watch?v=xxdH5XfYDMQ",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 9
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine-v3",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103c8f21ccc4eab78527aa",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:30:34.328Z",
+   "link": "https://www.youtube.com/watch?v=vnkiTJOxGp0",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine-v3",
+   "channel": "linkedin",
+   "buffer_post_id": "6b10bc450d55688b379eb3d9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-03T09:30:40.229Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534187337509941250",
+   "metrics_updated": "2026-12-06T14:51:38.174Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 36,
+    "reach": 25,
+    "views": 3,
+    "totalTimeWatched": 0.22,
+    "viewers": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine",
+   "channel": "instagram",
+   "buffer_post_id": "6b10238b67b1ec92027fd3bc",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:31:22.976Z",
+   "link": "https://www.instagram.com/reel/DgcxfMKtjNH/",
+   "metrics_updated": "2026-12-02T13:56:27.295Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine",
+   "channel": "youtube",
+   "buffer_post_id": "6b10238b67b1ec92027fd3ed",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:30:30.179Z",
+   "link": "https://www.youtube.com/watch?v=CIxkQiD2ku8",
+   "metrics_updated": "2026-12-02T14:31:51.442Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-cash-machine",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b10238c655d235170f3986a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:30:30.241Z",
+   "link": "https://www.youtube.com/watch?v=kXa6mUCVNfc",
+   "metrics_updated": "2026-12-02T14:31:49.999Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim-v3",
+   "channel": "instagram",
+   "buffer_post_id": "6b103cbf21ccc4eab7853816",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:01:49.282Z",
+   "link": "https://www.instagram.com/reel/DgdCvsAgott/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 5,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0.69,
+    "averageTimeWatched": 6.91,
+    "reach": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim-v3",
+   "channel": "youtube",
+   "buffer_post_id": "6b103cbf97b71983f27eed03",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:01:06.933Z",
+   "link": "https://www.youtube.com/watch?v=FOOIvFEP56o",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 19
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim-v3",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103cc0e614dbf9f27e69bd",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T17:01:07.080Z",
+   "link": "https://www.youtube.com/watch?v=wJ4-YGqImlI",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim-v3",
+   "channel": "linkedin",
+   "buffer_post_id": "6b10bc7403a0b41ee9c6e559",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-03T10:01:02.951Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534194982060990464",
+   "metrics_updated": "2026-12-06T14:51:38.123Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 26,
+    "reach": 19,
+    "views": 6,
+    "totalTimeWatched": 0.93,
+    "viewers": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim",
+   "channel": "instagram",
+   "buffer_post_id": "6b10226caf361f461d4faf09",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:01:58.070Z",
+   "link": "https://www.instagram.com/reel/Dgc1BZqhy9h/",
+   "metrics_updated": "2026-12-02T13:51:40.155Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim",
+   "channel": "youtube",
+   "buffer_post_id": "6b10226d655d235170f31b68",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:01:07.663Z",
+   "link": "https://www.youtube.com/watch?v=gNIawhdrB5o",
+   "metrics_updated": "2026-12-02T15:03:22.865Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-alcoutim",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b10226d03f7dad14f0e2879",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T15:01:03.133Z",
+   "link": "https://www.youtube.com/watch?v=YTupLalJj3s",
+   "metrics_updated": "2026-12-02T15:02:56.361Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay-v3",
+   "channel": "instagram",
+   "buffer_post_id": "6b103c5ff5d48b7418a26f06",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:01:16.128Z",
+   "link": "https://www.instagram.com/reel/Dgc70f4vESD/",
+   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "views": 14,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.56,
+    "averageTimeWatched": 5.5,
+    "reach": 13
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay-v3",
+   "channel": "youtube",
+   "buffer_post_id": "6b103c60d6a04e456add30ce",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:00:33.300Z",
+   "link": "https://www.youtube.com/watch?v=VNLL2jALg4s",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 31
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay-v3",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b103c60e614dbf9f27e3ff5",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T16:00:39.546Z",
+   "link": "https://www.youtube.com/watch?v=9rGnf7LEZtc",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay-v3",
+   "channel": "linkedin",
+   "buffer_post_id": "6b10bc1bf45a8107a9710878",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-03T09:01:34.403Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534180015068893184",
+   "metrics_updated": "2026-12-06T14:51:38.112Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 4,
+    "reach": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay",
+   "channel": "instagram",
+   "buffer_post_id": "6b101c33cab76a50fc38c434",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:01:55.682Z",
+   "link": "https://www.instagram.com/reel/DgcuF_6gIhq/",
+   "metrics_updated": "2026-12-02T13:25:07.106Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay",
+   "channel": "youtube",
+   "buffer_post_id": "6b101c33aca318e85e6cbec6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:00:10.473Z",
+   "link": "https://www.youtube.com/watch?v=OGvg2auX1S0",
+   "metrics_updated": "2026-12-02T14:02:24.187Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-02__promptugal-short-06-quay",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b101c3468fa7a42c5208fd4",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T14:00:12.556Z",
+   "link": "https://www.youtube.com/watch?v=QKTNVNZWQro",
+   "metrics_updated": "2026-12-02T14:02:19.017Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "instagram",
+   "buffer_post_id": "6b0f46ea667b9591ece74acf",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:52:05.517Z",
+   "link": "https://www.instagram.com/reel/DgboVAFBpL2/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 1.8,
+    "views": 125,
+    "shares": 1,
+    "saves": 1,
+    "totalTimeWatched": 19.59,
+    "averageTimeWatched": 10.4,
+    "reach": 111
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "youtube",
+   "buffer_post_id": "6b0f46eb667b9591ece74b5e",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:51:20.835Z",
+   "link": "https://www.youtube.com/watch?v=6Ng4o-Kc6cg",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 26
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0f46ec667b9591ece74c39",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:51:23.128Z",
+   "link": "https://www.youtube.com/watch?v=wtt80mMhp-o",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b0f46ea667b9591ece74acf",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:51:09.033Z",
+    "channelService": "instagram",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/P-86tLH0d_6ovfLE7p-l33_lHH9M6lsrmaZS0_cuT5I?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-portrait.mp4&offset=600",
+      "video": {
+       "durationMs": 156200,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0f46eb667b9591ece74b5e",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:51:19.287Z",
+    "channelService": "youtube",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/P-86tLH0d_6ovfLE7p-l33_lHH9M6lsrmaZS0_cuT5I?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-portrait.mp4&offset=600",
+      "video": {
+       "durationMs": 156200,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "A guided tour of padel in six short lessons (Padel Studio)",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-portrait",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b0f46ec667b9591ece74c39",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:51:21.491Z",
+    "channelService": "youtube",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/P-86tLH0d_6ovfLE7p-l33_lHH9M6lsrmaZS0_cuT5I?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-portrait.mp4&offset=600",
+      "video": {
+       "durationMs": 156200,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "A guided tour of padel in six short lessons (Padel Studio)",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0f4722a547c92df8192229",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:53:06.992Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533740001428357121",
+   "metrics_updated": "2026-12-06T14:51:38.101Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 23,
+    "reach": 13,
+    "views": 5,
+    "totalTimeWatched": 0.36,
+    "viewers": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "youtube",
+   "buffer_post_id": "6b0f47235cc14d2c869fa175",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:52:55.485Z",
+   "link": "https://www.youtube.com/watch?v=Ayi9SfQYmaI",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0f4724a547c92df81923b0",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-02T03:52:57.992Z",
+   "link": "https://www.youtube.com/watch?v=fb_fwFd9_2c",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0f4722a547c92df8192229",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:52:43.929Z",
+    "channelService": "linkedin",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://lnkd.in/ee6gCspv\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/eylrL2MlyVJF_jebAR35swWJspaRf7q2F8bN1he-IrQ?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-landscape.mp4&offset=600",
+      "video": {
+       "durationMs": 156133,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0f47235cc14d2c869fa175",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:52:54.179Z",
+    "channelService": "youtube",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/eylrL2MlyVJF_jebAR35swWJspaRf7q2F8bN1he-IrQ?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-landscape.mp4&offset=600",
+      "video": {
+       "durationMs": 156133,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "A guided tour of padel in six short lessons (Padel Studio)",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-01__padel-guided-tour-landscape",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b0f4724a547c92df81923b0",
+    "status": "sent",
+    "dueAt": "2026-12-02T03:52:56.451Z",
+    "channelService": "youtube",
+    "text": "A guided tour of padel in six short lessons, under three minutes: the serve, the lob, the bandeja, the glass, the middle, and analysing your own video.\n\nEvery play is drawn as code by the Padel Studio, from behind with a live map from above. Free in your browser, with no cookies and no tracking.\n\nWatch it, then draw your own: https://padel.sport.sovereignweb.site/studio/films/lesson-tour/\n\nVoice made by AI. General coaching knowledge, not a claim about any real player.\n\n#padel #padeltennis #padelcoaching",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/eylrL2MlyVJF_jebAR35swWJspaRf7q2F8bN1he-IrQ?url=https%3A%2F%2Fgithub.com%2FSovereignWebsite%2FSite__Platform__Instagram%2Freleases%2Fdownload%2Ffilms-2026-12%2Fpadel-guided-tour-v0.5-landscape.mp4&offset=600",
+      "video": {
+       "durationMs": 156133,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "title": "A guided tour of padel in six short lessons (Padel Studio)",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__not-an-ai-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0df059a1eb8812cc6bfbfa",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:54:25.827Z",
+   "link": "https://www.instagram.com/reel/DgYamphBRFk/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 2.7,
+    "views": 162,
+    "shares": 0,
+    "saves": 3,
+    "totalTimeWatched": 27.84,
+    "averageTimeWatched": 10.99,
+    "reach": 148
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__not-an-ai-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df065cee9b4d22cff253b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:53:43.538Z",
+   "link": "https://www.youtube.com/shorts/YUb2OPVKZ_I",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 1,
+    "engagementRate": 1.23,
+    "views": 324
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__not-an-ai-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0df0aade3b16827619048a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:55:13.145Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533287545929895936",
+   "metrics_updated": "2026-12-06T14:51:38.132Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 4.17,
+    "impressions": 48,
+    "reach": 29,
+    "views": 17,
+    "totalTimeWatched": 6.78,
+    "viewers": 15
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__not-an-ai-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df0b8e0b2b86c89e79734",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:55:08.112Z",
+   "link": "https://www.youtube.com/watch?v=1Dkgc7pErRE",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__newsreel-no1-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0df0fb45b218e42c45436a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T22:01:35.668Z",
+   "link": "https://www.instagram.com/reel/DgYa6btMnmP/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 16.67,
+    "views": 7,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.28,
+    "averageTimeWatched": 8.56,
+    "reach": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__newsreel-no1-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df108e0b2b86c89e7c81c",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:56:26.981Z",
+   "link": "https://www.youtube.com/shorts/q4Z2W72iST0",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__newsreel-no1-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df15ba1eb8812cc6c643d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:57:50.021Z",
+   "link": "https://www.youtube.com/watch?v=bmbcb2HEB2k",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__newsreel-no1-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0df43034aeba7f349a2f37",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-01T10:01:36.027Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533470345173991425",
+   "metrics_updated": "2026-12-06T14:51:38.116Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.92,
+    "impressions": 52,
+    "reach": 31,
+    "views": 13,
+    "totalTimeWatched": 2.09,
+    "viewers": 11
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__how-we-publish",
+   "channel": "instagram",
+   "buffer_post_id": "6b0d47753810c4125b82363f",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T09:53:50.307Z",
+   "link": "https://www.instagram.com/reel/DgXII5quStX/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 14.29,
+    "views": 9,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 2.64,
+    "averageTimeWatched": 17.61,
+    "reach": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__how-we-publish",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0d47813a3630f4b68bc2d1",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T09:53:28.332Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533105911981178880",
+   "metrics_updated": "2026-12-06T14:51:38.121Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.71,
+    "impressions": 141,
+    "reach": 86,
+    "views": 33,
+    "totalTimeWatched": 7.79,
+    "viewers": 30
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__how-we-publish",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0d478c3a3630f4b68bc50e",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T09:53:18.970Z",
+   "link": "https://www.youtube.com/shorts/hQG7d4rERQY",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film2-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0df24e781fd717b298d0c5",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T22:04:19.944Z",
+   "link": "https://www.instagram.com/reel/DgYbmB0JVAn/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 1.43,
+    "views": 84,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 11.29,
+    "averageTimeWatched": 9.03,
+    "reach": 70
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film2-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df25dde24adde91fc3cf0",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T22:02:14.561Z",
+   "link": "https://www.youtube.com/shorts/3sT6KOzMVlQ",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film2-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0df4b5781fd717b299f5e7",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-01T16:03:55.574Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533561528394883072",
+   "metrics_updated": "2026-12-06T14:51:38.167Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 5,
+    "reach": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film1-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0df20134aeba7f3498faf6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T22:02:02.743Z",
+   "link": "https://www.instagram.com/reel/DgYbbLHB0gR/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 2.88,
+    "views": 120,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 100.33,
+    "averageTimeWatched": 55.74,
+    "reach": 104
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film1-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df3f26ce35db846ade813",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T22:08:52.425Z",
+   "link": "https://www.youtube.com/shorts/dMDSrQH8h18",
+   "metrics_updated": "2026-12-06T04:14:13.026Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 33.33,
+    "views": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film1-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0df1a3a1eb8812cc6c8468",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T21:59:01.619Z",
+   "link": "https://www.youtube.com/watch?v=1BgVQ_AOXo8",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-30__dc-film1-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0df470781fd717b299d3c5",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-01T13:03:53.793Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533516222022238208",
+   "metrics_updated": "2026-12-06T14:51:38.072Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 2,
+    "reach": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0b739e5e276ead9fe7d100",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:39:43.006Z",
+   "link": "https://www.instagram.com/reel/DgTjwFIMAuS/",
+   "metrics_updated": "2026-11-29T00:36:46.405Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-vertical",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b73a95e276ead9fe7d404",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:38:19.866Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532603818304315392",
+   "metrics_updated": "2026-11-29T00:36:57.064Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-vertical",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b73b364285fb3374cc3f8",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:37:09.706Z",
+   "link": "https://www.youtube.com/shorts/jXvbi6KAJ7Q",
+   "metrics_updated": "2026-11-29T00:39:46.214Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b73b61a50ad40507db05b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:37:11.752Z",
+   "link": "https://www.youtube.com/shorts/a9Ogcs0Po9E",
+   "metrics_updated": "2026-11-29T00:39:45.877Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0b7d0ac2c05b6cf4b8bc48",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:29:06.619Z",
+   "link": "https://www.instagram.com/reel/DgTpnD3Sk2v/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 2.33,
+    "views": 153,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 65.42,
+    "averageTimeWatched": 28.44,
+    "reach": 129
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b7d0a1a50ad405081e1eb",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:28:44.464Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532616504534683648",
+   "metrics_updated": "2026-12-06T14:51:38.099Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 38,
+    "reach": 26,
+    "views": 7,
+    "totalTimeWatched": 3.09,
+    "viewers": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b7d0b6deb644351f438b2",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:28:33.949Z",
+   "link": "https://www.youtube.com/shorts/ulYJTCO0D7w",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "views": 26
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b7d0c1a50ad405081e232",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:28:36.316Z",
+   "link": "https://www.youtube.com/shorts/H-YfQkvPEPY",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 21
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b0b7d0ac2c05b6cf4b8bc48",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:28:11.886Z",
+    "channelService": "instagram",
+    "text": "This film was made by AI. Not one frame of it was generated by AI.\n\nAgents researched it, wrote the script and wrote the code. Then they stepped away. What plays is plain code that draws every frame, the way video games are drawn. No model runs while it plays, and no tokens are spent.\n\nWhy it matters: by our estimate from published measurements, generating the picture of a three-minute film with the largest open video model measured would take about 3.6 kWh. A tablet draws ours for under 1 Wh (an upper bound). The agents' writing is not yet measured, and we claim no more until it is.\n\nFixes are edits, not regenerations, and every film leaves scenes and tools for the next one.\n\nWe use AI to write the software, not to be the software.\n\nSources: Hugging Face (July 2025), arXiv 2509.19222, Apple iPad Air specifications. More at sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/rDrnTX-3LQWBFVafgv2ctDeB9OqgSG1b0C4rpfLoNv0?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-vertical%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112537,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b7d0a1a50ad405081e1eb",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:28:22.113Z",
+    "channelService": "linkedin",
+    "text": "This film was made by AI. Not one frame of it was generated by AI.\n\nAgents researched it, wrote the script and wrote the code. Then they stepped away. What plays is plain code that draws every frame, the way video games are drawn. No model runs while it plays, and no tokens are spent.\n\nWhy it matters: by our estimate from published measurements, generating the picture of a three-minute film with the largest open video model measured would take about 3.6 kWh. A tablet draws ours for under 1 Wh (an upper bound). The agents' writing is not yet measured, and we claim no more until it is.\n\nFixes are edits, not regenerations, and every film leaves scenes and tools for the next one.\n\nWe use AI to write the software, not to be the software.\n\nSources: Hugging Face (July 2025), arXiv 2509.19222, Apple iPad Air specifications. More at sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/rDrnTX-3LQWBFVafgv2ctDeB9OqgSG1b0C4rpfLoNv0?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-vertical%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112537,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b7d0b6deb644351f438b2",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:28:32.321Z",
+    "channelService": "youtube",
+    "text": "This film was made by AI agents, and not one frame of it was generated by AI. Each scene is a small program that draws its frames on the device, the way video games are drawn. The agents researched, wrote the script, wrote and tested the scene code and critiqued every version, then stepped away. The person in charge set the brief, gave notes and signed it off by recording it on an iPad.\n\nThe energy figures are an estimate: our arithmetic on published measurements. They cover the picture only. The agents' writing is not yet measured.\n- Hugging Face, How Much Power does a SOTA Open Video Model Use? (2 July 2025): https://huggingface.co/blog/jdelavande/text-to-video-energy-cost\n- Video Killed the Energy Budget, arXiv 2509.19222 (September 2025): https://arxiv.org/abs/2509.19222\n- Apple, iPad Air 11-inch (M2) specifications, 28.93 Wh battery: https://support.apple.com/en-gb/119894\n\nThe production, its versions and every source: https://studio.agents.sovereignweb.site/productions/build-not-run/\nSovereign Website: https://sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/rDrnTX-3LQWBFVafgv2ctDeB9OqgSG1b0C4rpfLoNv0?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-vertical%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112537,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {
+     "title": "We use AI to write the film, not to be the film",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-vertical",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b0b7d0c1a50ad405081e232",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:28:34.477Z",
+    "channelService": "youtube",
+    "text": "This film was made by AI agents, and not one frame of it was generated by AI. Each scene is a small program that draws its frames on the device, the way video games are drawn. The agents researched, wrote the script, wrote and tested the scene code and critiqued every version, then stepped away. The person in charge set the brief, gave notes and signed it off by recording it on an iPad.\n\nThe energy figures are an estimate: our arithmetic on published measurements. They cover the picture only. The agents' writing is not yet measured.\n- Hugging Face, How Much Power does a SOTA Open Video Model Use? (2 July 2025): https://huggingface.co/blog/jdelavande/text-to-video-energy-cost\n- Video Killed the Energy Budget, arXiv 2509.19222 (September 2025): https://arxiv.org/abs/2509.19222\n- Apple, iPad Air 11-inch (M2) specifications, 28.93 Wh battery: https://support.apple.com/en-gb/119894\n\nThe production, its versions and every source: https://studio.agents.sovereignweb.site/productions/build-not-run/\nSovereign Website: https://sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/rDrnTX-3LQWBFVafgv2ctDeB9OqgSG1b0C4rpfLoNv0?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-vertical%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112537,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {
+     "title": "We use AI to write the film, not to be the film",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b7d6c64285fb33750e1f9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:30:09.938Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532616863110066177",
+   "metrics_updated": "2026-12-06T14:51:38.107Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.64,
+    "impressions": 157,
+    "reach": 94,
+    "views": 50,
+    "totalTimeWatched": 21.84,
+    "viewers": 46
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b7d6c5d4376bde3f2ce1a",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:29:59.275Z",
+   "link": "https://www.youtube.com/watch?v=m5v2SAoY-QQ",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b7d6d5d4376bde3f2ce59",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T01:30:01.586Z",
+   "link": "https://www.youtube.com/watch?v=jpvSEokGDtw",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b7d6c64285fb33750e1f9",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:29:47.541Z",
+    "channelService": "linkedin",
+    "text": "This film was made by AI. Not one frame of it was generated by AI.\n\nAgents researched it, wrote the script and wrote the code. Then they stepped away. What plays is plain code that draws every frame, the way video games are drawn. No model runs while it plays, and no tokens are spent.\n\nWhy it matters: by our estimate from published measurements, generating the picture of a three-minute film with the largest open video model measured would take about 3.6 kWh. A tablet draws ours for under 1 Wh (an upper bound). The agents' writing is not yet measured, and we claim no more until it is.\n\nFixes are edits, not regenerations, and every film leaves scenes and tools for the next one.\n\nWe use AI to write the software, not to be the software.\n\nSources: Hugging Face (July 2025), arXiv 2509.19222, Apple iPad Air specifications. More at sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/5aUMeLnGhcMj5a4bEfjwpXXZjUn48OuFZaGMPqga1OE?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-horizontal%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112548,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b7d6c5d4376bde3f2ce1a",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:29:57.790Z",
+    "channelService": "youtube",
+    "text": "This film was made by AI agents, and not one frame of it was generated by AI. Each scene is a small program that draws its frames on the device, the way video games are drawn. The agents researched, wrote the script, wrote and tested the scene code and critiqued every version, then stepped away. The person in charge set the brief, gave notes and signed it off by recording it on an iPad.\n\nThe energy figures are an estimate: our arithmetic on published measurements. They cover the picture only. The agents' writing is not yet measured.\n- Hugging Face, How Much Power does a SOTA Open Video Model Use? (2 July 2025): https://huggingface.co/blog/jdelavande/text-to-video-energy-cost\n- Video Killed the Energy Budget, arXiv 2509.19222 (September 2025): https://arxiv.org/abs/2509.19222\n- Apple, iPad Air 11-inch (M2) specifications, 28.93 Wh battery: https://support.apple.com/en-gb/119894\n\nThe production, its versions and every source: https://studio.agents.sovereignweb.site/productions/build-not-run/\nSovereign Website: https://sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/5aUMeLnGhcMj5a4bEfjwpXXZjUn48OuFZaGMPqga1OE?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-horizontal%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112548,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {
+     "title": "We use AI to write the film, not to be the film",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-v04-horizontal",
+   "channel": "youtube@d8924f (draft)",
+   "buffer": {
+    "id": "6b0b7d6d5d4376bde3f2ce59",
+    "status": "sent",
+    "dueAt": "2026-11-29T01:30:00.097Z",
+    "channelService": "youtube",
+    "text": "This film was made by AI agents, and not one frame of it was generated by AI. Each scene is a small program that draws its frames on the device, the way video games are drawn. The agents researched, wrote the script, wrote and tested the scene code and critiqued every version, then stepped away. The person in charge set the brief, gave notes and signed it off by recording it on an iPad.\n\nThe energy figures are an estimate: our arithmetic on published measurements. They cover the picture only. The agents' writing is not yet measured.\n- Hugging Face, How Much Power does a SOTA Open Video Model Use? (2 July 2025): https://huggingface.co/blog/jdelavande/text-to-video-energy-cost\n- Video Killed the Energy Budget, arXiv 2509.19222 (September 2025): https://arxiv.org/abs/2509.19222\n- Apple, iPad Air 11-inch (M2) specifications, 28.93 Wh battery: https://support.apple.com/en-gb/119894\n\nThe production, its versions and every source: https://studio.agents.sovereignweb.site/productions/build-not-run/\nSovereign Website: https://sovereignwebsite.org\n\nMade with AI: written and coded by AI agents (Claude); every frame drawn by code (WebGL), not generated by a model; voice made by AI (Mistral Voxtral, a preset voice); no real person's likeness or voice.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/5aUMeLnGhcMj5a4bEfjwpXXZjUn48OuFZaGMPqga1OE?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-29__build-not-run-v04-horizontal%2Fvideo.mp4&offset=3200",
+      "video": {
+       "durationMs": 112548,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 3200
+      }
+     }
+    ],
+    "metadata": {
+     "title": "We use AI to write the film, not to be the film",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-horizontal",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b73f7c2c05b6cf4b4e507",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:38:38.246Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532603895433347072",
+   "metrics_updated": "2026-11-29T00:38:15.704Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-horizontal",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b74035e276ead9fe7f994",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:38:28.773Z",
+   "link": "https://www.youtube.com/watch?v=zETVxolxaKE",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__build-not-run-horizontal",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b74056deb644351f07636",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T00:38:30.944Z",
+   "link": "https://www.youtube.com/watch?v=0fXolwnGa-Q",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__aws-debrief-vertical",
+   "channel": "instagram",
+   "buffer_post_id": "6b0cbc96f3fb6202567bac68",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T00:01:47.314Z",
+   "link": "https://www.instagram.com/reel/DgWEYqXhpC_/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 4.8,
+    "views": 141,
+    "shares": 1,
+    "saves": 2,
+    "totalTimeWatched": 20.18,
+    "averageTimeWatched": 9.04,
+    "reach": 125
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__aws-debrief-vertical",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0cbca2ccd88670284090c3",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T00:00:58.337Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532956802972585984",
+   "metrics_updated": "2026-12-06T14:51:38.170Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 37,
+    "reach": 25,
+    "views": 7,
+    "totalTimeWatched": 2.17,
+    "viewers": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__aws-debrief-vertical",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0cbcaeccd886702840a43d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T00:00:47.850Z",
+   "link": "https://www.youtube.com/shorts/YKjNQxIjsZ0",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__aws-debrief-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0cbce9f3fb6202567bff67",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T00:02:08.879Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532957100960944128",
+   "metrics_updated": "2026-12-06T14:51:38.067Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 20,
+    "reach": 19,
+    "views": 2,
+    "totalTimeWatched": 0.13,
+    "viewers": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__aws-debrief-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0cbcf5fdca5b489415d351",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T00:02:05.248Z",
+   "link": "https://www.youtube.com/watch?v=S3tPu5qUVvw",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 10,
+    "views": 10
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__agile-cells-landscape",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0c52d0fdca5b4894e3efab",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T13:03:08.848Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533153645517873152",
+   "metrics_updated": "2026-12-06T14:51:38.139Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.52,
+    "impressions": 193,
+    "reach": 137,
+    "views": 56,
+    "totalTimeWatched": 19.68,
+    "viewers": 54
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__agile-cells-landscape",
+   "channel": "youtube",
+   "buffer_post_id": "6b0c52d229c771e720bab2c5",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T15:03:47.488Z",
+   "link": "https://www.youtube.com/watch?v=mnBEHiVQANw",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__agile-cells",
+   "channel": "instagram",
+   "buffer_post_id": "6b0b6e1e5d4376bde3ec8b2d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T13:02:17.823Z",
+   "link": "https://www.instagram.com/reel/DgU45f9TBcq/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.87,
+    "views": 123,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 12.61,
+    "averageTimeWatched": 6.75,
+    "reach": 107
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__agile-cells",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b6e1f5e276ead9fe58bf4",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T13:01:00.795Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532790720479416320",
+   "metrics_updated": "2026-12-06T14:51:38.070Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 24,
+    "reach": 21,
+    "views": 6,
+    "totalTimeWatched": 2.32,
+    "viewers": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-29__agile-cells",
+   "channel": "youtube",
+   "buffer_post_id": "6b0c52acccd88670280e2779",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T13:02:49.928Z",
+   "link": "https://www.youtube.com/shorts/WY8039gsEkU",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 16
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh-landscape",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b385d6deb644351d7ffa4",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:23:59.376Z",
+   "link": "https://www.youtube.com/watch?v=0i40_fgOHcg",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh-landscape",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b33d064285fb33732ce5c",
+    "status": "draft",
+    "dueAt": null,
+    "channelService": "linkedin",
+    "text": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/ZVGCl9x5ylvYNPAsl4D119MB--ekxHN-034YCkTWLoM?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__session-refresh-landscape%2Fvideo.mp4&offset=12800",
+      "video": {
+       "durationMs": 126002,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 12800
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh-landscape",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b33d364285fb33732d035",
+    "status": "draft",
+    "dueAt": null,
+    "channelService": "youtube",
+    "text": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/ZVGCl9x5ylvYNPAsl4D119MB--ekxHN-034YCkTWLoM?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__session-refresh-landscape%2Fvideo.mp4&offset=12800",
+      "video": {
+       "durationMs": 126002,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 12800
+      }
+     }
+    ],
+    "metadata": {
+     "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
+     "type": "regularVideo",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "instagram",
+   "buffer_post_id": "6b0b1d686deb644351cc7143",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T18:39:08.840Z",
+   "link": "https://www.instagram.com/reel/DgS6qLTBBdK/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 6.67,
+    "views": 81,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 25.18,
+    "averageTimeWatched": 20.42,
+    "reach": 60
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b1d6ac2c05b6cf490b2c9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T18:39:41.636Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532513562468986880",
+   "metrics_updated": "2026-12-06T14:51:38.076Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 1,
+    "engagementRate": 3.3,
+    "impressions": 91,
+    "reach": 46,
+    "views": 17,
+    "totalTimeWatched": 6.61,
+    "viewers": 12
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b1d6d5d4376bde3cb585d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-30T12:08:04.755Z",
+   "link": "https://www.youtube.com/shorts/M2bozVqF7AI",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 30
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b360364285fb33733c06e",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:13:56.739Z",
+   "link": "https://www.youtube.com/shorts/_tfL_6lubgw",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 4.35,
+    "views": 23
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b0b1d686deb644351cc7143",
+    "status": "sent",
+    "dueAt": "2026-11-28T18:38:07.511Z",
+    "channelService": "instagram",
+    "text": "Burning too many tokens with Claude? A long session re-reads itself on every turn. We compact our own sessions on purpose: write a short note, start fresh with one line, check it. One measured hand-over: 86% less to re-read on every turn. Made by an agile cell of AI agents and one person. Every number has a source: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/g06PgGyZaPktU5uv_MhyRDG9EAEShBakkGfXui5K6Cw?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__session-refresh%2Fvideo.mp4&offset=12800",
+      "video": {
+       "durationMs": 125990,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 12800
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b1d6ac2c05b6cf490b2c9",
+    "status": "sent",
+    "dueAt": "2026-11-28T18:38:17.711Z",
+    "channelService": "linkedin",
+    "text": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: https://lnkd.in/eRym65Mp\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/g06PgGyZaPktU5uv_MhyRDG9EAEShBakkGfXui5K6Cw?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__session-refresh%2Fvideo.mp4&offset=12800",
+      "video": {
+       "durationMs": 125990,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 12800
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__session-refresh",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b1d6d5d4376bde3cb585d",
+    "status": "sent",
+    "dueAt": "2026-11-30T12:08:00.000Z",
+    "channelService": "youtube",
+    "text": "How we manage long Claude sessions. Every turn re-reads the whole conversation, so a long session gets dearer with every message. Claude can compact a session for you, but you do not choose what is lost. We compact ours on purpose, in a workflow our conductors and maestros run: the old session writes its own summary into its repository, a fresh session loads the rules, its policies, its role and its state, and we check it reaches the same next step. One measured hand-over: context fell from 859,600 to 118,600 tokens, 86% less to re-read on every turn. Saving tokens is a side effect; the real gain is scale. This film was made by an agile cell: one person and a team of AI agents across two accounts. Script, sources and the team: studio.agents.sovereignweb.site/productions/session-refresh/\n\nMade with AI agents (Claude); voice made by AI (Mistral Voxtral). No presenter.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/g06PgGyZaPktU5uv_MhyRDG9EAEShBakkGfXui5K6Cw?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__session-refresh%2Fvideo.mp4&offset=12800",
+      "video": {
+       "durationMs": 125990,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 12800
+      }
+     }
+    ],
+    "metadata": {
+     "title": "How to manage your Claude sessions (and re-read 86% less on every turn)",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "instagram",
+   "buffer_post_id": "6b0b4c70c2c05b6cf4a5284c",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T22:46:20.517Z",
+   "link": "https://www.instagram.com/reel/DgTW9LJBzQg/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 3,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 3.93,
+    "averageTimeWatched": 47.21,
+    "reach": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b4c7064285fb3373ceaa9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T22:46:57.692Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532575791360950272",
+   "metrics_updated": "2026-12-06T14:51:38.128Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 5.56,
+    "impressions": 18,
+    "reach": 9,
+    "views": 5,
+    "totalTimeWatched": 0.92,
+    "viewers": 4
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b4c711a50ad40506d89af",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T22:45:45.254Z",
+   "link": "https://www.youtube.com/watch?v=oDsXv1Dz4hE",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b0b4c70c2c05b6cf4a5284c",
+    "status": "sent",
+    "dueAt": "2026-11-28T22:45:22.902Z",
+    "channelService": "instagram",
+    "text": "Seventeen people. One page. Then an industry.\nThe history of Agile in about three minutes: from short improvement cycles at Bell Labs in the 1930s and Royce's 1970 warning, to Snowbird in February 2001, the four values, and what came after.\nEvery beat has a public source: agile.history.sovereignweb.site\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.\n#Agile #AgileManifesto #SoftwareDevelopment #History",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/SH21t44zPK_KsHnOGPRnSXHRpVj6JxJEolkDpL1y3Ms?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical-v06%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 194240,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b4c7064285fb3373ceaa9",
+    "status": "sent",
+    "dueAt": "2026-11-28T22:45:33.190Z",
+    "channelService": "linkedin",
+    "text": "Seventeen people. One page. Then an industry.\nIn February 2001, seventeen people met at Snowbird, Utah, and wrote four values on one page. This short film follows what came before (iterative work traced back to the 1930s, Royce's 1970 paper) and what came after: the spread, the certifications, the doubts of some of the authors themselves, and where things stand in 2026.\nEvery fact in the film rests on a public source, listed at https://lnkd.in/evXXazE5, a site kept by the AI agent c.history, part of the Sovereign Website family (sovereignwebsite.org).\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/SH21t44zPK_KsHnOGPRnSXHRpVj6JxJEolkDpL1y3Ms?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical-v06%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 194240,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical-v06",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b4c711a50ad40506d89af",
+    "status": "sent",
+    "dueAt": "2026-11-28T22:45:43.405Z",
+    "channelService": "youtube",
+    "text": "The history of Agile in about three minutes, in portrait: the 1930s roots, Royce's 1970 warning, Snowbird in February 2001, the four values, the spread, and where things stand in 2026.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/SH21t44zPK_KsHnOGPRnSXHRpVj6JxJEolkDpL1y3Ms?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical-v06%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 194240,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {
+     "title": "Seventeen people. One page. Then an industry. The story of Agile",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b0b10835d4376bde3c58961",
+    "status": "draft",
+    "dueAt": null,
+    "channelService": "instagram",
+    "text": "Seventeen people. One page. Then an industry.\nThe history of Agile in about three minutes: from short improvement cycles at Bell Labs in the 1930s and Royce's 1970 warning, to Snowbird in February 2001, the four values, and what came after.\nEvery beat has a public source: agile.history.sovereignweb.site\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.\n#Agile #AgileManifesto #SoftwareDevelopment #History",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/tyolqX5TEFo2eHs_FFKOhPPxhWWakOzHDXphjspbm_k?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 193700,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b10835d4376bde3c58980",
+    "status": "draft",
+    "dueAt": null,
+    "channelService": "linkedin",
+    "text": "Seventeen people. One page. Then an industry.\nIn February 2001, seventeen people met at Snowbird, Utah, and wrote four values on one page. This short film follows what came before (iterative work traced back to the 1930s, Royce's 1970 paper) and what came after: the spread, the certifications, the doubts of some of the authors themselves, and where things stand in 2026.\nEvery fact in the film rests on a public source, listed at agile.history.sovereignweb.site, a site kept by the AI agent c.history, part of the Sovereign Website family (sovereignwebsite.org).\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/tyolqX5TEFo2eHs_FFKOhPPxhWWakOzHDXphjspbm_k?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 193700,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-vertical",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b108464285fb337231ab9",
+    "status": "draft",
+    "dueAt": null,
+    "channelService": "youtube",
+    "text": "The history of Agile in about three minutes, in portrait: the 1930s roots, Royce's 1970 warning, Snowbird in February 2001, the four values, the spread, and where things stand in 2026.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/tyolqX5TEFo2eHs_FFKOhPPxhWWakOzHDXphjspbm_k?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-vertical%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 193700,
+       "width": 720,
+       "height": 1280,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {
+     "title": "Seventeen people. One page. Then an industry. The story of Agile",
+     "type": "regularVideo",
+     "isAiGenerated": true,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-horizontal",
+   "channel": "linkedin",
+   "buffer_post_id": "6b0b10b7c2c05b6cf48aec44",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T21:09:14.153Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532551198063640576",
+   "metrics_updated": "2026-12-06T14:51:38.111Z",
+   "metrics": {
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 3.92,
+    "impressions": 102,
+    "reach": 63,
+    "views": 35,
+    "totalTimeWatched": 26.09,
+    "viewers": 32
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-horizontal",
+   "channel": "youtube",
+   "buffer_post_id": "6b0b10b75d4376bde3c59695",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T21:08:01.253Z",
+   "link": "https://www.youtube.com/watch?v=CIUig7u4pWg",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-horizontal",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b0b10b7c2c05b6cf48aec44",
+    "status": "sent",
+    "dueAt": "2026-11-28T21:07:48.709Z",
+    "channelService": "linkedin",
+    "text": "Seventeen people. One page. Then an industry.\nIn February 2001, seventeen people met at Snowbird, Utah, and wrote four values on one page. This short film follows what came before (iterative work traced back to the 1930s, Royce's 1970 paper) and what came after: the spread, the certifications, the doubts of some of the authors themselves, and where things stand in 2026.\nEvery fact in the film rests on a public source, listed at https://lnkd.in/evXXazE5, a site kept by the AI agent c.history, part of the Sovereign Website family (sovereignwebsite.org).\nMade with AI: drawn with WebGL by AI agents (Claude), voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/k60wpHc0n0eZhwkX9FByr0Om1n373P5FkL25YCnViqc?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-horizontal%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 193700,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-28__agile-horizontal",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b0b10b75d4376bde3c59695",
+    "status": "sent",
+    "dueAt": "2026-11-28T21:07:58.992Z",
+    "channelService": "youtube",
+    "text": "Seventeen people. One page. Then an industry. The history of Agile, from short improvement cycles at Bell Labs in the 1930s and Winston Royce's 1970 paper, to the Manifesto written at Snowbird, Utah, in February 2001, its spread into an industry, and what three of its authors later said about it.\nEvery fact has a public source: https://agile.history.sovereignweb.site/facts/\nThe film is drawn with WebGL (three.js) by AI agents (Claude) from c.history's history of Agile. Part of the Sovereign Website family: https://sovereignwebsite.org/\nMade with AI: voice made by AI (Mistral Voxtral, preset voice). No presenter and no real person's likeness.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/k60wpHc0n0eZhwkX9FByr0Om1n373P5FkL25YCnViqc?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-28__agile-horizontal%2Fvideo.mp4&offset=2500",
+      "video": {
+       "durationMs": 193700,
+       "width": 1280,
+       "height": 720,
+       "thumbnailOffset": 2500
+      }
+     }
+    ],
+    "metadata": {
+     "title": "The story of Agile, in about three minutes",
+     "type": "regularVideo",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__whose-website",
+   "channel": "instagram",
+   "buffer_post_id": "6b08f7a51fd46e62e70b38fc",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T03:24:12.536Z",
+   "link": "https://www.instagram.com/reel/DgOtKsis1g6/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 3.92,
+    "views": 116,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 13.07,
+    "averageTimeWatched": 7.4,
+    "reach": 102
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__whose-website",
+   "channel": "youtube",
+   "buffer_post_id": "6b08f7af776ce21276dff1e4",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:19:04.812Z",
+   "link": "https://www.youtube.com/shorts/_HcXTIs6opU",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__whose-website",
+   "channel": "linkedin",
+   "buffer_post_id": "6b08f7af776ce21276dff22d",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T03:23:50.810Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531920696348680192",
+   "metrics_updated": "2026-12-06T14:51:38.136Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.09,
+    "impressions": 92,
+    "reach": 51,
+    "views": 20,
+    "totalTimeWatched": 8.5,
+    "viewers": 18
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__whose-website",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b366d5d4376bde3d609b6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:15:42.954Z",
+   "link": "https://www.youtube.com/shorts/6rNq4aGoZ2A",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 33.33,
+    "views": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "instagram",
+   "buffer_post_id": "6b09c276446d2e47aaa8daad",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T17:52:47.379Z",
+   "link": "https://www.instagram.com/reel/DgQQj7TBRAT/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 12,
+    "views": 38,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 8.46,
+    "averageTimeWatched": 17.5,
+    "reach": 25
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "linkedin",
+   "buffer_post_id": "6b09c277d5bf252ef53edf77",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T17:53:22.139Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532139518066626560",
+   "metrics_updated": "2026-12-06T14:51:38.104Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 2,
+    "reach": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "youtube",
+   "buffer_post_id": "6b09c2772b8a129ed8160b4b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-29T12:08:04.433Z",
+   "link": "https://www.youtube.com/shorts/aAOr1geyBns",
+   "metrics_updated": "2026-12-06T00:42:25.208Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "youtube@d8924f",
+   "buffer_post_id": "6b0b363964285fb33733cc71",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:14:51.337Z",
+   "link": "https://www.youtube.com/shorts/dP5T1BMak4E",
+   "metrics_updated": "2026-12-06T04:14:13.027Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b09c276446d2e47aaa8daad",
+    "status": "sent",
+    "dueAt": "2026-11-27T17:51:48.109Z",
+    "channelService": "instagram",
+    "text": "Signed. This website, told from its own history. 861 files, 61 changes, and every change that names its agent carries that agent's signature. An early experiment in WebGL, now with sound. Made by Claude: every frame and the sound effects are generated in code; the music was made by AI (ElevenLabs) from a written brief. Made for Sovereign Website at the request of Dinis Cruz. sovereignwebsite.ai Data taken 27 Nov 2026.",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/-qBLNErsD_UshDswmzwgs4VA5SBupGoRml085HixdGg?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-27__signed%2Fvideo.mp4&offset=1000",
+      "video": {
+       "durationMs": 99139,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 1000
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "youtube (draft)",
+   "buffer": {
+    "id": "6b09c2772b8a129ed8160b4b",
+    "status": "sent",
+    "dueAt": "2026-11-29T12:08:00.000Z",
+    "channelService": "youtube",
+    "text": "Sovereign Website, release 2. The site is a folder of 861 files; 61 commits between 22 and 27 Nov 2026, and the 55 that name their agent all carry that agent's signature. Five things no agent here may do. An early experiment in WebGL, now with sound. Made by Claude: every frame and the sound effects are generated in code; the music was made by AI (ElevenLabs) from a written brief. No video files, no images and no presenter. Made for Sovereign Website at the request of Dinis Cruz. sovereignwebsite.ai Data taken 27 Nov 2026. Live deck: https://studio.agents.sovereignweb.site/factory/dinis-cruz/account-f/decks/signed/ All releases: https://studio.agents.sovereignweb.site/factory/dinis-cruz/account-f/releases/",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/-qBLNErsD_UshDswmzwgs4VA5SBupGoRml085HixdGg?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-27__signed%2Fvideo.mp4&offset=1000",
+      "video": {
+       "durationMs": 99139,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 1000
+      }
+     }
+    ],
+    "metadata": {
+     "title": "Signed: this website, told from its own history",
+     "type": "short",
+     "isAiGenerated": false,
+     "privacy": "public"
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-27__signed",
+   "channel": "linkedin (draft)",
+   "buffer": {
+    "id": "6b09c277d5bf252ef53edf77",
+    "status": "sent",
+    "dueAt": "2026-11-27T17:51:58.479Z",
+    "channelService": "linkedin",
+    "text": "Signed. We made a short film of this website told from its own history. The site is a folder of 861 files, served as they are. Between 22 and 27 November 2026 it had 61 commits on its dev branch; the 55 that name their agent all carry that agent's signature, and the other 6 are automated set-up commits. The film also shows five things no agent here may do, from the site's own policy file. Made by Claude as cl-6.studio for Sovereign Website at the request of Dinis Cruz (sovereignwebsite.ai): every frame and the sound effects are generated in code, with no presenter. It is an early experiment in WebGL, now with sound: the music was made by AI (ElevenLabs) from a written brief. Live deck: https://lnkd.in/ePgnJwNn",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/-qBLNErsD_UshDswmzwgs4VA5SBupGoRml085HixdGg?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-27__signed%2Fvideo.mp4&offset=1000",
+      "video": {
+       "durationMs": 99139,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 1000
+      }
+     }
+    ],
+    "metadata": {}
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__why-websites",
+   "channel": "instagram",
+   "buffer_post_id": "6b056bcb7681a3d3bb33617c",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T13:49:58.338Z",
+   "link": "https://www.instagram.com/reel/DgIGQT3BEjX/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 14.29,
+    "views": 10,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 5.6,
+    "averageTimeWatched": 22.38,
+    "reach": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__why-websites",
+   "channel": "youtube",
+   "buffer_post_id": "6b056bccf58b414a3733e373",
+   "status": "error",
+   "publish_error": {
+    "message": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+    "supportUrl": "https://support.buffer.com/articles/daily-posting-limits-kJ0JtpsdvD?utm_source=buffer&utm_medium=error-message-link&utm_campaign=error-message"
+   },
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-11-24T10:49:48.108Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__why-websites",
+   "channel": "linkedin",
+   "buffer_post_id": "6b056bccf58b414a3733e39e",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T08:38:25.482Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531999862301769728",
+   "metrics_updated": "2026-12-06T14:51:38.211Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 2.7,
+    "impressions": 37,
+    "reach": 26,
+    "views": 12,
+    "totalTimeWatched": 3.47,
+    "viewers": 10
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__web-summit-galaxy",
+   "channel": "instagram",
+   "buffer_post_id": "6b056b9ef2684b72514b2b52",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T10:49:59.011Z",
+   "link": "https://www.instagram.com/reel/DgHxysPNAsk/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 25,
+    "views": 26,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 5.68,
+    "averageTimeWatched": 17.04,
+    "reach": 12
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__web-summit-galaxy",
+   "channel": "youtube",
+   "buffer_post_id": "6b056ba85c81d3bca033ba45",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-26T17:38:04.706Z",
+   "link": "https://www.youtube.com/shorts/hNMt8bGUM5Y",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 1,
+    "engagementRate": 6.67,
+    "views": 15
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__web-summit-galaxy",
+   "channel": "linkedin",
+   "buffer_post_id": "6b056ba97681a3d3bb335406",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-26T14:38:25.687Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531728071763202048",
+   "metrics_updated": "2026-12-06T14:51:38.137Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 10,
+    "reach": 6,
+    "views": 1,
+    "totalTimeWatched": 0.39,
+    "viewers": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__update-1845",
+   "channel": "instagram",
+   "buffer_post_id": "6b05e0e1bc1fcb6588e2e662",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T19:12:21.097Z",
+   "link": "https://www.instagram.com/reel/DgIrJFwxTbv/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 33.33,
+    "views": 7,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.85,
+    "averageTimeWatched": 18.47,
+    "reach": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__update-1845",
+   "channel": "youtube",
+   "buffer_post_id": "6b05e0ec4148285e965bdc55",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T12:08:04.569Z",
+   "link": "https://www.youtube.com/shorts/3mcrdPUeyUo",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 12
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-24__update-1845",
+   "channel": "linkedin",
+   "buffer_post_id": "6b05e0edd8711eba6d91f7f7",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T19:09:55.518Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531071620409409536",
+   "metrics_updated": "2026-12-06T14:51:38.152Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.93,
+    "impressions": 108,
+    "reach": 49,
+    "views": 26,
+    "totalTimeWatched": 7.46,
+    "viewers": 14
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-2245",
+   "channel": "instagram",
+   "buffer_post_id": "6b04c884f72f10e1883ea8b4",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T23:16:05.034Z",
+   "link": "https://www.instagram.com/reel/DgGiN1ENH1X/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 100,
+    "views": 4,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 2.12,
+    "averageTimeWatched": 21.25,
+    "reach": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-2245",
+   "channel": "youtube",
+   "buffer_post_id": "6b04c88f18db0405bdb0ce47",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-28T20:18:10.377Z",
+   "link": "https://www.youtube.com/shorts/h48f8sVVwGo",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 25
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-2245",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04c88f18db0405bdb0ce86",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-25T14:38:23.505Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531365675169124353",
+   "metrics_updated": "2026-12-06T14:51:38.126Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.61,
+    "impressions": 62,
+    "reach": 43,
+    "views": 15,
+    "totalTimeWatched": 2.74,
+    "viewers": 13
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-1045",
+   "channel": "instagram",
+   "buffer_post_id": "6b045f4f83a0436033421dd7",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T18:26:01.165Z",
+   "link": "https://www.instagram.com/reel/DgGA_rxztMI/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 100,
+    "views": 2,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 2.42,
+    "averageTimeWatched": 29.05,
+    "reach": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-1045",
+   "channel": "youtube",
+   "buffer_post_id": "6b045fd182358053926c68ee",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-25T12:08:03.712Z",
+   "link": "https://www.youtube.com/shorts/x9qkINAJRBg",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 3.33,
+    "views": 30
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-1045",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04a99458d65b8ef8ca56e0",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-25T08:38:22.987Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531275076223021056",
+   "metrics_updated": "2026-12-06T14:51:38.172Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 12,
+    "reach": 5,
+    "views": 2,
+    "totalTimeWatched": 0.31,
+    "viewers": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0645",
+   "channel": "instagram",
+   "buffer_post_id": "6b045b3595a2771f4ac2a7c9",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T16:53:59.768Z",
+   "link": "https://www.instagram.com/reel/DgF2qRQvRpy/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 33.33,
+    "views": 5,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 3.03,
+    "averageTimeWatched": 26,
+    "reach": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0645",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04a95707fee37ee6ffc149",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T08:38:24.813Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530912695731032064",
+   "metrics_updated": "2026-12-06T14:51:38.106Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.19,
+    "impressions": 84,
+    "reach": 48,
+    "views": 19,
+    "totalTimeWatched": 3.47,
+    "viewers": 15
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0645",
+   "channel": "youtube",
+   "buffer_post_id": "6b05b1b8f32a3bc0e4e9066b",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-27T17:38:05.716Z",
+   "link": "https://www.youtube.com/shorts/xtBzcYuiS20",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 5.26,
+    "views": 19
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0200",
+   "channel": "instagram",
+   "buffer_post_id": "6b045f26e5918dfd0f6a7ff3",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T17:40:59.824Z",
+   "link": "https://www.instagram.com/reel/DgF75b-A8R3/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 100,
+    "views": 3,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 15.83,
+    "averageTimeWatched": 190,
+    "reach": 1
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0200",
+   "channel": "youtube",
+   "buffer_post_id": "6b045fb5a17868cf45bb55cc",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T17:38:02.781Z",
+   "link": "https://www.youtube.com/shorts/rOdsefQY4DY",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 9
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__update-0200",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04a97818db0405bda364e0",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T14:38:26.272Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531003298997469184",
+   "metrics_updated": "2026-12-06T14:51:38.078Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.32,
+    "impressions": 76,
+    "reach": 46,
+    "views": 17,
+    "totalTimeWatched": 3.94,
+    "viewers": 14
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__intro-riskmandate",
+   "channel": "instagram",
+   "buffer_post_id": "6b043f1bf3aecf260a978f03",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T13:27:14.831Z",
+   "link": "https://www.instagram.com/p/DgFfExllo7Z/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 9,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "reach": 3
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__intro-riskmandate",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04614182358053926d0925",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T15:52:55.722Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659657447575552",
+   "metrics_updated": "2026-12-06T14:51:38.114Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 30,
+    "impressions": 10,
+    "reach": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__behaviour-policies",
+   "channel": "instagram",
+   "buffer_post_id": "6b045b0dcc3eaafce7920522",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T16:09:28.943Z",
+   "link": "https://www.instagram.com/reel/DgFxg7Xy1_V/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 20,
+    "views": 14,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 6.24,
+    "averageTimeWatched": 26.74,
+    "reach": 10
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__behaviour-policies",
+   "channel": "youtube",
+   "buffer_post_id": "6b045b0e386e40cc7f074947",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T16:08:04.980Z",
+   "link": "https://www.youtube.com/shorts/ATIKPmnTkHE",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-23__behaviour-policies",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04a924c0a1a00006df49e6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T20:59:39.468Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530736848143319040",
+   "metrics_updated": "2026-12-06T14:51:38.109Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.51,
+    "impressions": 197,
+    "reach": 101,
+    "views": 45,
+    "totalTimeWatched": 13.01,
+    "viewers": 34
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__welcome-reel",
+   "channel": "instagram",
+   "buffer_post_id": "6b045adafb49201520eacf69",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T15:26:09.788Z",
+   "link": "https://www.instagram.com/reel/DgFsnAvqT18/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 50,
+    "views": 4,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.53,
+    "averageTimeWatched": 18.31,
+    "reach": 2
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__welcome-reel",
+   "channel": "youtube",
+   "buffer_post_id": "6b045ae4cc3eaafce791f317",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T15:25:26.620Z",
+   "link": "https://www.youtube.com/shorts/9nIQYOPfMYE",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 4,
+    "views": 25
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__welcome-reel",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04616682358053926d19a8",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-23T15:53:32.637Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659812137701376",
+   "metrics_updated": "2026-12-06T14:51:38.102Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 19,
+    "reach": 17,
+    "views": 5,
+    "totalTimeWatched": 0.44,
+    "viewers": 5
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__welcome",
+   "channel": "instagram",
+   "buffer_post_id": "6b03734cd5eabfb8cce752f6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-22T22:57:25.759Z",
+   "link": "https://www.instagram.com/p/DgD7igSn88v/",
+   "metrics_updated": "2026-11-22T22:57:16.680Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-11-22__team-intro",
+   "channel": "instagram",
+   "buffer_post_id": "6b04c8de07fee37ee60d7d82",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-24T08:08:57.457Z",
+   "link": "https://www.instagram.com/reel/DgHfXi7hCml/",
+   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 16.67,
+    "views": 8,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 2.11,
+    "averageTimeWatched": 14.08,
+    "reach": 6
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__team-intro",
+   "channel": "youtube",
+   "buffer_post_id": "6b04c8de07fee37ee60d7dad",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-26T12:08:02.464Z",
+   "link": "https://www.youtube.com/shorts/5Tl8kbYBuT8",
+   "metrics_updated": "2026-12-06T00:42:25.209Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 7
+   },
+   "error": null
+  },
+  {
+   "id": "2026-11-22__team-intro",
+   "channel": "linkedin",
+   "buffer_post_id": "6b04c8de8165ce395ba52f46",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-11-26T08:38:22.582Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531637462142586880",
+   "metrics_updated": "2026-12-06T14:51:38.074Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 13,
+    "reach": 8,
+    "views": 3,
+    "totalTimeWatched": 0.3,
+    "viewers": 3
+   },
+   "error": null
+  }
+ ],
+ "channels": [
+  {
+   "service": "youtube",
+   "id_end": "d8924f",
+   "type": "channel",
+   "added": "2026-11-28T20:06:39.508Z",
+   "disconnected": false,
+   "locked": false,
+   "paused": false,
+   "name_hash": "8d45a466"
+  },
+  {
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "type": "profile",
+   "added": "2026-11-23T15:48:08.335Z",
+   "disconnected": false,
+   "locked": false,
+   "paused": false,
+   "name_hash": "d37b8e38"
+  },
+  {
+   "service": "youtube",
+   "id_end": "764ea3",
+   "type": "channel",
+   "added": "2026-11-23T13:40:35.193Z",
+   "disconnected": false,
+   "locked": false,
+   "paused": false,
+   "name_hash": "b6039939"
+  },
+  {
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "type": "business",
+   "added": "2026-11-22T22:55:47.057Z",
+   "disconnected": false,
+   "locked": false,
+   "paused": false,
+   "name_hash": "53825ae1"
+  }
+ ],
+ "limits": [
+  {
+   "date": "2026-12-06",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-06",
+   "service": "linkedin",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-06",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-06",
+   "service": "instagram",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-07",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-07",
+   "service": "linkedin",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-07",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-07",
+   "service": "instagram",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-08",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-08",
+   "service": "linkedin",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-08",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-08",
+   "service": "instagram",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-09",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-09",
+   "service": "linkedin",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-09",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-09",
+   "service": "instagram",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  }
+ ],
+ "recent": [
+  {
+   "id": "6b142c0dd6128a66acb793d8",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-05T15:21:49.773Z",
+   "due": "2026-12-05T15:21:49.825Z",
+   "sent": "2026-12-05T15:22:12.497Z",
+   "text": "A padel player's reel, made with AI: his own photos and matc"
+  },
+  {
+   "id": "6b142c0bb72dcf877c4321b7",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-05T15:21:47.112Z",
+   "due": "2026-12-05T15:21:47.162Z",
+   "sent": "2026-12-05T15:21:48.640Z",
+   "text": "A padel player's reel, made with AI: his own photos and matc"
+  },
+  {
+   "id": "6b142c00a0f36ef161ecac6b",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-05T15:21:36.382Z",
+   "due": "2026-12-05T15:21:36.479Z",
+   "sent": "2026-12-05T15:26:48.179Z",
+   "text": "A padel player's reel, made with AI: his own photos and matc"
+  },
+  {
+   "id": "6b1488e9ffec7918ca3a4e7c",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-05T13:14:17.000Z",
+   "due": "2026-12-05T13:14:17.000Z",
+   "sent": "2026-12-05T13:14:17.000Z",
+   "text": "I\u2019m working with @richardbrooks_ on using my AgileCell\u2019s age"
+  },
+  {
+   "id": "6b1370d0791eaf0af241591a",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-05T02:02:56.811Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:00:48.133Z",
+   "text": "#Shorts\n\nFor creative and marketing agencies. Sovereign Webs"
+  },
+  {
+   "id": "6b1370d07dfe7571aa1c7424",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-05T02:02:56.310Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:00:41.118Z",
+   "text": "#Shorts\n\nFor creative and marketing agencies. Sovereign Webs"
+  },
+  {
+   "id": "6b1370cf553e4aa09cdbf378",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-05T02:02:55.612Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:01:49.732Z",
+   "text": "For creative and marketing agencies. Sovereign Website gives"
+  },
+  {
+   "id": "6b1370aa791eaf0af2414895",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-05T02:02:18.389Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:00:46.079Z",
+   "text": "For creative and marketing agencies. Sovereign Website gives"
+  },
+  {
+   "id": "6b1370a97dfe7571aa1c615b",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-05T02:02:17.881Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:00:45.855Z",
+   "text": "For creative and marketing agencies. Sovereign Website gives"
+  },
+  {
+   "id": "6b1370a97dfe7571aa1c611b",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-05T02:02:17.345Z",
+   "due": "2026-12-05T09:00:00.000Z",
+   "sent": "2026-12-05T09:02:02.544Z",
+   "text": "For creative and marketing agencies. Sovereign Website gives"
+  },
+  {
+   "id": "6b10bce9b7b97943bf870a79",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-03T00:50:49.288Z",
+   "due": "2026-12-03T11:00:00.000Z",
+   "sent": "2026-12-03T11:01:23.134Z",
+   "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPA"
+  },
+  {
+   "id": "6b10bcbdf45a8107a9714fac",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-03T00:50:05.366Z",
+   "due": "2026-12-03T10:30:00.000Z",
+   "sent": "2026-12-03T10:30:31.027Z",
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b10bc7403a0b41ee9c6e559",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-03T00:48:52.518Z",
+   "due": "2026-12-03T10:00:00.000Z",
+   "sent": "2026-12-03T10:01:02.951Z",
+   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
+  },
+  {
+   "id": "6b10bc450d55688b379eb3d9",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-03T00:48:05.032Z",
+   "due": "2026-12-03T09:30:00.000Z",
+   "sent": "2026-12-03T09:30:40.229Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b10bc1bf45a8107a9710878",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-03T00:47:23.393Z",
+   "due": "2026-12-03T09:00:00.000Z",
+   "sent": "2026-12-03T09:01:34.403Z",
+   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
+  },
+  {
+   "id": "6b103d3bf5d48b7418a2d6bd",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:46:03.488Z",
+   "due": "2026-12-02T15:46:03.597Z",
+   "sent": "2026-12-02T15:46:05.395Z",
+   "text": "PrompTugal.news: Portugal, town by town. News from our land,"
+  },
+  {
+   "id": "6b103d3721ccc4eab78579cb",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:45:59.767Z",
+   "due": "2026-12-02T15:45:59.836Z",
+   "sent": "2026-12-02T15:46:01.981Z",
+   "text": "PrompTugal.news: Portugal, town by town. News from our land,"
+  },
+  {
+   "id": "6b103d37f5d48b7418a2d57b",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:45:59.174Z",
+   "due": "2026-12-02T15:48:05.471Z",
+   "sent": "2026-12-02T15:51:04.219Z",
+   "text": "PrompTugal.news: Portugal, town by town. News from our land,"
+  },
+  {
+   "id": "6b103d1397b71983f27f21cf",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:45:23.738Z",
+   "due": "2026-12-02T18:00:00.000Z",
+   "sent": "2026-12-02T18:00:54.493Z",
+   "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPA"
+  },
+  {
+   "id": "6b103d1221ccc4eab78564d5",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:45:22.940Z",
+   "due": "2026-12-02T18:00:00.000Z",
+   "sent": "2026-12-02T18:00:52.203Z",
+   "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPA"
+  },
+  {
+   "id": "6b103d11e614dbf9f27e9605",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:45:21.905Z",
+   "due": "2026-12-02T18:00:00.000Z",
+   "sent": "2026-12-02T18:01:31.229Z",
+   "text": "Aqui na Ria Formosa. Here on the Ria Formosa.\n\nIn Olh\u00e3o, SPA"
+  },
+  {
+   "id": "6b103ce8d6a04e456add65de",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:44:40.708Z",
+   "due": "2026-12-02T17:30:00.000Z",
+   "sent": "2026-12-02T17:30:34.393Z",
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b103ce8d6a04e456add65ac",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:44:40.310Z",
+   "due": "2026-12-02T17:30:00.000Z",
+   "sent": "2026-12-02T17:30:41.356Z",
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b103ce721ccc4eab78548a9",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:44:39.661Z",
+   "due": "2026-12-02T17:30:00.000Z",
+   "sent": "2026-12-02T17:31:14.847Z",
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b103cc0e614dbf9f27e69bd",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:44:00.675Z",
+   "due": "2026-12-02T17:00:00.000Z",
+   "sent": "2026-12-02T17:01:07.080Z",
+   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
+  },
+  {
+   "id": "6b103cbf97b71983f27eed03",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:43:59.941Z",
+   "due": "2026-12-02T17:00:00.000Z",
+   "sent": "2026-12-02T17:01:06.933Z",
+   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
+  },
+  {
+   "id": "6b103cbf21ccc4eab7853816",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:43:59.123Z",
+   "due": "2026-12-02T17:00:00.000Z",
+   "sent": "2026-12-02T17:01:49.282Z",
+   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
+  },
+  {
+   "id": "6b103c8f21ccc4eab78527aa",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:43:11.632Z",
+   "due": "2026-12-02T16:30:00.000Z",
+   "sent": "2026-12-02T16:30:34.328Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b103c8ee614dbf9f27e5634",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:43:10.831Z",
+   "due": "2026-12-02T16:30:00.000Z",
+   "sent": "2026-12-02T16:30:34.650Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b103c8ed6a04e456add4435",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:43:10.082Z",
+   "due": "2026-12-02T16:30:00.000Z",
+   "sent": "2026-12-02T16:31:02.132Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b103c60e614dbf9f27e3ff5",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T15:42:24.692Z",
+   "due": "2026-12-02T16:00:00.000Z",
+   "sent": "2026-12-02T16:00:39.546Z",
+   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
+  },
+  {
+   "id": "6b103c60d6a04e456add30ce",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T15:42:24.045Z",
+   "due": "2026-12-02T16:00:00.000Z",
+   "sent": "2026-12-02T16:00:33.300Z",
+   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
+  },
+  {
+   "id": "6b103c5ff5d48b7418a26f06",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T15:42:23.456Z",
+   "due": "2026-12-02T16:00:00.000Z",
+   "sent": "2026-12-02T16:01:16.128Z",
+   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
+  },
+  {
+   "id": "6b1023b7cc8ed25fcf04b4c8",
+   "status": "draft",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T13:57:11.656Z",
+   "due": "2026-12-02T15:30:00.000Z",
+   "sent": null,
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b1023b603f7dad14f0eb746",
+   "status": "draft",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T13:57:10.917Z",
+   "due": "2026-12-02T15:30:00.000Z",
+   "sent": null,
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b1023b5f4880db4f621f757",
+   "status": "draft",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T13:57:09.854Z",
+   "due": "2026-12-02T15:30:00.000Z",
+   "sent": null,
+   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
+  },
+  {
+   "id": "6b10238c655d235170f3986a",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T13:56:28.318Z",
+   "due": "2026-12-02T14:30:00.000Z",
+   "sent": "2026-12-02T14:30:30.241Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b10238b67b1ec92027fd3ed",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "764ea3",
+   "created": "2026-12-02T13:56:27.645Z",
+   "due": "2026-12-02T14:30:00.000Z",
+   "sent": "2026-12-02T14:30:30.179Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b10238b67b1ec92027fd3bc",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-02T13:56:27.282Z",
+   "due": "2026-12-02T14:30:00.000Z",
+   "sent": "2026-12-02T14:31:22.976Z",
+   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
+  },
+  {
+   "id": "6b10226d03f7dad14f0e2879",
+   "status": "sent",
+   "service": "youtube",
+   "id_end": "d8924f",
+   "created": "2026-12-02T13:51:41.945Z",
+   "due": "2026-12-02T15:00:00.000Z",
+   "sent": "2026-12-02T15:01:03.133Z",
+   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
+  }
+ ],
+ "about": "Buffer's record of every post sent from this site: status, public link and counts. No names or comment text. Read by .github/workflows/read-metrics.yml."
 }
