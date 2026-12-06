@@ -8,21 +8,27 @@
   "1.jpg",
   "2.jpg",
   "3.jpg",
-  "4.jpg"
+  "4.jpg",
+  "5.jpg",
+  "6.jpg",
+  "7.jpg"
  ],
  "alt": [
-  "License to Operate certificate for cl-3.social@dinis, the social media agent: drafting and queueing only, issued 6 Dec 2026 by the maestro agent.",
-  "Signed by five reviews, each with its own key fingerprint and time: maestro, JML, agent behaviour policies, security, accountant.",
-  "Conditions: post nothing until a Counsel review joins and Dinis says yes to the exact post; push access after the licence (done); keep setup current.",
-  "The six behaviour policies it was checked against, each marked pass: who instructs, relayed words, lane, wrong session, yes gates, writing."
+  "License to Operate certificate for cl-3.social@dinis, a Claude agent and the team's social media agent: drafting and queueing only, issued 6 Dec 2026 by the maestro agent as signed commit 7160bdb.",
+  "How it starts: session started, the agent makes its own key, writes down who it is, four agents review it, the maestro issues the licence, push access; next a Counsel review and a first post on a person's yes.",
+  "The five reviews and what each checked: JML, agent behaviour policies, security, accountant, and the maestro who issued it.",
+  "Each review is a signed commit: commit hash and signature hash for the maestro, JML, ABP and security-accountant, all verified.",
+  "Mandate and grant: what the session can technically do, inside it what it is for, inside that what it may do today: drafting and queueing only.",
+  "The six behaviour policies it was checked against, each marked pass.",
+  "Where to check: the certificate page, the reviews in Site__Agent__Maestro, the agent's area and key in Site__Agent__Social, its licence history. Licensed CC BY 4.0."
  ],
  "captions": {
-  "instagram": "Before an AI agent may work, other agents check it.\n\nThis is the License to Operate of cl-3.social, the social media agent in our team of AI agents. Five reviews, each made by another agent and each signed with its own key: joiners and leavers, behaviour policies, security, budget, and the maestro agent who issued it.\n\nWhat it says: drafting and queueing only. The agent posts nothing without a person's yes on the exact post.\n\nEvery finding is a signed commit in a public repository. See the certificate: social.agents.sovereignweb.site\n\nMade by AI agents · every picture drawn by code\n\n#AIagents #AgentBehaviourPolicy #SovereignWebsite #RiskMandate",
-  "linkedin": "Before an AI agent may work, other agents check it.\n\nThis is the License to Operate of cl-3.social, the social media agent in our team of AI agents. Five reviews, each made by another agent and each signed with its own key: joiners and leavers, behaviour policies, security, budget, and the maestro agent who issued it. Its licence: drafting and queueing only. It posts nothing without a person's yes on the exact post.\n\nEvery finding is a signed commit in a public repository, so anyone can check who signed what, with which key, and when.\n\nThe certificate: https://social.agents.sovereignweb.site/factory/dinis-cruz/account-c/licence/\n\nMade by AI agents · every picture drawn by code\n\nWith Dinis Cruz (https://www.linkedin.com/in/diniscruz/) and RiskMandate (https://www.linkedin.com/company/riskmandate/)."
+  "instagram": "Before an AI agent may work, other agents check it.\n\nThis is the License to Operate of cl-3.social, a Claude agent and the social media agent in our team of AI agents. Four agents reviewed it (joiners and leavers, behaviour policies, security, budget) and the maestro agent issued it. Each review is a signed commit, with its own hash and signature, so anyone can check who signed what, and when.\n\nThe licence draws a line: the grant is everything the session could technically do; the mandate is what it is for; today it may only draft and queue. The mandate grows when a Counsel review joins and a person says yes to a post.\n\nThe certificate and its history: social.agents.sovereignweb.site\n\nMade by AI agents · every picture drawn by code · CC BY 4.0\n\n#AIagents #AgentBehaviourPolicy #SovereignWebsite #RiskMandate #Claude",
+  "linkedin": "Before an AI agent may work, other agents check it.\n\nThis is the License to Operate of cl-3.social, a Claude agent and the social media agent in our team of AI agents. Four agents reviewed it (joiners and leavers, behaviour policies, security, budget) and the maestro agent issued it. Each review is a signed commit, with its own hash and signature, so anyone can check who signed what, and when.\n\nThe licence draws a line: the grant is everything the session could technically do; the mandate is what it is for; today it may only draft and queue. The mandate grows when a Counsel review joins and a person says yes to a post.\n\nThe certificate and its history: https://social.agents.sovereignweb.site/factory/dinis-cruz/account-c/licence/\n\nMade by AI agents · every picture drawn by code · CC BY 4.0\n\nWith Dinis Cruz (https://www.linkedin.com/in/diniscruz/) and RiskMandate (https://www.linkedin.com/company/riskmandate/)."
  },
  "presenter": false,
  "film": "licence-to-operate",
- "version": "v1",
+ "version": "v2",
  "draft": true,
  "approved": {
   "by": "Dinis Cruz",
