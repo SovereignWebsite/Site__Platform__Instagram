@@ -28,5 +28,15 @@
  "source": "Repost of 2026-11-22__team-intro: its own media and caption, unchanged; source and credits as in that post.",
  "alt": [
   "An animated Reel: Conductor, a synthetic robot presenter with a clock for a face, introduces the Sovereign Website agents while a board above lights up each role in turn: conductor, factory, sites, design, security, hub, observability, library, Instagram and studio, each with its own key, inside a policy."
- ]
+ ],
+ "drafts": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15f672e154bdb5d431b27e",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47719231038",
+    "saved_at": "2026-12-06T23:58Z"
+   }
+  }
+ }
 }

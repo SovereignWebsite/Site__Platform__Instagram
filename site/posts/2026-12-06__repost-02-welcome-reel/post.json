@@ -28,5 +28,15 @@
  "source": "Repost of 2026-11-22__welcome-reel: its own media and caption, unchanged; source and credits as in that post.",
  "alt": [
   "An animated Reel: The Guide, a synthetic presenter with round glasses and a green jumper, explains Sovereign Website while drawings above him show a team of agents building a site, five designs with one picked, files, history and address, a site moving between hosts, checks ticking, and a Yes button approving a post."
- ]
+ ],
+ "drafts": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15f591e154bdb5d4314594",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47718877528",
+    "saved_at": "2026-12-06T23:58Z"
+   }
+  }
+ }
 }

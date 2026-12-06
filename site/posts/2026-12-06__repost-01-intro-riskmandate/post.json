@@ -31,5 +31,15 @@
   "Hello. We are RiskMandate. We can control your agents. From one to hundreds. Six synthetic presenters.",
   "Every agent gets a written policy: 191 behaviour policies, 2,262 agent runs with reports, 2,980 actions outside an agent's grant seen and recorded.",
   "Right now: Sovereign Website, a team of AI agents that builds websites people own."
- ]
+ ],
+ "drafts": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15f56fe154bdb5d43130b8",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47718821962",
+    "saved_at": "2026-12-06T23:58Z"
+   }
+  }
+ }
 }
