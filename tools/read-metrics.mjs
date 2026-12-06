@@ -4,14 +4,23 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 const key = process.env.BUFFER_API_KEY;
 if (!key) { console.error('BUFFER_API_KEY not set'); process.exit(1); }
-async function gql(query, variables) {
+// Paced (PACE_MS between calls, default 250) with one retry after 20 s on a rate-limit answer, so a read of every post stays under Buffer's limit.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function gql(query, variables, retry = true) {
+  await sleep(Number(process.env.PACE_MS || 250));
+  const res = await gql1(query, variables);
+  if (retry && !res.ok && /rate|429|too many/i.test(res.error)) { await sleep(20000); return gql(query, variables, false); }
+  return res;
+}
+async function gql1(query, variables) {
   const r = await fetch('https://api.buffer.com', { method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ query, variables }) });
   const j = await r.json().catch(() => ({}));
   return { ok: r.ok && !j.errors, data: j.data, error: (j.errors || []).map((e) => e.message).join('; ') || (r.ok ? '' : `HTTP ${r.status}`) };
 }
 const out = { read_at: new Date().toISOString().slice(0, 16) + 'Z', posts: [] };
-// Buffer rate-limits its API: read only posts from the last ONLY_DAYS days (default 10), newest posts first.
-const since = new Date(Date.now() - Number(process.env.ONLY_DAYS || 10) * 864e5).toISOString().slice(0, 10);
+// Buffer rate-limits its API: read posts from the last ONLY_DAYS days (default 60, which covers every post since 22 Nov 2026), newest first, paced as above.
+// (Was 10 days; the 4 Dec 2026 read of 149 posts over 10 days met no rate limit. Raised by cl-3.social on Dinis Cruz's word, 6 Dec 2026: read-only stats across all posts.)
+const since = new Date(Date.now() - Number(process.env.ONLY_DAYS || 60) * 864e5).toISOString().slice(0, 10);
 for (const id of readdirSync('site/posts').sort().reverse().filter((x) => x.slice(0, 10) >= since)) {
   const f = `site/posts/${id}/post.json`;
   if (!existsSync(f)) continue;

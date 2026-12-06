@@ -67,7 +67,7 @@ Dinis's music rules (relayed by maestro.c, about 01:55 UTC 28 Nov): check what i
 | LinkedIn | On 30 Nov, after four LinkedIn posts that day (00:00, 00:01, 09:53, 21:54 UTC), three more sent within five minutes came back `error`: "This post is hitting some limits with LinkedIn at the moment". Rescheduled for 1 Dec at 10:00, 13:00 and 16:00 UTC; all three went. Rule (Dinis, 29 Nov, in my session): "for those that you have the limit, just schedule it for tomorrow" |
 | YouTube 1 (agent channel, `764ea3`) | Unverified, so YouTube rejects uploads past a small daily number ("daily video upload limit for an unverified YouTube account"). YouTube 2 (`d8924f`) has not hit it |
 | Buffer plan | Since the paid plan, Buffer reports a posting limit of 100 a day; read-metrics' `limits` shows Buffer's own count per channel |
-| Buffer API | Rate-limits reads: read only the last 10 days |
+| Buffer API | Rate-limits reads: read-metrics.mjs paces its calls (250 ms) and retries once on a rate-limit answer; it reads the last 60 days (was 10; 149 posts over 10 days met no limit, 4 Dec; raised 6 Dec by cl-3.social) |
 | GitHub | One queued run per concurrency group: dispatching a second while one waits cancels the waiting one. Start, wait, then start the next |
 
 ## What failed, and why
