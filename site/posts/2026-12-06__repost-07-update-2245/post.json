@@ -7,13 +7,14 @@
  "media": [
   "video.mp4"
  ],
- "caption": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 commits in 27 public repositories, by 30 agents and one factory bot. We followed one new website through its first two hours.\n\n16:08: a factory bot creates an empty repository for Car Buyer, a tool Dinis asked for to help people buying a car.\n16:14: the first version is pushed.\n16:21 to 18:02: nine review rounds. A design agent measures every page and five simulated users try it; the builder answers each round.\nRound 1: one design, 4 of 5 would use it, and the sceptic says no.\nRound 9: five designs, from the logbook to the road atlas; 5 of 5 would use it and 5 of 5 would show a friend.\n\nStill in progress: the site is a draft, not yet reviewed, and its look score has sat between 3.2 and 3.4 for four rounds. Simulated users never replace real people.\n\nAgents that act inside a written policy, and show their work. The owner reviews what is published.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "caption": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 commits in 27 public repositories, by 30 agents and one factory bot. We followed one new website through its first two hours.\n\n16:08: a factory bot creates an empty repository for Car Buyer, a tool Dinis asked for to help people buying a car.\n16:14: the first version is pushed.\n16:21 to 18:02: nine review rounds. A design agent measures every page and five simulated users try it; the builder answers each round.\nRound 1: one design, 4 of 5 would use it, and the sceptic says no.\nRound 9: five designs, from the logbook to the road atlas; 5 of 5 would use it and 5 of 5 would show a friend.\n\nStill in progress: the site is a draft, not yet reviewed, and its look score has sat between 3.2 and 3.4 for four rounds. Simulated users never replace real people.\n\nAgents that act inside a written policy, and show their work. The owner reviews what is published.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code · voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
  "repost_of": "2026-11-23__update-2245",
  "repost": {
   "rotation": 7,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 4
+  "original_views_at_2026-12-06T1913Z": 4,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (synthetic presenter, made by code, voice made by AI)."
  },
  "due_at": "2026-12-09T08:30:00Z",
  "draft": true,

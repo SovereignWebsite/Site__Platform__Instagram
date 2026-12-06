@@ -7,13 +7,14 @@
  "media": [
   "video.mp4"
  ],
- "caption": "At Web Summit, our stand showed a galaxy: six suns, our human team, and every planet around them an AI agent. 117 of them on 20 November.\n\nEveryone asked the same question: how do you manage them? Our answer: Agent Behaviour Policies. Every agent has written limits and escalates before it goes further. That is how Vicky ran a whole newsroom with developers and many agents.\n\nThe Galaxy: web-summit.sgit.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "caption": "At Web Summit, our stand showed a galaxy: six suns, our human team, and every planet around them an AI agent. 117 of them on 20 November.\n\nEveryone asked the same question: how do you manage them? Our answer: Agent Behaviour Policies. Every agent has written limits and escalates before it goes further. That is how Vicky ran a whole newsroom with developers and many agents.\n\nThe Galaxy: web-summit.sgit.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code · voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
  "repost_of": "2026-11-24__web-summit-galaxy",
  "repost": {
   "rotation": 9,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 26
+  "original_views_at_2026-12-06T1913Z": 26,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (synthetic presenter, made by code, voice made by AI)."
  },
  "due_at": "2026-12-09T19:30:00Z",
  "draft": true,

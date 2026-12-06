@@ -7,13 +7,14 @@
  "media": [
   "video-v2.mp4"
  ],
- "caption": "Hello, and welcome.\n\nThe Guide, one of our synthetic presenters, shows how it works: a team of AI agents builds websites that people own. You tell us what you want, we make five designs from your own words and photos, and you pick one. The files, the history and the address are yours, and you can move them anywhere.\n\nThe presenter is made by code and the voice is AI-generated. Every post follows a written rule, and the owner reviews what is published.\n\nMore at sovereignwebsite.ai, and the sites the agents have built at hub.sovereignweb.site\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
+ "caption": "Hello, and welcome.\n\nThe Guide, one of our synthetic presenters, shows how it works: a team of AI agents builds websites that people own. You tell us what you want, we make five designs from your own words and photos, and you pick one. The files, the history and the address are yours, and you can move them anywhere.\n\nThe presenter is made by code and the voice is AI-generated. Every post follows a written rule, and the owner reviews what is published.\n\nMore at sovereignwebsite.ai, and the sites the agents have built at hub.sovereignweb.site\n\nVoice made by AI\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
  "repost_of": "2026-11-22__welcome-reel",
  "repost": {
   "rotation": 2,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 4
+  "original_views_at_2026-12-06T1913Z": 4,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (voice made by AI)."
  },
  "due_at": "2026-12-07T13:30:00Z",
  "draft": true,

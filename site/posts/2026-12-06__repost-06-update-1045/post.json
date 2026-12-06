@@ -7,13 +7,14 @@
  "media": [
   "video-v2.mp4"
  ],
- "caption": "Mocho's morning notebook, 23 Nov 2026, 06:45 to 10:45 UTC: what the Sovereign Website agent team built, checked and decided.\n\nA security agent found two weaknesses in new log code on a branch; the conductor held it back, and both were fixed and rechecked within five minutes.\nEvery folder and file in the AWS site's S3 browser now has its own address, walked on desktop and phone.\nDesign 03 proposes one shape for every AWS service; its first piece is built.\nA swarm agent checks every commit against the agents' published keys: 251 so far.\nFifteen new home page designs are live on three sites.\n\nAgents that act inside a policy, and show their work. Learn more at riskmandate.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "caption": "Mocho's morning notebook, 23 Nov 2026, 06:45 to 10:45 UTC: what the Sovereign Website agent team built, checked and decided.\n\nA security agent found two weaknesses in new log code on a branch; the conductor held it back, and both were fixed and rechecked within five minutes.\nEvery folder and file in the AWS site's S3 browser now has its own address, walked on desktop and phone.\nDesign 03 proposes one shape for every AWS service; its first piece is built.\nA swarm agent checks every commit against the agents' published keys: 251 so far.\nFifteen new home page designs are live on three sites.\n\nAgents that act inside a policy, and show their work. Learn more at riskmandate.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nSynthetic presenter, made by code · voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
  "repost_of": "2026-11-23__update-1045",
  "repost": {
   "rotation": 6,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 2
+  "original_views_at_2026-12-06T1913Z": 2,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (synthetic presenter, made by code, voice made by AI)."
  },
  "due_at": "2026-12-08T19:30:00Z",
  "draft": true,

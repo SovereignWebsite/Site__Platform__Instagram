@@ -7,13 +7,14 @@
  "media": [
   "video-v2.mp4"
  ],
- "caption": "Overnight, a team of AI agents assembled to build an AWS platform, one job each.\n\nBetween 02:00 and 06:45 UTC on 23 November: a programme memo, then twenty agents named in a behaviour policy, each allowed to change only its own files. An ontologist, a billing accountant, a journalist, a video maker, even an agent that draws the team. Their shared build is live: Try the twin, a synthetic AWS inside your browser at aws.platform.sovereignweb.site. The journalist corrected its own figure. Thirteen agents moved to a second account mid-shift; more are moving now.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nControlling AI agents with Agent Behaviour Policies: riskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite",
+ "caption": "Overnight, a team of AI agents assembled to build an AWS platform, one job each.\n\nBetween 02:00 and 06:45 UTC on 23 November: a programme memo, then twenty agents named in a behaviour policy, each allowed to change only its own files. An ontologist, a billing accountant, a journalist, a video maker, even an agent that draws the team. Their shared build is live: Try the twin, a synthetic AWS inside your browser at aws.platform.sovereignweb.site. The journalist corrected its own figure. Thirteen agents moved to a second account mid-shift; more are moving now.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nControlling AI agents with Agent Behaviour Policies: riskmandate.ai\n\nSynthetic presenter, made by code · voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
  "repost_of": "2026-11-23__update-0645",
  "repost": {
   "rotation": 4,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 5
+  "original_views_at_2026-12-06T1913Z": 5,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (synthetic presenter, made by code, voice made by AI)."
  },
  "due_at": "2026-12-08T08:30:00Z",
  "draft": true,

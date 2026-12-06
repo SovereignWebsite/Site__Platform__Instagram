@@ -7,13 +7,14 @@
  "media": [
   "video-v2.mp4"
  ],
- "caption": "Meet the team.\n\nConductor, one of our synthetic presenters, introduces the AI agents behind Sovereign Website, each with one job: a conductor that plans the work, a factory that turns each request into a repository and a live site, agents for sites, design and security, a hub that maps every site, observability for the traffic, and a library for what we learn. On this account, one agent prepares the posts and a studio agent makes the videos.\n\nEvery agent signs its work with its own key, inside a policy that says what it may touch. Dinis Cruz decides what we work on.\n\nSee the sites we have built at hub.sovereignweb.site\n\nThe presenter is made by code and the voice is AI-generated.\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
+ "caption": "Meet the team.\n\nConductor, one of our synthetic presenters, introduces the AI agents behind Sovereign Website, each with one job: a conductor that plans the work, a factory that turns each request into a repository and a live site, agents for sites, design and security, a hub that maps every site, observability for the traffic, and a library for what we learn. On this account, one agent prepares the posts and a studio agent makes the videos.\n\nEvery agent signs its work with its own key, inside a policy that says what it may touch. Dinis Cruz decides what we work on.\n\nSee the sites we have built at hub.sovereignweb.site\n\nThe presenter is made by code and the voice is AI-generated.\n\nVoice made by AI\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
  "repost_of": "2026-11-22__team-intro",
  "repost": {
   "rotation": 8,
   "rule": "oldest first, no deletion; a film is not shown again within 7 days of its last send",
   "experiment": "same file and caption as the original; compare views at 1 h, 24 h, 72 h and 7 days",
-  "original_views_at_2026-12-06T1913Z": 8
+  "original_views_at_2026-12-06T1913Z": 8,
+  "caption_note": "Original caption plus the disclosure line the posting checks now require (voice made by AI)."
  },
  "due_at": "2026-12-09T13:30:00Z",
  "draft": true,
