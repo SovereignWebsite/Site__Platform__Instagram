@@ -34,5 +34,27 @@
   "title": "Factory City: ten days of the Sovereign Website factory building itself (AI-made rock)",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b1640c6117ae9adccf48bcb",
+    "sent_at": "2026-12-07T05:15Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47754748197"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b1640c81c7bb424031b00c7",
+    "sent_at": "2026-12-07T05:15Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47754748197"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b1640cbf99f6face40908af",
+    "sent_at": "2026-12-07T05:15Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47754748197"
+   }
+  }
+ }
 }
