@@ -34,5 +34,27 @@
   "title": "Factory City: ten days of the factory building itself #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b16457c171fd13e2f69e92b",
+    "sent_at": "2026-12-07T05:35Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47757286033"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b16458885735df2139740ec",
+    "sent_at": "2026-12-07T05:35Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47757286033"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b16458bd51de05ba6559e80",
+    "sent_at": "2026-12-07T05:35Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47757286033"
+   }
+  }
+ }
 }
