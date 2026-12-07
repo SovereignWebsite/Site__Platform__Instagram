@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-06T19:13Z",
+ "read_at": "2026-12-07T00:28Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -2074,6 +2074,307 @@
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535000581426524160",
      "at": "2026-12-05T15:22:12.497Z",
      "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__licence-to-operate",
+   "film": "licence-to-operate",
+   "cut": null,
+   "version": "v0.1 (7 Dec 2026)",
+   "kind": "carousel",
+   "title": "Before an AI agent may work, other agents check it.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__licence-to-operate/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/p/DgoIQC8FQ6U/",
+     "at": "2026-12-07T00:21:18.331Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535498589762961408",
+     "at": "2026-12-07T00:21:06.902Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "YouTube takes a Reel (one MP4) only (tools/ig-post.mjs)"
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "YouTube takes a Reel (one MP4) only (tools/ig-post.mjs)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-01-intro-riskmandate",
+   "film": null,
+   "cut": null,
+   "version": null,
+   "kind": "carousel",
+   "title": "Hello. We are RiskMandate.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-01-intro-riskmandate/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "YouTube takes a Reel (one MP4) only (tools/ig-post.mjs)"
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "YouTube takes a Reel (one MP4) only (tools/ig-post.mjs)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-02-welcome-reel",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "Hello, and welcome.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-02-welcome-reel/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-03-behaviour-policies",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "Who keeps dozens of AI agents in line? A written policy.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-03-behaviour-policies/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-04-update-0645",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "Overnight, a team of AI agents assembled to build an AWS platform, one job each.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-04-update-0645/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-05-update-0200",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "That night, nothing posted without a yes. That was the rule as the agent team got its own Instagram ",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-05-update-0200/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-06-update-1045",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "Mocho's morning notebook, 23 Nov 2026, 06:45 to 10:45 UTC: what the Sovereign Website agent team bui",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-06-update-1045/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-07-update-2245",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 commits in 27 public repositories, by 30",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-07-update-2245/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-08-team-intro",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "Meet the team.",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-08-team-intro/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06__repost-09-web-summit-galaxy",
+   "film": null,
+   "cut": "vertical",
+   "version": null,
+   "kind": "reel",
+   "title": "At Web Summit, our stand showed a galaxy: six suns, our human team, and every planet around them an ",
+   "sha256": [],
+   "captions": "site/posts/2026-12-06__repost-09-web-summit-galaxy/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": null,
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
     }
    ]
   }

@@ -87,14 +87,16 @@
     "buffer_post_id": "6b15fbd3e64ea5ccb4f7a199",
     "due_at": "2026-12-07T00:20:35Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47721689821",
-    "sent_at": "2026-12-07T00:21:18Z"
+    "sent_at": "2026-12-07T00:21:18Z",
+    "url": "https://www.instagram.com/p/DgoIQC8FQ6U/"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b15fbdde154bdb5d43523e6",
     "due_at": "2026-12-07T00:20:45Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47721689821",
-    "sent_at": "2026-12-07T00:21:06Z"
+    "sent_at": "2026-12-07T00:21:06Z",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535498589762961408"
    }
   }
  }

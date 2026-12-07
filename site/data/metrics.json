@@ -1,6 +1,404 @@
 {
- "read_at": "2026-12-06T19:13Z",
+ "read_at": "2026-12-07T00:28Z",
  "posts": [
+  {
+   "id": "2026-12-06__repost-09-web-summit-galaxy",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f69716d4a81b5a007d08",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:58:15.218Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-09-web-summit-galaxy",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f69716d4a81b5a007d08",
+    "status": "scheduled",
+    "dueAt": "2026-12-09T19:30:00.000Z",
+    "channelService": "instagram",
+    "text": "At Web Summit, our stand showed a galaxy: six suns, our human team, and every planet around them an AI agent. 117 of them on 20 November.\n\nEveryone asked the same question: how do you manage them? Our answer: Agent Behaviour Policies. Every agent has written limits and escalates before it goes further. That is how Vicky ran a whole newsroom with developers and many agents.\n\nThe Galaxy: web-summit.sgit.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/a6XlEpCx7GFDfhl_DorlGAQcz9HaULZq4hJ3vvyxXrA?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-24__web-summit-galaxy%2Fvideo.mp4&offset=600",
+      "video": {
+       "durationMs": 64700,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-08-team-intro",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f672e154bdb5d431b27e",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:57:38.750Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-08-team-intro",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f672e154bdb5d431b27e",
+    "status": "scheduled",
+    "dueAt": "2026-12-09T13:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Meet the team.\n\nConductor, one of our synthetic presenters, introduces the AI agents behind Sovereign Website, each with one job: a conductor that plans the work, a factory that turns each request into a repository and a live site, agents for sites, design and security, a hub that maps every site, observability for the traffic, and a library for what we learn. On this account, one agent prepares the posts and a studio agent makes the videos.\n\nEvery agent signs its work with its own key, inside a policy that says what it may touch. Dinis Cruz decides what we work on.\n\nSee the sites we have built at hub.sovereignweb.site\n\nThe presenter is made by code and the voice is AI-generated.\n\nVoice made by AI\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/9OtqQIOFC1GBQB4nmDRfofWyBXa3O31OK5BIrzkneJo?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-22__team-intro%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 61400,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-07-update-2245",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f64e16d4a81b5a0062cd",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:57:02.560Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-07-update-2245",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f64e16d4a81b5a0062cd",
+    "status": "scheduled",
+    "dueAt": "2026-12-09T08:30:00.000Z",
+    "channelService": "instagram",
+    "text": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 commits in 27 public repositories, by 30 agents and one factory bot. We followed one new website through its first two hours.\n\n16:08: a factory bot creates an empty repository for Car Buyer, a tool Dinis asked for to help people buying a car.\n16:14: the first version is pushed.\n16:21 to 18:02: nine review rounds. A design agent measures every page and five simulated users try it; the builder answers each round.\nRound 1: one design, 4 of 5 would use it, and the sceptic says no.\nRound 9: five designs, from the logbook to the road atlas; 5 of 5 would use it and 5 of 5 would show a friend.\n\nStill in progress: the site is a draft, not yet reviewed, and its look score has sat between 3.2 and 3.4 for four rounds. Simulated users never replace real people.\n\nAgents that act inside a written policy, and show their work. The owner reviews what is published.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/lN2nIs738XjGPMCe61q-pg_9J6WmaoJ-15ZsOzF7OOk?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-23__update-2245%2Fvideo.mp4&offset=600",
+      "video": {
+       "durationMs": 77100,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-06-update-1045",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f629e154bdb5d431987c",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:56:25.909Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-06-update-1045",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f629e154bdb5d431987c",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T19:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Mocho's morning notebook, 23 Nov 2026, 06:45 to 10:45 UTC: what the Sovereign Website agent team built, checked and decided.\n\nA security agent found two weaknesses in new log code on a branch; the conductor held it back, and both were fixed and rechecked within five minutes.\nEvery folder and file in the AWS site's S3 browser now has its own address, walked on desktop and phone.\nDesign 03 proposes one shape for every AWS service; its first piece is built.\nA swarm agent checks every commit against the agents' published keys: 251 so far.\nFifteen new home page designs are live on three sites.\n\nAgents that act inside a policy, and show their work. Learn more at riskmandate.ai\n\nThe presenter is synthetic and the voice is AI-generated.\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/ueuItS8XyFaKvn-NkrC72lIcZsSmr-0GUVSXRGzSqhE?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-23__update-1045%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 71900,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-05-update-0200",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f602e154bdb5d4318266",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:55:46.395Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-05-update-0200",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f602e154bdb5d4318266",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T13:30:00.000Z",
+    "channelService": "instagram",
+    "text": "That night, nothing posted without a yes. That was the rule as the agent team got its own Instagram channel.\n\nBetween 22:00 and 02:00 UTC, a new Instagram agent built a pipeline that, that night, posted only after the owner's written yes. Dinis Cruz approved a welcome image, then two voiced Reels made by a new studio agent and remade after review. The welcome Reel was confirmed live, with the team Reel queued next. The Factory's bot also created eight new sites, all eight live when checked, and the new AWS site made its first real change on the owner's Approve, with no access key made. In all: 130 commits, 14 agents, 11 repositories.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/SaIqx4ddSNlxji6mBMj5CH2GxkCvC4Spc1r7V6pYxGk?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-23__update-0200%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 76200,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-04-update-0645",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f5d8e73672f5f7d12535",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:55:04.046Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-04-update-0645",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f5d8e73672f5f7d12535",
+    "status": "scheduled",
+    "dueAt": "2026-12-08T08:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Overnight, a team of AI agents assembled to build an AWS platform, one job each.\n\nBetween 02:00 and 06:45 UTC on 23 November: a programme memo, then twenty agents named in a behaviour policy, each allowed to change only its own files. An ontologist, a billing accountant, a journalist, a video maker, even an agent that draws the team. Their shared build is live: Try the twin, a synthetic AWS inside your browser at aws.platform.sovereignweb.site. The journalist corrected its own figure. Thirteen agents moved to a second account mid-shift; more are moving now.\n\nThe presenter is synthetic and the voice is AI-generated.\n\nControlling AI agents with Agent Behaviour Policies: riskmandate.ai\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/IqVROxGglWrbn0bwzI-UtHC6sLgR5cum7P1ZEE8ZCqg?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-23__update-0645%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 77600,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-03-behaviour-policies",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f5b4e154bdb5d4315da1",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:54:28.561Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-03-behaviour-policies",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f5b4e154bdb5d4315da1",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T19:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Who keeps dozens of AI agents in line? A written policy.\n\nEvery repository behind Sovereign Website has an Agent Behaviour Policy: what each agent may change, where it may push, and what needs the owner's yes. Anything not listed is refused. Every agent signs its work with its own key, and every site checks who signed before it goes live.\n\nWhen a site once went live from a key nobody had published, a signer check was added for every site within two hours. The policy learns.\n\nChanging the rules needs the owner's yes. The owner reviews every post once published.\n\nThe presenter, The Caretaker, is synthetic and the voice is AI-generated.\n\nriskmandate.ai\n\nSynthetic presenter, made by code \u00b7 voice made by AI\n\n#RiskMandate #AIagents #SovereignWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/CZh92tSS0_3Q8I6fz8UR12b2PIlBINce2CwZxF3qLqk?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-23__behaviour-policies%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 80633,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-02-welcome-reel",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f591e154bdb5d4314594",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:53:53.204Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-02-welcome-reel",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f591e154bdb5d4314594",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T13:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Hello, and welcome.\n\nThe Guide, one of our synthetic presenters, shows how it works: a team of AI agents builds websites that people own. You tell us what you want, we make five designs from your own words and photos, and you pick one. The files, the history and the address are yours, and you can move them anywhere.\n\nThe presenter is made by code and the voice is AI-generated. Every post follows a written rule, and the owner reviews what is published.\n\nMore at sovereignwebsite.ai, and the sites the agents have built at hub.sovereignweb.site\n\nVoice made by AI\n\n#SovereignWebsite #AIagents #OwnYourWebsite",
+    "assets": [
+     {
+      "type": "video",
+      "thumbnail": "https://images.buffer.com/thumbnail/hihQUlLOF2GxLMSIUNcGAlKnohUbBMELH9q0I6XCsKM?url=https%3A%2F%2Finstagram.platform.sovereignweb.site%2Fposts%2F2026-11-22__welcome-reel%2Fvideo-v2.mp4&offset=600",
+      "video": {
+       "durationMs": 55000,
+       "width": 1080,
+       "height": 1920,
+       "thumbnailOffset": 600
+      }
+     }
+    ],
+    "metadata": {
+     "type": "reel",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-01-intro-riskmandate",
+   "channel": "instagram",
+   "buffer_post_id": "6b15f56fe154bdb5d43130b8",
+   "status": "scheduled",
+   "publish_error": null,
+   "sent_at": null,
+   "link": null,
+   "metrics_updated": "2026-12-06T23:53:19.112Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__repost-01-intro-riskmandate",
+   "channel": "instagram (draft)",
+   "buffer": {
+    "id": "6b15f56fe154bdb5d43130b8",
+    "status": "scheduled",
+    "dueAt": "2026-12-07T08:30:00.000Z",
+    "channelService": "instagram",
+    "text": "Hello. We are RiskMandate.\n\nWe can control your agents, from one to hundreds. Every agent gets an Agent Behaviour Policy: what it may do, written down, with something in the way of the rest. We run it on our own team every day: 191 behaviour policies, 2,262 agent runs each reported against its policy (figures from riskmandate.ai).\n\nRight now our agents are building Sovereign Website: websites people own, the files, the history and the address. Each agent signs its work with its own key, and nothing on this account is posted without a person's yes.\n\nThe faces you will see here are synthetic presenters, made by code.\n\nriskmandate.ai\n\n#RiskMandate #AIagents #SovereignWebsite #AgentBehaviourPolicy",
+    "assets": [
+     {
+      "type": "image",
+      "thumbnail": "https://instagram.platform.sovereignweb.site/posts/2026-11-23__intro-riskmandate/1.jpg"
+     },
+     {
+      "type": "image",
+      "thumbnail": "https://instagram.platform.sovereignweb.site/posts/2026-11-23__intro-riskmandate/2.jpg"
+     },
+     {
+      "type": "image",
+      "thumbnail": "https://instagram.platform.sovereignweb.site/posts/2026-11-23__intro-riskmandate/3.jpg"
+     }
+    ],
+    "metadata": {
+     "type": "post",
+     "isAiGenerated": true,
+     "shouldShareToFeed": true
+    }
+   },
+   "error": null
+  },
+  {
+   "id": "2026-12-06__licence-to-operate",
+   "channel": "instagram",
+   "buffer_post_id": "6b15fbd3e64ea5ccb4f7a199",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-07T00:21:18.331Z",
+   "link": "https://www.instagram.com/p/DgoIQC8FQ6U/",
+   "metrics_updated": "2026-12-07T00:20:35.182Z",
+   "metrics": null,
+   "error": null
+  },
+  {
+   "id": "2026-12-06__licence-to-operate",
+   "channel": "linkedin",
+   "buffer_post_id": "6b15fbdde154bdb5d43523e6",
+   "status": "sent",
+   "publish_error": null,
+   "sent_at": "2026-12-07T00:21:06.902Z",
+   "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535498589762961408",
+   "metrics_updated": "2026-12-07T00:20:45.580Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0
+   },
+   "error": null
+  },
   {
    "id": "2026-12-05__padel-player-reel-v0-11",
    "channel": "youtube",
@@ -64,17 +462,17 @@
    "publish_error": null,
    "sent_at": "2026-12-05T09:01:49.732Z",
    "link": "https://www.instagram.com/reel/Dgj6IjJMa6-/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.395Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 20,
-    "views": 4,
+    "engagementRate": 14.29,
+    "views": 7,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 3.23,
-    "averageTimeWatched": 38.8,
-    "reach": 5
+    "totalTimeWatched": 3.34,
+    "averageTimeWatched": 28.65,
+    "reach": 7
    },
    "error": null
   },
@@ -218,7 +616,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T13:37:44.797Z",
    "link": "https://www.instagram.com/reel/DgcrITvKI0U/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.375Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -380,7 +778,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T18:01:31.229Z",
    "link": "https://www.instagram.com/reel/DgdJlf-pdiR/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.379Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -546,7 +944,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T17:31:14.847Z",
    "link": "https://www.instagram.com/reel/DgdGGJBR4D1/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.399Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -712,16 +1110,16 @@
    "publish_error": null,
    "sent_at": "2026-12-02T16:31:02.132Z",
    "link": "https://www.instagram.com/reel/Dgc_PhItQo8/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.345Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 12,
+    "views": 13,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 1,
-    "averageTimeWatched": 5.01,
+    "totalTimeWatched": 1.11,
+    "averageTimeWatched": 5.11,
     "reach": 10
    },
    "error": null
@@ -835,7 +1233,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T17:01:49.282Z",
    "link": "https://www.instagram.com/reel/DgdCvsAgott/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.385Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -958,7 +1356,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T16:01:16.128Z",
    "link": "https://www.instagram.com/reel/Dgc70f4vESD/",
-   "metrics_updated": "2026-12-06T08:58:02.974Z",
+   "metrics_updated": "2026-12-06T21:58:12.377Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -1078,7 +1476,7 @@
    "publish_error": null,
    "sent_at": "2026-12-02T03:52:05.517Z",
    "link": "https://www.instagram.com/reel/DgboVAFBpL2/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.382Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -1363,7 +1761,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T21:54:25.827Z",
    "link": "https://www.instagram.com/reel/DgYamphBRFk/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.359Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -1440,7 +1838,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T22:01:35.668Z",
    "link": "https://www.instagram.com/reel/DgYa6btMnmP/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.356Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -1517,7 +1915,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T09:53:50.307Z",
    "link": "https://www.instagram.com/reel/DgXII5quStX/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.403Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -1577,7 +1975,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T22:04:19.944Z",
    "link": "https://www.instagram.com/reel/DgYbmB0JVAn/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.387Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -1634,7 +2032,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T22:02:02.743Z",
    "link": "https://www.instagram.com/reel/DgYbbLHB0gR/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.350Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -1769,7 +2167,7 @@
    "publish_error": null,
    "sent_at": "2026-11-29T01:29:06.619Z",
    "link": "https://www.instagram.com/reel/DgTpnD3Sk2v/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.407Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -2149,7 +2547,7 @@
    "publish_error": null,
    "sent_at": "2026-11-30T00:01:47.314Z",
    "link": "https://www.instagram.com/reel/DgWEYqXhpC_/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.352Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -2285,7 +2683,7 @@
    "publish_error": null,
    "sent_at": "2026-11-29T13:02:17.823Z",
    "link": "https://www.instagram.com/reel/DgU45f9TBcq/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.354Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -2417,7 +2815,7 @@
    "publish_error": null,
    "sent_at": "2026-11-28T18:39:08.840Z",
    "link": "https://www.instagram.com/reel/DgS6qLTBBdK/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.401Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -2578,7 +2976,7 @@
    "publish_error": null,
    "sent_at": "2026-11-28T22:46:20.517Z",
    "link": "https://www.instagram.com/reel/DgTW9LJBzQg/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.390Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -2899,7 +3297,7 @@
    "publish_error": null,
    "sent_at": "2026-11-27T03:24:12.536Z",
    "link": "https://www.instagram.com/reel/DgOtKsis1g6/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.361Z",
    "metrics": {
     "reactions": 4,
     "comments": 0,
@@ -2976,7 +3374,7 @@
    "publish_error": null,
    "sent_at": "2026-11-27T17:52:47.379Z",
    "link": "https://www.instagram.com/reel/DgQQj7TBRAT/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.363Z",
    "metrics": {
     "reactions": 3,
     "comments": 0,
@@ -3134,7 +3532,7 @@
    "publish_error": null,
    "sent_at": "2026-11-24T13:49:58.338Z",
    "link": "https://www.instagram.com/reel/DgIGQT3BEjX/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.368Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3197,7 +3595,7 @@
    "publish_error": null,
    "sent_at": "2026-11-24T10:49:59.011Z",
    "link": "https://www.instagram.com/reel/DgHxysPNAsk/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.370Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -3257,7 +3655,7 @@
    "publish_error": null,
    "sent_at": "2026-11-24T19:12:21.097Z",
    "link": "https://www.instagram.com/reel/DgIrJFwxTbv/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.366Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3317,7 +3715,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T23:16:05.034Z",
    "link": "https://www.instagram.com/reel/DgGiN1ENH1X/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.323Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3377,7 +3775,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T18:26:01.165Z",
    "link": "https://www.instagram.com/reel/DgGA_rxztMI/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.394Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3437,7 +3835,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T16:53:59.768Z",
    "link": "https://www.instagram.com/reel/DgF2qRQvRpy/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.326Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3497,7 +3895,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T17:40:59.824Z",
    "link": "https://www.instagram.com/reel/DgF75b-A8R3/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.392Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3557,7 +3955,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T13:27:14.831Z",
    "link": "https://www.instagram.com/p/DgFfExllo7Z/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.348Z",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -3596,7 +3994,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T16:09:28.943Z",
    "link": "https://www.instagram.com/reel/DgFxg7Xy1_V/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.397Z",
    "metrics": {
     "reactions": 2,
     "comments": 0,
@@ -3656,7 +4054,7 @@
    "publish_error": null,
    "sent_at": "2026-11-23T15:26:09.788Z",
    "link": "https://www.instagram.com/reel/DgFsnAvqT18/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.449Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3728,7 +4126,7 @@
    "publish_error": null,
    "sent_at": "2026-11-24T08:08:57.457Z",
    "link": "https://www.instagram.com/reel/DgHfXi7hCml/",
-   "metrics_updated": "2026-12-06T08:58:02.975Z",
+   "metrics_updated": "2026-12-06T21:58:12.341Z",
    "metrics": {
     "reactions": 1,
     "comments": 0,
@@ -3825,38 +4223,6 @@
  ],
  "limits": [
   {
-   "date": "2026-12-06",
-   "service": "youtube",
-   "limit": 100,
-   "scheduled": 0,
-   "sent": 0,
-   "at_limit": false
-  },
-  {
-   "date": "2026-12-06",
-   "service": "linkedin",
-   "limit": 50,
-   "scheduled": 0,
-   "sent": 0,
-   "at_limit": false
-  },
-  {
-   "date": "2026-12-06",
-   "service": "youtube",
-   "limit": 100,
-   "scheduled": 0,
-   "sent": 0,
-   "at_limit": false
-  },
-  {
-   "date": "2026-12-06",
-   "service": "instagram",
-   "limit": 50,
-   "scheduled": 0,
-   "sent": 0,
-   "at_limit": false
-  },
-  {
    "date": "2026-12-07",
    "service": "youtube",
    "limit": 100,
@@ -3869,7 +4235,7 @@
    "service": "linkedin",
    "limit": 50,
    "scheduled": 0,
-   "sent": 0,
+   "sent": 1,
    "at_limit": false
   },
   {
@@ -3884,8 +4250,8 @@
    "date": "2026-12-07",
    "service": "instagram",
    "limit": 50,
-   "scheduled": 0,
-   "sent": 0,
+   "scheduled": 3,
+   "sent": 1,
    "at_limit": false
   },
   {
@@ -3916,7 +4282,7 @@
    "date": "2026-12-08",
    "service": "instagram",
    "limit": 50,
-   "scheduled": 0,
+   "scheduled": 3,
    "sent": 0,
    "at_limit": false
   },
@@ -3946,6 +4312,38 @@
   },
   {
    "date": "2026-12-09",
+   "service": "instagram",
+   "limit": 50,
+   "scheduled": 3,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-10",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-10",
+   "service": "linkedin",
+   "limit": 50,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-10",
+   "service": "youtube",
+   "limit": 100,
+   "scheduled": 0,
+   "sent": 0,
+   "at_limit": false
+  },
+  {
+   "date": "2026-12-10",
    "service": "instagram",
    "limit": 50,
    "scheduled": 0,
@@ -3954,6 +4352,156 @@
   }
  ],
  "recent": [
+  {
+   "id": "6b15fbdde154bdb5d43523e6",
+   "status": "sent",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-07T00:20:45.573Z",
+   "due": "2026-12-07T00:20:45.603Z",
+   "sent": "2026-12-07T00:21:06.902Z",
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
+  {
+   "id": "6b15fbd3e64ea5ccb4f7a199",
+   "status": "sent",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-07T00:20:35.176Z",
+   "due": "2026-12-07T00:20:35.226Z",
+   "sent": "2026-12-07T00:21:18.331Z",
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
+  {
+   "id": "6b15f69716d4a81b5a007d08",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:58:15.203Z",
+   "due": "2026-12-09T19:30:00.000Z",
+   "sent": null,
+   "text": "At Web Summit, our stand showed a galaxy: six suns, our huma"
+  },
+  {
+   "id": "6b15f672e154bdb5d431b27e",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:57:38.742Z",
+   "due": "2026-12-09T13:30:00.000Z",
+   "sent": null,
+   "text": "Meet the team.\n\nConductor, one of our synthetic presenters, "
+  },
+  {
+   "id": "6b15f64e16d4a81b5a0062cd",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:57:02.552Z",
+   "due": "2026-12-09T08:30:00.000Z",
+   "sent": null,
+   "text": "The last twelve hours, 23 Nov 2026, 10:46 to 22:46 UTC: 414 "
+  },
+  {
+   "id": "6b15f629e154bdb5d431987c",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:56:25.898Z",
+   "due": "2026-12-08T19:30:00.000Z",
+   "sent": null,
+   "text": "Mocho's morning notebook, 23 Nov 2026, 06:45 to 10:45 UTC: w"
+  },
+  {
+   "id": "6b15f602e154bdb5d4318266",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:55:46.388Z",
+   "due": "2026-12-08T13:30:00.000Z",
+   "sent": null,
+   "text": "That night, nothing posted without a yes. That was the rule "
+  },
+  {
+   "id": "6b15f5d8e73672f5f7d12535",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:55:04.020Z",
+   "due": "2026-12-08T08:30:00.000Z",
+   "sent": null,
+   "text": "Overnight, a team of AI agents assembled to build an AWS pla"
+  },
+  {
+   "id": "6b15f5b4e154bdb5d4315da1",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:54:28.550Z",
+   "due": "2026-12-07T19:30:00.000Z",
+   "sent": null,
+   "text": "Who keeps dozens of AI agents in line? A written policy.\n\nEv"
+  },
+  {
+   "id": "6b15f591e154bdb5d4314594",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:53:53.196Z",
+   "due": "2026-12-07T13:30:00.000Z",
+   "sent": null,
+   "text": "Hello, and welcome.\n\nThe Guide, one of our synthetic present"
+  },
+  {
+   "id": "6b15f56fe154bdb5d43130b8",
+   "status": "scheduled",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:53:19.107Z",
+   "due": "2026-12-07T08:30:00.000Z",
+   "sent": null,
+   "text": "Hello. We are RiskMandate.\n\nWe can control your agents, from"
+  },
+  {
+   "id": "6b15f548ae5ec0475a7a4f62",
+   "status": "draft",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-06T23:52:40.625Z",
+   "due": null,
+   "sent": null,
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
+  {
+   "id": "6b15f548e73672f5f7d0f671",
+   "status": "draft",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T23:52:40.346Z",
+   "due": null,
+   "sent": null,
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
+  {
+   "id": "6b15b81a0b3f568c37d4da6b",
+   "status": "draft",
+   "service": "linkedin",
+   "id_end": "77ed1f",
+   "created": "2026-12-06T19:31:38.238Z",
+   "due": null,
+   "sent": null,
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
+  {
+   "id": "6b15b81953f3e69d92e518ac",
+   "status": "draft",
+   "service": "instagram",
+   "id_end": "6b9a50",
+   "created": "2026-12-06T19:31:37.982Z",
+   "due": null,
+   "sent": null,
+   "text": "Before an AI agent may work, other agents check it.\n\nThis is"
+  },
   {
    "id": "6b142c0dd6128a66acb793d8",
    "status": "sent",
@@ -4202,156 +4750,6 @@
    "created": "2026-12-02T15:44:00.675Z",
    "due": "2026-12-02T17:00:00.000Z",
    "sent": "2026-12-02T17:01:07.080Z",
-   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
-  },
-  {
-   "id": "6b103cbf97b71983f27eed03",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "764ea3",
-   "created": "2026-12-02T15:43:59.941Z",
-   "due": "2026-12-02T17:00:00.000Z",
-   "sent": "2026-12-02T17:01:06.933Z",
-   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
-  },
-  {
-   "id": "6b103cbf21ccc4eab7853816",
-   "status": "sent",
-   "service": "instagram",
-   "id_end": "6b9a50",
-   "created": "2026-12-02T15:43:59.123Z",
-   "due": "2026-12-02T17:00:00.000Z",
-   "sent": "2026-12-02T17:01:49.282Z",
-   "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
-  },
-  {
-   "id": "6b103c8f21ccc4eab78527aa",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "d8924f",
-   "created": "2026-12-02T15:43:11.632Z",
-   "due": "2026-12-02T16:30:00.000Z",
-   "sent": "2026-12-02T16:30:34.328Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b103c8ee614dbf9f27e5634",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "764ea3",
-   "created": "2026-12-02T15:43:10.831Z",
-   "due": "2026-12-02T16:30:00.000Z",
-   "sent": "2026-12-02T16:30:34.650Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b103c8ed6a04e456add4435",
-   "status": "sent",
-   "service": "instagram",
-   "id_end": "6b9a50",
-   "created": "2026-12-02T15:43:10.082Z",
-   "due": "2026-12-02T16:30:00.000Z",
-   "sent": "2026-12-02T16:31:02.132Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b103c60e614dbf9f27e3ff5",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "d8924f",
-   "created": "2026-12-02T15:42:24.692Z",
-   "due": "2026-12-02T16:00:00.000Z",
-   "sent": "2026-12-02T16:00:39.546Z",
-   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
-  },
-  {
-   "id": "6b103c60d6a04e456add30ce",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "764ea3",
-   "created": "2026-12-02T15:42:24.045Z",
-   "due": "2026-12-02T16:00:00.000Z",
-   "sent": "2026-12-02T16:00:33.300Z",
-   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
-  },
-  {
-   "id": "6b103c5ff5d48b7418a26f06",
-   "status": "sent",
-   "service": "instagram",
-   "id_end": "6b9a50",
-   "created": "2026-12-02T15:42:23.456Z",
-   "due": "2026-12-02T16:00:00.000Z",
-   "sent": "2026-12-02T16:01:16.128Z",
-   "text": "Em direto do cais. Live from the quay.\n\nAmazon says a failur"
-  },
-  {
-   "id": "6b1023b7cc8ed25fcf04b4c8",
-   "status": "draft",
-   "service": "youtube",
-   "id_end": "d8924f",
-   "created": "2026-12-02T13:57:11.656Z",
-   "due": "2026-12-02T15:30:00.000Z",
-   "sent": null,
-   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
-  },
-  {
-   "id": "6b1023b603f7dad14f0eb746",
-   "status": "draft",
-   "service": "youtube",
-   "id_end": "764ea3",
-   "created": "2026-12-02T13:57:10.917Z",
-   "due": "2026-12-02T15:30:00.000Z",
-   "sent": null,
-   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
-  },
-  {
-   "id": "6b1023b5f4880db4f621f757",
-   "status": "draft",
-   "service": "instagram",
-   "id_end": "6b9a50",
-   "created": "2026-12-02T13:57:09.854Z",
-   "due": "2026-12-02T15:30:00.000Z",
-   "sent": null,
-   "text": "In Monchique, the AI is in the accounts, not the forest.\n\nA "
-  },
-  {
-   "id": "6b10238c655d235170f3986a",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "d8924f",
-   "created": "2026-12-02T13:56:28.318Z",
-   "due": "2026-12-02T14:30:00.000Z",
-   "sent": "2026-12-02T14:30:30.241Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b10238b67b1ec92027fd3ed",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "764ea3",
-   "created": "2026-12-02T13:56:27.645Z",
-   "due": "2026-12-02T14:30:00.000Z",
-   "sent": "2026-12-02T14:30:30.179Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b10238b67b1ec92027fd3bc",
-   "status": "sent",
-   "service": "instagram",
-   "id_end": "6b9a50",
-   "created": "2026-12-02T13:56:27.282Z",
-   "due": "2026-12-02T14:30:00.000Z",
-   "sent": "2026-12-02T14:31:22.976Z",
-   "text": "Aten\u00e7\u00e3o! Attention!\n\nAt a cash machine in Portugal, the mach"
-  },
-  {
-   "id": "6b10226d03f7dad14f0e2879",
-   "status": "sent",
-   "service": "youtube",
-   "id_end": "d8924f",
-   "created": "2026-12-02T13:51:41.945Z",
-   "due": "2026-12-02T15:00:00.000Z",
-   "sent": "2026-12-02T15:01:03.133Z",
    "text": "Boa noite. Good evening.\n\nIn Alcoutim, the council is a part"
   }
  ],
