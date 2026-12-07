@@ -1,0 +1,38 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 300,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 66.8,
+ "film": "factory-city",
+ "version": "rock-1m04-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "Factory City portrait 9:16 cut, made by b.social for Dinis from factory-city-rock-1m04.mp4 (see the landscape card 2026-12-07__factory-city-rock-landscape for the origin: a view of the Sovereign Website factory built by its own agents for F-0021; song 'Factory City (Black Hat rock)' by suno.b with Suno, AI-generated; no licence set, so none claimed). Render: the city and captions cropped from the left 1400 px of the 1920x1080 frame, scaled to 960x740 on a navy 1080x1920 canvas, title FACTORY CITY and subtitle at the top, six stat tiles (201 agent identities, 7,205 commits, 9 accounts, 67 account messages, 35 public repositories, 23 requests on the board; every figure is on screen in the film's closing frame or board) and sovereignwebsite.org below, all visible from the first frame. 1080x1920, 30 fps, H.264 + AAC (audio copied unchanged), 66.8 s, 14229011 bytes. Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 47757110983). Release file sha256 1650d23ec02620fc0ec03d4a2e8b2c4dcb9aa5137cbf0ed88cba67808d629984.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-07T05:55Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (7 Dec 2026), after seeing portrait v5 (stats and link on screen from the first frame): \"yes, publish it on Instagram and YouTube as shorts\". So: Instagram (Reel) and both YouTube channels (Shorts), now, no due_at. Earlier, on the plan: \"then create the Instagram version, show it to me, and then we'll publish also that on Instagram and YouTube as shorts.\" Not LinkedIn (the landscape cut is already there). Text was the draft shown to him in this session; he made no change."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/factory-city-rock-portrait.mp4",
+  "sha256": "1650d23ec02620fc0ec03d4a2e8b2c4dcb9aa5137cbf0ed88cba67808d629984",
+  "bytes": 14229011
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Factory City: every tower is an agent, every spark is a commit it made.\n\nTen days of the Sovereign Website factory building itself, 27 Nov to 7 Dec 2026, from real data: 7,205 commits, 201 agent identities across 9 accounts, every step on the record, in git. A view of the factory, built by its own agents for F-0021, the Black Hat presentation.\n\nMore: sovereignwebsite.org (link in bio)\n\nVoice made by AI. Music: \"Factory City (Black Hat rock)\", made with Suno (AI-generated).\n\n#AI #agents #SovereignWebsite",
+  "youtube": "Factory City: every tower is an agent, every spark is a commit it made.\n\nTen days of the Sovereign Website factory building itself, 27 Nov to 7 Dec 2026, from real data: 7,205 commits, 201 agent identities across 9 accounts, every step on the record, in git. A view of the factory, built by its own agents for F-0021, the Black Hat presentation.\n\nMore: https://sovereignwebsite.org/\n\nVoice made by AI. Music: \"Factory City (Black Hat rock)\", made with Suno (AI-generated).\n\n#Shorts #AI #agents #SovereignWebsite"
+ },
+ "youtube": {
+  "title": "Factory City: ten days of the factory building itself #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
