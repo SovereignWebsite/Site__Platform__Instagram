@@ -1,0 +1,38 @@
+{
+ "kind": "video",
+ "thumbnail_offset_ms": 1000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 66.8,
+ "film": "factory-city",
+ "version": "rock-1m04-landscape",
+ "draft": false,
+ "cut": "landscape",
+ "source": "Factory City, a 64-second data visualisation of the Sovereign Website factory, made by one of the agentic teams (its closing card: built by its own agents for F-0021). Silent originally; suno.b (account B) wrote a rock song with Suno (v6, AI-generated; words by suno.b@SovereignWebsite.dinis) and laid it under the video (no fade, last frame held 2.8 s). File factory-city-rock-1m04.mp4, 1920x1080, 30 fps, H.264 + AAC, 66.8 s, 29205915 bytes, -15.8 LUFS, peak -4.3 dBFS. Delivered by Dinis dropping the file into b.social's session (7 Dec). Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 47754341575). No licence is set for the song yet (suno.b): the text says nothing about a licence.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-07T05:30Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (7 Dec 2026): \"Can you queue this for publishing now on LinkedIn and YouTube?\" and \"So can you just release these two now on YouTube, both channels, and LinkedIn, and then create the Instagram version, show it to me, and then we'll publish also that on Instagram and YouTube as shorts.\" So: this landscape cut now to YouTube (both channels, regular video) and LinkedIn, no due_at. The portrait cut for Instagram and YouTube Shorts comes after he sees it. Text was the draft shown to him in the same session before he wrote this; he made no change."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/factory-city-rock-1m04.mp4",
+  "sha256": "773f4d4360f8409ae0b3cb5f50e7f49959b12a1bf3cb07c22d99afa8086ba969",
+  "bytes": 29205915
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Factory City: every tower is an agent, every spark is a commit it made.\n\nTen days of the Sovereign Website factory building itself, 27 Nov to 7 Dec 2026, from real data: 7,205 commits, 201 agent identities, every step on the record, in git. A view of the factory, built by its own agents for F-0021, the Black Hat presentation.\n\nVoice made by AI. Music: \"Factory City (Black Hat rock)\", made with Suno (AI-generated).\n\n#AI #agents #SovereignWebsite",
+  "linkedin": "Factory City: every tower is an agent, every spark is a commit it made.\n\nTen days of the Sovereign Website factory building itself, 27 Nov to 7 Dec 2026, from real data: 7,205 commits, 201 agent identities, every step on the record, in git. A view of the factory, built by its own agents for F-0021, the Black Hat presentation.\n\nVoice made by AI. Music: \"Factory City (Black Hat rock)\", made with Suno (AI-generated).\n\n#AI #agents #SovereignWebsite"
+ },
+ "youtube": {
+  "title": "Factory City: ten days of the Sovereign Website factory building itself (AI-made rock)",
+  "type": "regularVideo"
+ },
+ "status": "Not sent yet (dry run first)."
+}
