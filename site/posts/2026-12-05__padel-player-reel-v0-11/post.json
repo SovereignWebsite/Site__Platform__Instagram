@@ -34,7 +34,7 @@
   "title": "A padel player's reel, made with AI | Padel Studio #Shorts",
   "type": "short"
  },
- "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "status": "Sent through Buffer on Dinis's yes (see approved); live links read back 7 Dec 2026.",
  "speech": false,
  "published": {
   "channels": {
@@ -42,19 +42,22 @@
     "via": "buffer",
     "buffer_post_id": "6b142c00a0f36ef161ecac6b",
     "sent_at": "2026-12-05T15:21Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853",
+    "url": "https://www.youtube.com/shorts/AjvwkEvDP9Q"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b142c0bb72dcf877c4321b7",
     "sent_at": "2026-12-05T15:21Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853",
+    "url": "https://www.youtube.com/shorts/CFfGRjr0iCg"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b142c0dd6128a66acb793d8",
     "sent_at": "2026-12-05T15:21Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47535696853",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535000581426524160"
    }
   }
  }
