@@ -79,5 +79,23 @@
   "file": "licence-to-operate-v0.1.pdf",
   "title": "License to Operate: cl-3.social, v0.1, 7 Dec 2026",
   "thumbnail": "v01-1.jpg"
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15fbd3e64ea5ccb4f7a199",
+    "due_at": "2026-12-07T00:20:35Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47721689821",
+    "sent_at": "2026-12-07T00:21:18Z"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b15fbdde154bdb5d43523e6",
+    "due_at": "2026-12-07T00:20:45Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47721689821",
+    "sent_at": "2026-12-07T00:21:06Z"
+   }
+  }
  }
 }

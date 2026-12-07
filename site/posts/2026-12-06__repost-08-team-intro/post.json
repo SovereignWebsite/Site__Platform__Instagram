@@ -39,5 +39,16 @@
     "saved_at": "2026-12-06T23:58Z"
    }
   }
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b15f672e154bdb5d431b27e",
+    "due_at": "2026-12-09T13:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/47722272127",
+    "status": "scheduled"
+   }
+  }
  }
 }
