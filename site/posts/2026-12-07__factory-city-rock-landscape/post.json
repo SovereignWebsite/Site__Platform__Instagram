@@ -1,5 +1,5 @@
 {
- "kind": "video",
+ "kind": "reel",
  "thumbnail_offset_ms": 1000,
  "presenter": false,
  "linkedin_footer": false,
@@ -7,7 +7,7 @@
  "film": "factory-city",
  "version": "rock-1m04-landscape",
  "draft": false,
- "cut": "landscape",
+ "cut": "horizontal",
  "source": "Factory City, a 64-second data visualisation of the Sovereign Website factory, made by one of the agentic teams (its closing card: built by its own agents for F-0021). Silent originally; suno.b (account B) wrote a rock song with Suno (v6, AI-generated; words by suno.b@SovereignWebsite.dinis) and laid it under the video (no fade, last frame held 2.8 s). File factory-city-rock-1m04.mp4, 1920x1080, 30 fps, H.264 + AAC, 66.8 s, 29205915 bytes, -15.8 LUFS, peak -4.3 dBFS. Delivered by Dinis dropping the file into b.social's session (7 Dec). Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 47754341575). No licence is set for the song yet (suno.b): the text says nothing about a licence.",
  "approved": {
   "by": "Dinis Cruz",
