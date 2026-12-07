@@ -17,13 +17,14 @@
   "caption_note": "Original caption plus the disclosure line the posting checks now require (synthetic presenter, made by code, voice made by AI)."
  },
  "due_at": "2026-12-08T19:30:00Z",
- "draft": true,
+ "draft": false,
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-06T19:45Z",
+  "at": "2026-12-07T00:16Z",
   "where": "https://claude.ai/code/session_01Kw9UwDvgZzTYJHaTSd9Qpc",
-  "scope": "draft",
-  "words": "let's not delete it, because I kind of want it to be automatic ... we do some reposts of the previous posts, phased out. But you always start with the older one ... let's try it out, see how it works (speech to text, excerpt). Drafts first; publishing needs his yes on these exact drafts."
+  "scope": "publish",
+  "words": "Okay, schedule all the ones in for the buffer ones with all the Instagram ones, the repost ones, and also do this one and publish this one as it is on Instagram and the PDF on LinkedIn.",
+  "also": "Scheduled at due_at: the same Buffer draft switches to scheduled."
  },
  "source": "Repost of 2026-11-23__update-1045: its own media and caption, unchanged; source and credits as in that post.",
  "alt": [

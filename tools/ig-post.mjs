@@ -150,6 +150,15 @@ for (const c of todo) {
   channelOf[c] = found[0];
   console.log(`Buffer: one ${c} channel found`);
 }
+if (post.linkedin_document) {
+  const ld = post.linkedin_document;
+  if (!/^[a-z0-9._-]+\.pdf$/i.test(ld.file || '') || !/^[a-z0-9._-]+\.jpe?g$/i.test(ld.thumbnail || '') || !ld.title) fail('linkedin_document needs file (.pdf), thumbnail (.jpg) and title');
+  const pdf = readFileSync(`site/posts/${mdir}/${ld.file}`);
+  if (pdf.slice(0, 5).toString('latin1') !== '%PDF-') fail(`${ld.file} is not a PDF`);
+  if (pdf.length > 100 * 1024 * 1024) fail(`${ld.file} over 100 MB`);
+  for (const f of [ld.file, ld.thumbnail]) { const r = await fetch(`${SITE}/posts/${mdir}/${f}`, { method: 'HEAD' }); if (!r.ok) fail(`media not public yet: ${f} (${r.status})`); }
+  console.log(`linkedin: document ${ld.file} (${pdf.length} bytes)`);
+}
 if (dry) { console.log('dry run: checks passed, nothing sent'); process.exit(0); }
 
 const assets = urls.map((u, i) => /\.mp4$/i.test(u)
@@ -172,7 +181,10 @@ const liAnnotations = li.mentions.filter((m) => m.urn).map((m) => {
 meta.linkedin = { linkedin: liAnnotations.length ? { annotations: liAnnotations } : {} };
 const results = {};
 for (const c of todo) {
-  const input = { text: textFor(c), channelId: channelOf[c].id, schedulingType: 'automatic', mode, assets, metadata: meta[svc(c)] };
+  // LinkedIn may take the same pages as one PDF document ("linkedin_document": { "file", "title", "thumbnail" }, files in the post folder): LinkedIn shows it as a swipeable document.
+  const ld = svc(c) === 'linkedin' && post.linkedin_document;
+  const chAssets = ld ? [{ document: { url: `${SITE}/posts/${mdir}/${ld.file}`, title: String(ld.title).slice(0, 100), thumbnailUrl: `${SITE}/posts/${mdir}/${ld.thumbnail}` } }] : assets;
+  const input = { text: textFor(c), channelId: channelOf[c].id, schedulingType: 'automatic', mode, assets: chAssets, metadata: meta[svc(c)] };
   // A channel may have its own time (YouTube allows 2 scheduled posts a day on this channel).
   const due = post[`${c}_due_at`] || post.due_at;
   input.mode = due ? 'customScheduled' : 'shareNow';
