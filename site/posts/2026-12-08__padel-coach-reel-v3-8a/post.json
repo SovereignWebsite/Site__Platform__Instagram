@@ -37,5 +37,33 @@
   "title": "A padel coach's reel: the bandeja, footwork and strategy (made with AI) #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b18288656f97376bf16abcf",
+    "sent_at": "2026-12-08T15:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48099439240"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b18289131a0eb8d5f270112",
+    "sent_at": "2026-12-08T15:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48099439240"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b182895d136b16f6383824b",
+    "sent_at": "2026-12-08T15:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48099439240"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b18289856f97376bf16b1dd",
+    "sent_at": "2026-12-08T15:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48099439240"
+   }
+  }
+ }
 }
