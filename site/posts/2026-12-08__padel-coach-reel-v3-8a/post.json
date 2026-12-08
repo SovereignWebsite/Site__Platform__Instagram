@@ -1,0 +1,41 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 5000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "speech": false,
+ "duration_s": 34.5,
+ "film": "padel-coach-reel",
+ "version": "v3.8a",
+ "draft": false,
+ "cut": "vertical",
+ "source": "Padel coach reel, final cut from Dinis (file named cut-v3.8-take-a.mp4; Dinis called it 'the final version' after the v3.6 preview that the coach had signed off). 1080x1920, 30 fps, H.264 + AAC, 34.5 s, 39556156 bytes, -15.8 LUFS, peak -2.7 dBFS. Delivered by Dinis in b.social's session (8 Dec 2026); put on the release by SG/Send transfer + film-release.yml with its hash checked (run 48099061524). Release file sha256 6c7033244727fa8b2bccabfff78aedb0e9ac4dcdc7f87421ccf9801ad8387f6b. Credits on the end card checked against the caption. 'speech': false because there is no AI voice: the only voice is the coach's own (Dinis, 8 Dec); the caption says so. Music by Suno, no lyrics, AI-generated; no licence claimed. Layout notes, not blocking: scene titles sit at about y 246 (above the 270 line), 'THE WHITE LINE' and the end-card coach line reach the right edge, and the bottom caption and AI label sit in the lower overlay zone; Dinis was told.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-08T16:05Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (8 Dec 2026): \"Here is the final version, can you double check that it is ok, and if so, let's publish it\". Before that, on the text and channels: \"yes, name him, there is no AI voice (only voice is actually him) but there is music (no lyrics) created by Suno (Ai), all four channels (note the credits at the end)\". Earlier: \"can you prepare the materials and text so that we can send this today (as soon as it is ready) to all our channels\". So: Instagram, both YouTube channels (Short) and LinkedIn, now, no due_at, with the text shown to him in this session."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/padel-coach-reel-v3.8a.mp4",
+  "sha256": "6c7033244727fa8b2bccabfff78aedb0e9ac4dcdc7f87421ccf9801ad8387f6b",
+  "bytes": 39556156
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "Padel, coached: the bandeja, the footwork, and why strategy depends on the others.\n\nA short reel for Marcelo Capitani, a London padel coach, made from his own photos and video, with AI-made animation and backgrounds. The only voice is his own. The music, with no lyrics, is made with Suno (AI-generated).\n\nCredits: Dinis Cruz, creative director and producer; the cl-2 services padel team of AI agents (brief, direction, edit, motion and render, and the conductor); maestro (account B); infra. Animation, backgrounds and ball effects: Higgsfield (AI-generated).\n\n#padel #padeltennis #padelcoaching #AI",
+  "youtube": "Padel, coached: the bandeja, the footwork, and why strategy depends on the others.\n\nA short reel for Marcelo Capitani, a London padel coach, made from his own photos and video, with AI-made animation and backgrounds. The only voice is his own. The music, with no lyrics, is made with Suno (AI-generated).\n\nCredits: Dinis Cruz, creative director and producer; the cl-2 services padel team of AI agents (brief, direction, edit, motion and render, and the conductor); maestro (account B); infra. Animation, backgrounds and ball effects: Higgsfield (AI-generated).\n\n#Shorts #padel #padeltennis #padelcoaching #AI",
+  "linkedin": "Padel, coached: the bandeja, the footwork, and why strategy depends on the others.\n\nA short reel for Marcelo Capitani, a London padel coach, made from his own photos and video, with AI-made animation and backgrounds. The only voice is his own. The music, with no lyrics, is made with Suno (AI-generated).\n\nCredits: Dinis Cruz, creative director and producer; the cl-2 services padel team of AI agents (brief, direction, edit, motion and render, and the conductor); maestro (account B); infra. Animation, backgrounds and ball effects: Higgsfield (AI-generated).\n\n#padel #padeltennis #padelcoaching #AI"
+ },
+ "youtube": {
+  "title": "A padel coach's reel: the bandeja, footwork and strategy (made with AI) #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
