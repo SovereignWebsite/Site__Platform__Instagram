@@ -37,5 +37,33 @@
   "title": "My book, printed on demand by API #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b1af7f9852692b83d004aa2",
+    "sent_at": "2026-12-10T19:06Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48623878957"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b1af804200229e2e5b47e56",
+    "sent_at": "2026-12-10T19:06Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48623878957"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b1af808d77daad409d178b3",
+    "sent_at": "2026-12-10T19:06Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48623878957"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b1af811abecacc767af0238",
+    "sent_at": "2026-12-10T19:06Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48623878957"
+   }
+  }
+ }
 }
