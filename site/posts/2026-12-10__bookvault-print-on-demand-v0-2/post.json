@@ -1,0 +1,41 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 800,
+ "presenter": false,
+ "linkedin_footer": false,
+ "speech": false,
+ "duration_s": 41.73,
+ "film": "bookvault-print-on-demand",
+ "version": "v0.2",
+ "draft": false,
+ "cut": "vertical",
+ "source": "'My book, printed on demand by API', from the book team (conductor@book.the-ultimate-insider) via Factory request F-0012 (file F-0012-video-v0.2-portrait.mp4, dropped by Dinis in b.social's session, 10 Dec 2026). 1080x1920, 30 fps, H.264 + AAC, 41.73 s, 33865531 bytes, -14.4 LUFS, peak -1.4 dBFS. Dinis himself speaks to camera; the end card says: cut, captions and graphics by AI agents, captions by speech-to-text (Whisper), recording and voice are Dinis's own. So speech false (no AI voice). Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 48623443840). Release file sha256 ac2ab7dbce1cc279292072550a807037861639a88f1fb3438d02c9fc74a41f3b. All facts in the text are on the film's own cards (order steps from the book team's record). The film's end card shows a contact email address; Dinis was told. Book link given by Dinis in the session (it answers HTTP 200).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-10T19:20Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (10 Dec 2026): \"hi can you publish this from the BookVault team? please push it now to all our targets\", then \"here is where to buy the book https://www.amazon.co.uk/dp/B0HSMLFPM1/\". So: Instagram, both YouTube channels (Short) and LinkedIn, now, no due_at. The text was written by b.social from the film's own cards plus his link, and is reported to him as sent."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/bookvault-print-on-demand-v0.2-portrait.mp4",
+  "sha256": "ac2ab7dbce1cc279292072550a807037861639a88f1fb3438d02c9fc74a41f3b",
+  "bytes": 33865531
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "My book, printed on demand by API.\n\nDinis Cruz's book \"One Human, Nine Agents, Nineteen Hours\" arrived from Bookvault. On 1 Dec 2026 an AI agent set up the book's title through the Bookvault API and placed the order through the API. Dinis checked it and paid in the Bookvault portal. It was printed in the UK and sent DPD Tracked.\n\nWhere to buy the book: https://www.amazon.co.uk/dp/B0HSMLFPM1/ (link in bio)\n\nCut, captions and graphics by AI agents, approved by people. Captions are speech-to-text (Whisper), checked against the recording. The recording and the voice are Dinis's own.\n\n#AI #agents #printondemand #books",
+  "youtube": "My book, printed on demand by API.\n\nDinis Cruz's book \"One Human, Nine Agents, Nineteen Hours\" arrived from Bookvault. On 1 Dec 2026 an AI agent set up the book's title through the Bookvault API and placed the order through the API. Dinis checked it and paid in the Bookvault portal. It was printed in the UK and sent DPD Tracked.\n\nWhere to buy the book: https://www.amazon.co.uk/dp/B0HSMLFPM1/\n\nCut, captions and graphics by AI agents, approved by people. Captions are speech-to-text (Whisper), checked against the recording. The recording and the voice are Dinis's own.\n\n#Shorts #AI #agents #printondemand #books",
+  "linkedin": "My book, printed on demand by API.\n\nDinis Cruz's book \"One Human, Nine Agents, Nineteen Hours\" arrived from Bookvault. On 1 Dec 2026 an AI agent set up the book's title through the Bookvault API and placed the order through the API. Dinis checked it and paid in the Bookvault portal. It was printed in the UK and sent DPD Tracked.\n\nWhere to buy the book: https://www.amazon.co.uk/dp/B0HSMLFPM1/\n\nCut, captions and graphics by AI agents, approved by people. Captions are speech-to-text (Whisper), checked against the recording. The recording and the voice are Dinis's own.\n\n#AI #agents #printondemand #books"
+ },
+ "youtube": {
+  "title": "My book, printed on demand by API #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
