@@ -36,7 +36,7 @@
   "title": "Natal de Elvas: a Portuguese Christmas carol, hand-painted by AI #Shorts",
   "type": "short"
  },
- "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "status": "Sent through Buffer on Dinis's yes (see approved); YouTube and LinkedIn links read back 11 Dec 2026; Instagram still sending at the read.",
  "published": {
   "channels": {
    "instagram": {
@@ -49,19 +49,22 @@
     "via": "buffer",
     "buffer_post_id": "6b1be3a694a7ff696d753578",
     "sent_at": "2026-12-11T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258",
+    "url": "https://www.youtube.com/shorts/Bazz-aTHiwY"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b1be3aa829a22c579ae1a1d",
     "sent_at": "2026-12-11T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258",
+    "url": "https://www.youtube.com/shorts/tUb3ZoVKCj8"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b1be3ad7b7f7683b5fad511",
     "sent_at": "2026-12-11T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472"
    }
   }
  }
