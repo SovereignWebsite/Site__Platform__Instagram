@@ -36,5 +36,33 @@
   "title": "Natal de Elvas: a Portuguese Christmas carol, hand-painted by AI #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b1be39ab3df1db4e3f99cd7",
+    "sent_at": "2026-12-11T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b1be3a694a7ff696d753578",
+    "sent_at": "2026-12-11T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b1be3aa829a22c579ae1a1d",
+    "sent_at": "2026-12-11T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b1be3ad7b7f7683b5fad511",
+    "sent_at": "2026-12-11T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/48776781258"
+   }
+  }
+ }
 }
