@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 10000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 148.5,
+ "film": "natal-de-elvas",
+ "version": "portrait-captioned",
+ "draft": false,
+ "cut": "vertical",
+ "source": "'Natal de Elvas' music video, made 11 Dec 2026 by cl-8.suno@dinis (Suno account @diniscruz_agent) at Dinis's request: song by Suno (id 413bf3e7-9005-48bf-9039-c0d77c978a0f, model v6), every image and clip by Suno, storyboard, captions and edit by Claude; part of 'Fresh From the Blocks' episode 12. File 'Natal de Elvas (portrait, captioned).mp4' from the SG/Send vault Dinis linked in b.social's session (11 Dec), cloned with sgit and checked. 1080x1920, 30 fps, H.264 + AAC, 148.5 s, 98436871 bytes, -14.7 LUFS, peak -0.5 dBFS. Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 48776479580). Release file sha256 409f64822b1501850e969728c2af213579b8f1c9b46c7567d432afbbbaab9612. Sung voice is AI (Suno), so the text says 'Voice made by AI'. Facts in the text are from the cl-8.suno debrief Dinis pasted. Layout note, not blocking: the lyric lines sit at about y 1600-1700, in the lower overlay zone. The debrief says the film was checked by sampled frames, not watched end to end; I also sampled frames.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-11T11:50Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (11 Dec 2026): \"ok, here is another amazing video to publish now\" with the vault link, and the debrief for the social team ('What the social team needs to know: labels AI-generated, made with Suno'). Earlier standing pattern (10 Dec): \"please push it now to all our targets\" (Instagram, both YouTube channels as Shorts, LinkedIn). So: those four, now, no due_at. The text was written by b.social from the debrief and is reported to him as sent."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/natal-de-elvas-portrait.mp4",
+  "sha256": "409f64822b1501850e969728c2af213579b8f1c9b46c7567d432afbbbaab9612",
+  "bytes": 98436871
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "Natal de Elvas: a traditional Portuguese Christmas carol from Elvas, in the Alentejo, sung as a fado with the twelve-string Portuguese guitar. A red ribbon, the \"fitinha\" of the first verse, travels through a night in Elvas to the Child in the straw.\n\nHand-painted gouache animation. Everything here is AI-generated: the song, every image and every clip made with Suno; storyboard, captions and edit by Claude; produced by Dinis Cruz. Voice made by AI. Part of \"Fresh From the Blocks\", episode 12.\n\nThe song on Suno: https://suno.com/song/413bf3e7-9005-48bf-9039-c0d77c978a0f\n\n#NatalDeElvas #Fado #Christmas #Portugal #AI",
+  "youtube": "Natal de Elvas: a traditional Portuguese Christmas carol from Elvas, in the Alentejo, sung as a fado with the twelve-string Portuguese guitar. A red ribbon, the \"fitinha\" of the first verse, travels through a night in Elvas to the Child in the straw.\n\nHand-painted gouache animation. Everything here is AI-generated: the song, every image and every clip made with Suno; storyboard, captions and edit by Claude; produced by Dinis Cruz. Voice made by AI. Part of \"Fresh From the Blocks\", episode 12.\n\nThe song on Suno: https://suno.com/song/413bf3e7-9005-48bf-9039-c0d77c978a0f\n\n#Shorts #NatalDeElvas #Fado #Christmas #Portugal #AI",
+  "linkedin": "Natal de Elvas: a traditional Portuguese Christmas carol from Elvas, in the Alentejo, sung as a fado with the twelve-string Portuguese guitar. A red ribbon, the \"fitinha\" of the first verse, travels through a night in Elvas to the Child in the straw.\n\nHand-painted gouache animation. Everything here is AI-generated: the song, every image and every clip made with Suno; storyboard, captions and edit by Claude; produced by Dinis Cruz. Voice made by AI. Part of \"Fresh From the Blocks\", episode 12.\n\nThe song on Suno: https://suno.com/song/413bf3e7-9005-48bf-9039-c0d77c978a0f\n\n#NatalDeElvas #Fado #Christmas #Portugal #AI"
+ },
+ "youtube": {
+  "title": "Natal de Elvas: a Portuguese Christmas carol, hand-painted by AI #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
