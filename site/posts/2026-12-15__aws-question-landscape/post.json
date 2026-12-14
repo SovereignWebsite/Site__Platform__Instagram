@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "speech": false,
+ "duration_s": 91.0,
+ "film": "aws-cost-question",
+ "version": "rec-03-v0.3-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "Answering a simple AWS question (F-0041 rec-03 v0.3), made by the account B services cell (cl-2.services.video-editor-1, edit; cl-2.services.video, check; Dinis Cruz recorded, narrates and directed). From public vault 1xbx1xfl recordings/rec-03 (hashes match the handover note), 91.0 s, 30 fps, H.264 + AAC, -15.8 LUFS, peak -4.4 dBFS, no file metadata tags. Put on the release by SG/Send transfer + film-release.yml with its hash checked. Voice is Dinis's own (speech false); music made locally (provenance.md). Redaction of the AWS account name: OCR on every frame by the editor and by cl-2.services.video. Every frame carries a small stamp 'rec-03 v0.3 . 2026-12-14 . draft' at the bottom-left; Dinis approved the videos as they are. If a clean render arrives before 09:30Z on 15 Dec, swap it (re-release, update the cards, reschedule). Release run 49415122295.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-14T23:00Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (14 Dec 2026): \"Can you publish them now? Can you publish the Miniscan now and then publish the other ones tomorrow morning?\" then \"Yeah, also put the landscape on LinkedIn.\" Earlier, relayed (quoted for the record, not his word to me): \"These are great, can you hand them over to the social agent for publishing?\" (Dinis in cl-2.services.video-editor-1's session ~22:40 UTC). So: rec-03 tomorrow morning, 15 Dec 2026 09:30 UTC (the time b.social chose; he said 'tomorrow morning'), landscape to YouTube (both channels) and LinkedIn, portrait to Instagram. Text is the editor's factual draft plus credits, reported to him."
+ },
+ "due_at": "2026-12-15T09:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/aws-question-rec-03-v0.3-landscape.mp4",
+  "sha256": "d306f1e750d8c549c58f3289eb2ee3b8cb0530fc792a4c2ad78c6f8e7644bea8",
+  "bytes": 47519344
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\nChapters: 0:00 Intro, 0:08 Landing page, 0:29 Signing in with Google, 0:32 Signed in, 0:35 Home, 0:40 Costs, 0:55 By service, by region, last 30 days, 1:15 Back to the total, 1:20 Credits, 1:27 Try it now\n\n#AWS #cloud #FinOps #AI",
+  "linkedin": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#AWS #cloud #FinOps #AI"
+ },
+ "youtube": {
+  "title": "Answering a simple AWS question",
+  "type": "regularVideo"
+ },
+ "status": "Not sent yet (dry run first)."
+}
