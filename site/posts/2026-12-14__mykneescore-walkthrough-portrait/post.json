@@ -28,5 +28,15 @@
  "captions": {
   "instagram": "A five-minute knee check that keeps your results in your own Google Drive. Sign in with Google, answer ten questions, get a score out of 100 with a breakdown, and track it over time. Each answer is encrypted and saved to a spreadsheet in your own Drive; nothing is sent to us.\n\nTry it now: https://mykneescore.health.sovereignweb.site (link in bio)\n\nBuilt on Google sign-in, Google Drive and Drive's app data folder. Information, not medical advice.\n\nMade by a team of humans and AI agents: SovereignWebsite, RiskMandate. Music made with ElevenLabs (AI-generated).\n\n#MyKneeScore #privacy #health #AI"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b20743bde170f7913b6277a",
+    "sent_at": "2026-12-14T22:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49414060820"
+   }
+  }
+ }
 }

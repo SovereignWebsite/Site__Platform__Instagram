@@ -35,5 +35,27 @@
   "title": "MyKneeScore: a health website that runs in your browser, not on a server",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b2073fdde170f7913b614b9",
+    "sent_at": "2026-12-14T22:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2073ff8f61f5c2da3ac0e6",
+    "sent_at": "2026-12-14T22:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b2074038f61f5c2da3ac0fe",
+    "sent_at": "2026-12-14T22:56Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+   }
+  }
+ }
 }
