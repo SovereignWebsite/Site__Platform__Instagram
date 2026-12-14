@@ -35,26 +35,29 @@
   "title": "MyKneeScore: a health website that runs in your browser, not on a server",
   "type": "regularVideo"
  },
- "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "status": "Sent through Buffer on Dinis's yes (see approved); live links read back 14 Dec 2026.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b2073fdde170f7913b614b9",
     "sent_at": "2026-12-14T22:56Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707",
+    "url": "https://www.youtube.com/watch?v=nZqtVGo6gBo"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b2073ff8f61f5c2da3ac0e6",
     "sent_at": "2026-12-14T22:56Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707",
+    "url": "https://www.youtube.com/watch?v=StZ3rp7P_FM"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b2074038f61f5c2da3ac0fe",
     "sent_at": "2026-12-14T22:56Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49413879707",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538376649407627264"
    }
   }
  }
