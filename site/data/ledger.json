@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-07T00:28Z",
+ "read_at": "2026-12-14T02:19Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -1465,14 +1465,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=6Ng4o-Kc6cg",
+     "url": "https://www.youtube.com/shorts/6Ng4o-Kc6cg",
      "at": "2026-12-02T03:51:20.835Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=wtt80mMhp-o",
+     "url": "https://www.youtube.com/shorts/wtt80mMhp-o",
      "at": "2026-12-02T03:51:23.128Z",
      "reason": null
     },
@@ -1561,14 +1561,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=VNLL2jALg4s",
+     "url": "https://www.youtube.com/shorts/VNLL2jALg4s",
      "at": "2026-12-02T16:00:33.300Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=9rGnf7LEZtc",
+     "url": "https://www.youtube.com/shorts/9rGnf7LEZtc",
      "at": "2026-12-02T16:00:39.546Z",
      "reason": null
     }
@@ -1649,14 +1649,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=FOOIvFEP56o",
+     "url": "https://www.youtube.com/shorts/FOOIvFEP56o",
      "at": "2026-12-02T17:01:06.933Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=wJ4-YGqImlI",
+     "url": "https://www.youtube.com/shorts/wJ4-YGqImlI",
      "at": "2026-12-02T17:01:07.080Z",
      "reason": null
     }
@@ -1737,14 +1737,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=xxdH5XfYDMQ",
+     "url": "https://www.youtube.com/shorts/xxdH5XfYDMQ",
      "at": "2026-12-02T16:30:34.650Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=vnkiTJOxGp0",
+     "url": "https://www.youtube.com/shorts/vnkiTJOxGp0",
      "at": "2026-12-02T16:30:34.328Z",
      "reason": null
     }
@@ -1781,14 +1781,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=xtt4ochnri4",
+     "url": "https://www.youtube.com/shorts/xtt4ochnri4",
      "at": "2026-12-02T17:30:41.356Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=IDVUdzXIZv4",
+     "url": "https://www.youtube.com/shorts/IDVUdzXIZv4",
      "at": "2026-12-02T17:30:34.393Z",
      "reason": null
     }
@@ -1825,14 +1825,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=F6RHlW_Kaw8",
+     "url": "https://www.youtube.com/shorts/F6RHlW_Kaw8",
      "at": "2026-12-02T18:00:52.203Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=E4f_Vh9OgNY",
+     "url": "https://www.youtube.com/shorts/E4f_Vh9OgNY",
      "at": "2026-12-02T18:00:54.493Z",
      "reason": null
     }
@@ -1936,14 +1936,14 @@
     {
      "channel": "youtube",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=11_nTxyVit0",
+     "url": "https://www.youtube.com/shorts/11_nTxyVit0",
      "at": "2026-12-02T15:46:01.981Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "sent",
-     "url": "https://www.youtube.com/watch?v=EacEDTurypo",
+     "url": "https://www.youtube.com/shorts/EacEDTurypo",
      "at": "2026-12-02T15:46:05.395Z",
      "reason": null
     },
@@ -2133,9 +2133,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/p/DgpATAQod14/",
+     "at": "2026-12-07T08:31:03.730Z",
      "reason": null
     },
     {
@@ -2168,9 +2168,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dgpi0afqR7H/",
+     "at": "2026-12-07T13:33:16.969Z",
      "reason": null
     },
     {
@@ -2196,9 +2196,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgqL7eZxYkP/",
+     "at": "2026-12-07T19:32:38.889Z",
      "reason": null
     },
     {
@@ -2224,9 +2224,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgrlF-2qcTh/",
+     "at": "2026-12-08T08:31:38.002Z",
      "reason": null
     },
     {
@@ -2252,9 +2252,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgsHhlUhnxd/",
+     "at": "2026-12-08T13:33:00.252Z",
      "reason": null
     },
     {
@@ -2280,9 +2280,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgswvamN68O/",
+     "at": "2026-12-08T19:33:26.476Z",
      "reason": null
     },
     {
@@ -2308,9 +2308,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DguKE0AzMiq/",
+     "at": "2026-12-09T08:35:13.921Z",
      "reason": null
     },
     {
@@ -2336,9 +2336,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgusStGxZ_E/",
+     "at": "2026-12-09T13:32:36.544Z",
      "reason": null
     },
     {
@@ -2364,9 +2364,9 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": null,
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgvVl4YBczp/",
+     "at": "2026-12-09T19:33:26.629Z",
      "reason": null
     },
     {
@@ -2375,6 +2375,268 @@
      "url": null,
      "at": null,
      "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07__factory-city-rock-landscape",
+   "film": "factory-city",
+   "cut": "horizontal",
+   "version": "rock-1m04-landscape",
+   "kind": "reel",
+   "title": "Factory City: ten days of the Sovereign Website factory building itself (AI-made rock)",
+   "sha256": [],
+   "captions": "site/posts/2026-12-07__factory-city-rock-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=ptu2_fkgXfY",
+     "at": "2026-12-07T05:14:47.823Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=dZtDlk-ud3Q",
+     "at": "2026-12-07T05:14:50.493Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535572608164089856",
+     "at": "2026-12-07T05:15:14.303Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07__factory-city-rock-portrait",
+   "film": "factory-city",
+   "cut": "vertical",
+   "version": "rock-1m04-portrait",
+   "kind": "reel",
+   "title": "Factory City: ten days of the factory building itself #Shorts",
+   "sha256": [
+    "1650d23ec02620fc0ec03d4a2e8b2c4dcb9aa5137cbf0ed88cba67808d629984"
+   ],
+   "captions": "site/posts/2026-12-07__factory-city-rock-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgosROuBVwK/",
+     "at": "2026-12-07T05:37:51.270Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/vzSBJxHnIlI",
+     "at": "2026-12-07T05:35:06.428Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/M6rJMD2jiiY",
+     "at": "2026-12-07T05:35:09.820Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08__padel-coach-reel-v3-8a",
+   "film": "padel-coach-reel",
+   "cut": "vertical",
+   "version": "v3.8a",
+   "kind": "reel",
+   "title": "A padel coach's reel: the bandeja, footwork and strategy (made with AI) #Shorts",
+   "sha256": [
+    "6c7033244727fa8b2bccabfff78aedb0e9ac4dcdc7f87421ccf9801ad8387f6b"
+   ],
+   "captions": "site/posts/2026-12-08__padel-coach-reel-v3-8a/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgsYCKxM-qv/",
+     "at": "2026-12-08T15:56:48.165Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/K7TqBRNhif0",
+     "at": "2026-12-08T15:56:04.054Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/bWotIoroDig",
+     "at": "2026-12-08T15:56:07.781Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536096386077929473",
+     "at": "2026-12-08T15:56:32.859Z",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10__bookvault-print-on-demand-v0-2",
+   "film": "bookvault-print-on-demand",
+   "cut": "vertical",
+   "version": "v0.2",
+   "kind": "reel",
+   "title": "My book, printed on demand by API #Shorts",
+   "sha256": [
+    "ac2ab7dbce1cc279292072550a807037861639a88f1fb3438d02c9fc74a41f3b"
+   ],
+   "captions": "site/posts/2026-12-10__bookvault-print-on-demand-v0-2/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dgx3inNtiDL/",
+     "at": "2026-12-10T19:07:56.318Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/3XhPVgJzT3M",
+     "at": "2026-12-10T19:05:42.994Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/W0yy97car3U",
+     "at": "2026-12-10T19:05:52.219Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536868912899031040",
+     "at": "2026-12-10T19:06:17.597Z",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11__natal-de-elvas-portrait",
+   "film": "natal-de-elvas",
+   "cut": "vertical",
+   "version": "portrait-captioned",
+   "kind": "reel",
+   "title": "Natal de Elvas: a Portuguese Christmas carol, hand-painted by AI #Shorts",
+   "sha256": [
+    "409f64822b1501850e969728c2af213579b8f1c9b46c7567d432afbbbaab9612"
+   ],
+   "captions": "site/posts/2026-12-11__natal-de-elvas-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DgzqZm_RsoP/",
+     "at": "2026-12-11T11:53:47.358Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/Bazz-aTHiwY",
+     "at": "2026-12-11T11:51:04.647Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/tUb3ZoVKCj8",
+     "at": "2026-12-11T11:51:08.257Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537122155071721472",
+     "at": "2026-12-11T11:52:35.125Z",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14__agent-observatory-portrait",
+   "film": "agent-observatory",
+   "cut": "vertical",
+   "version": "v2-portrait",
+   "kind": "reel",
+   "title": "Agent Observatory: 448 agent labels, 14 days, one song #Shorts",
+   "sha256": [
+    "025e042bd099fc316568efbd07c09828a926423ae400920966274e44e3a02721"
+   ],
+   "captions": "site/posts/2026-12-14__agent-observatory-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-14T09:30:00Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-14T09:30:00Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-14T09:30:00Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-14T09:30:00Z",
+     "reason": null
     }
    ]
   }
