@@ -15,7 +15,7 @@
   "at": "2026-12-14T23:00Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session (14 Dec 2026): \"Can you publish them now? Can you publish the Miniscan now and then publish the other ones tomorrow morning?\" then \"Yeah, also put the landscape on LinkedIn.\" Earlier, relayed (quoted for the record, not his word to me): \"These are great, can you hand them over to the social agent for publishing?\" (Dinis in cl-2.services.video-editor-1's session ~22:40 UTC). So: rec-03 tomorrow morning, 15 Dec 2026 09:30 UTC (the time b.social chose; he said 'tomorrow morning'), landscape to YouTube (both channels) and LinkedIn, portrait to Instagram. Text is the editor's factual draft plus credits, reported to him."
+  "words": "Typed in b.social's session (14 Dec 2026): \"Can you publish them now? Can you publish the Miniscan now and then publish the other ones tomorrow morning?\" then \"Yeah, also put the landscape on LinkedIn.\" Earlier, relayed (quoted for the record, not his word to me): \"These are great, can you hand them over to the social agent for publishing?\" (Dinis in cl-2.services.video-editor-1's session ~22:40 UTC). So: rec-03 tomorrow morning, 15 Dec 2026 09:30 UTC (the time b.social chose; he said 'tomorrow morning'), landscape to YouTube (both channels) and LinkedIn, portrait to Instagram. Text is the editor's factual draft plus credits, reported to him. LATER (typed, 14 Dec): \"On YouTube, you should also publish the short version, right? ... you always publish the landscape and the portrait version.\" So the portrait cut also goes to both YouTube channels as a Short, at the same 09:30 UTC time."
  },
  "due_at": "2026-12-15T09:30:00Z",
  "media_release": {
@@ -24,12 +24,15 @@
   "bytes": 47269353
  },
  "channels": [
-  "instagram"
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
  ],
  "captions": {
-  "instagram": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (link in bio) (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#AWS #cloud #FinOps #AI"
+  "instagram": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (link in bio) (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#AWS #cloud #FinOps #AI",
+  "youtube": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#Shorts #AWS #cloud #FinOps #AI"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T09:30:00Z on Dinis's yes (see approved). Live links to be read back after 09:30Z.",
+ "status": "Instagram scheduled for 15 Dec 09:30Z; YouTube Shorts (both channels) added on Dinis's word, not sent yet (dry run first).",
  "published": {
   "channels": {
    "instagram": {
@@ -39,5 +42,9 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415844357"
    }
   }
+ },
+ "youtube": {
+  "title": "Answering a simple AWS question #Shorts",
+  "type": "short"
  }
 }
