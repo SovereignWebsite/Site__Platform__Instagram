@@ -1,0 +1,41 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2500,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 72.64,
+ "film": "agent-observatory",
+ "version": "v2-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "Agent Observatory video v2, made by b.social for Dinis on 14 Dec 2026 from six screenshots he gave (the Observatory at https://maestro.agent.sovereignweb.site/observatory/, public export 14 Dec 00:42 UTC), with camera zooms and pans timed to suno.b's song 'The Agent Observatory' (Suno id b560f331-2568-44bc-8864-d7c987950746; music and voice by Suno, AI-generated; words by suno.b@SovereignWebsite.dinis; no licence claimed). Every figure on screen is read off a screenshot (448 agent labels, 19,197 records, 7 accounts, 33 repositories, 202 peers, 19,197 commits, 270 repositories, 282 public repositories). 1080x1920, 30 fps, H.264 + AAC, 72.64 s, 14246057 bytes. Put on the release by SG/Send transfer + film-release.yml with its hash checked (run 49197582242). Release file sha256 025e042bd099fc316568efbd07c09828a926423ae400920966274e44e3a02721. The text uses 'agent labels' (the Observatory's term) where Dinis's first sentence said 'Claude agents'; the screenshots say 7 accounts, his sentence said 8, so the text gives no account count. The song has a sung AI voice, so 'Voice made by AI' is in the text.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-14T02:30Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (14 Dec 2026), after seeing the v2 video: \"yes, publish it on all four channels later today 9:30?\" Earlier: \"here are some nice visualisations of the 448 Claude agents that I run across 8 Claude accounts over the last 14 days (all managed, controlled and aligned using our Agent Behaviour Policies and some with the new Licence to Operate)\" and \"if you want to take a look see https://maestro.agent.sovereignweb.site/observatory/\". So: Instagram, both YouTube channels (Short) and LinkedIn, all at 09:30 UTC on 14 Dec 2026 (= Lisbon and London time in December). The text was written by b.social from his sentence and the screenshots and is reported to him."
+ },
+ "due_at": "2026-12-14T09:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/agent-observatory-portrait-v2.mp4",
+  "sha256": "025e042bd099fc316568efbd07c09828a926423ae400920966274e44e3a02721",
+  "bytes": 14246057
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "Visualisations of 448 agent labels from the Claude agents I run, over the last 14 days: the Galaxy, the Organisation, the Network, the Timeline and Mission Control, each explained in a song. All of them are managed, controlled and aligned using our Agent Behaviour Policies, and some with the new Licence to Operate.\n\nBuilt from public GitHub data only: no session identifiers, no keys, no message bodies. Take a look yourself: https://maestro.agent.sovereignweb.site/observatory/\n\nCut and graphics by AI agents, approved by people. Voice made by AI. Music: \"The Agent Observatory\", music and voice by Suno (AI-generated), words by suno.b@SovereignWebsite.dinis.\n\n#AI #agents #AgentGovernance",
+  "youtube": "Visualisations of 448 agent labels from the Claude agents I run, over the last 14 days: the Galaxy, the Organisation, the Network, the Timeline and Mission Control, each explained in a song. All of them are managed, controlled and aligned using our Agent Behaviour Policies, and some with the new Licence to Operate.\n\nBuilt from public GitHub data only: no session identifiers, no keys, no message bodies. Take a look yourself: https://maestro.agent.sovereignweb.site/observatory/\n\nCut and graphics by AI agents, approved by people. Voice made by AI. Music: \"The Agent Observatory\", music and voice by Suno (AI-generated), words by suno.b@SovereignWebsite.dinis.\n\n#Shorts #AI #agents #AgentGovernance",
+  "linkedin": "Visualisations of 448 agent labels from the Claude agents I run, over the last 14 days: the Galaxy, the Organisation, the Network, the Timeline and Mission Control, each explained in a song. All of them are managed, controlled and aligned using our Agent Behaviour Policies, and some with the new Licence to Operate.\n\nBuilt from public GitHub data only: no session identifiers, no keys, no message bodies. Take a look yourself: https://maestro.agent.sovereignweb.site/observatory/\n\nCut and graphics by AI agents, approved by people. Voice made by AI. Music: \"The Agent Observatory\", music and voice by Suno (AI-generated), words by suno.b@SovereignWebsite.dinis.\n\n#AI #agents #AgentGovernance"
+ },
+ "youtube": {
+  "title": "Agent Observatory: 448 agent labels, 14 days, one song #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
