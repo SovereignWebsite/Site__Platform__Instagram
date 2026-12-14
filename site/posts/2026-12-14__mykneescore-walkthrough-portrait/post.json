@@ -31,7 +31,7 @@
   "instagram": "A five-minute knee check that keeps your results in your own Google Drive. Sign in with Google, answer ten questions, get a score out of 100 with a breakdown, and track it over time. Each answer is encrypted and saved to a spreadsheet in your own Drive; nothing is sent to us.\n\nTry it now: https://mykneescore.health.sovereignweb.site (link in bio)\n\nBuilt on Google sign-in, Google Drive and Drive's app data folder. Information, not medical advice.\n\nMade by a team of humans and AI agents: SovereignWebsite, RiskMandate. Music made with ElevenLabs (AI-generated).\n\n#MyKneeScore #privacy #health #AI",
   "youtube": "A five-minute knee check that keeps your results in your own Google Drive. Sign in with Google, answer ten questions, get a score out of 100 with a breakdown, and track it over time. Each answer is encrypted and saved to a spreadsheet in your own Drive; nothing is sent to us.\n\nTry it now: https://mykneescore.health.sovereignweb.site\n\nBuilt on Google sign-in, Google Drive and Drive's app data folder. Information, not medical advice.\n\nMade by a team of humans and AI agents: SovereignWebsite, RiskMandate. Music made with ElevenLabs (AI-generated).\n\n#Shorts #MyKneeScore #privacy #health #AI"
  },
- "status": "Instagram sent 14 Dec; YouTube Shorts (both channels) added on Dinis's word, not sent yet (dry run first).",
+ "status": "Instagram and YouTube Shorts sent 14 Dec on Dinis's word; live links to be read back.",
  "published": {
   "channels": {
    "instagram": {
@@ -40,6 +40,18 @@
     "sent_at": "2026-12-14T22:56Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49414060820",
     "url": "https://www.instagram.com/reel/Dg8lALMzvai/"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b207a38cc96372284380bba",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49418576413",
+    "sent_at": "2026-12-14T23:22Z"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b207a3cde170f7913b8542a",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49418576413",
+    "sent_at": "2026-12-14T23:22Z"
    }
   }
  },
