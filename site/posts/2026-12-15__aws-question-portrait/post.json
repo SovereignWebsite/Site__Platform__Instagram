@@ -29,5 +29,15 @@
  "captions": {
   "instagram": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (link in bio) (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#AWS #cloud #FinOps #AI"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-15T09:30:00Z on Dinis's yes (see approved). Live links to be read back after 09:30Z.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b2076a6de170f7913b72224",
+    "scheduled_for": "2026-12-15T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415844357"
+   }
+  }
+ }
 }
