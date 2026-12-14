@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 3000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "speech": false,
+ "duration_s": 150.17,
+ "film": "mykneescore-walkthrough",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "MyKneeScore walkthrough (F-0041 rec-02 v1.0), made by the account B services cell (cl-2.services.video, edit; Dinis Cruz recorded and directed). Fetched from public vault 1xbx1xfl (dev.send.sgraph.ai) recordings/rec-02/work/v1.0, hashes match the conductor's; 150.17 s, 30 fps, H.264 + AAC, -16.3 LUFS, peak -1.4 dBFS. Put on the release by SG/Send transfer + film-release.yml with its hash checked. Voice is Dinis's own (no AI voice), so speech false. Music: ElevenLabs (Creator plan); Dinis confirmed in session that the terms allow this use. Redaction: OCR on every 0.1 s of both files, 0 email matches (cl-2.services.video). Layout note told to Dinis: in the portrait cut the 'Try it now' strip sits at about y 1835. Release run 49412607863.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-14T23:00Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (14 Dec 2026): \"Yes, the 11 labs allow us to publish it. That's fine. And so cool. Can you publish them now? Can you publish the Miniscan now and then publish the other ones tomorrow morning?\" then \"Yeah, also put the landscape on LinkedIn.\" Earlier, relayed (not his word to me, quoted for the record): \"can you give that video to the social team for publishing? Because I'm signing it off ... just publish it.\" So: MyKneeScore now, landscape to YouTube (both channels) and LinkedIn, portrait to Instagram. Text is the video team's post-brief plus a music credit, reported to him as sent."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/mykneescore-walkthrough-v1.0-landscape.mp4",
+  "sha256": "dae4dc09150da0de70c3edcbdcb0ac6f934d4bbe48c2931a09be59d2a470f22a",
+  "bytes": 65684038
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "A five-minute knee check that keeps your results in your own Google Drive. Sign in with Google, answer ten questions, get a score out of 100 with a breakdown, and track it over time. Each answer is encrypted and saved to a spreadsheet in your own Drive; nothing is sent to us.\n\nTry it now: https://mykneescore.health.sovereignweb.site\n\nBuilt on Google sign-in, Google Drive and Drive's app data folder. Information, not medical advice.\n\nMade by a team of humans and AI agents: SovereignWebsite, RiskMandate. Music made with ElevenLabs (AI-generated).\n\n#MyKneeScore #privacy #health #AI",
+  "linkedin": "A five-minute knee check that keeps your results in your own Google Drive. Sign in with Google, answer ten questions, get a score out of 100 with a breakdown, and track it over time. Each answer is encrypted and saved to a spreadsheet in your own Drive; nothing is sent to us.\n\nTry it now: https://mykneescore.health.sovereignweb.site\n\nBuilt on Google sign-in, Google Drive and Drive's app data folder. Information, not medical advice.\n\nMade by a team of humans and AI agents: SovereignWebsite, RiskMandate. Music made with ElevenLabs (AI-generated).\n\n#MyKneeScore #privacy #health #AI"
+ },
+ "youtube": {
+  "title": "MyKneeScore: a health website that runs in your browser, not on a server",
+  "type": "regularVideo"
+ },
+ "status": "Not sent yet (dry run first)."
+}
