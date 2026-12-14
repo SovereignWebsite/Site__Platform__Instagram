@@ -37,5 +37,33 @@
   "title": "Agent Observatory: 448 agent labels, 14 days, one song #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-14T09:30:00Z on Dinis's yes (see approved). Live links to be read back after 09:30Z.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b1f52ad5764005428b46e7a",
+    "scheduled_for": "2026-12-14T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49197806454"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b1f52ad5764005428b46e7c",
+    "scheduled_for": "2026-12-14T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49197806454"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b1f52ae409ff95798a75f17",
+    "scheduled_for": "2026-12-14T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49197806454"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b1f52aebee0e9daae189050",
+    "scheduled_for": "2026-12-14T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49197806454"
+   }
+  }
+ }
 }
