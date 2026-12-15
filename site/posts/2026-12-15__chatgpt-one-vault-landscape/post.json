@@ -35,5 +35,27 @@
   "title": "How to create a shared file system between ChatGPT sessions: one encrypted, versioned vault",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-15T16:00:00Z on Dinis's yes (see approved), after the clean independent check. Live links to be read back after 16:00Z.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a0f07842871b739ab84",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a10211fc7e1b30fe68f",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a11dd573595edddbb81",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+   }
+  }
+ }
 }

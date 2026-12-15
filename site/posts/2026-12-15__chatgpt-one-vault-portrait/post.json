@@ -35,5 +35,27 @@
   "title": "A shared file system between ChatGPT sessions: one encrypted vault #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-15T16:00:00Z on Dinis's yes (see approved), after the clean independent check. Live links to be read back after 16:00Z.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a38211fc7e1b30ff592",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573941559"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a38a5adad9cf7259d17",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573941559"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b215a3907842871b739ba17",
+    "scheduled_for": "2026-12-15T16:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573941559"
+   }
+  }
+ }
 }
