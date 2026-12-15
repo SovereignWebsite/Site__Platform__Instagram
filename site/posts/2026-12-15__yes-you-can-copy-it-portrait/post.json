@@ -35,26 +35,29 @@
   "title": "Yes, you can copy it #Shorts",
   "type": "short"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T13:00:00Z on Dinis's yes (see approved), after the plain and lifted frame checks. Live links to be read back after 13:00Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T13:21Z.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b20c3cf54d6a426ba9bfe87",
-    "scheduled_for": "2026-12-15T13:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915",
+    "url": "https://www.instagram.com/reel/Dg-Fz9xo5HJ/",
+    "sent_at": "2026-12-15T13:05Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b20c3d0eb329bc9ebc469f5",
-    "scheduled_for": "2026-12-15T13:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915",
+    "url": "https://www.youtube.com/shorts/g_ULnfI92ks",
+    "sent_at": "2026-12-15T13:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b20c3d176fbc494e99edd24",
-    "scheduled_for": "2026-12-15T13:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915",
+    "url": "https://www.youtube.com/shorts/AGq1dDM-bv8",
+    "sent_at": "2026-12-15T13:01Z"
    }
   }
  }
