@@ -35,26 +35,29 @@
   "title": "How to create a shared file system between ChatGPT sessions: one encrypted, versioned vault",
   "type": "regularVideo"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T16:00:00Z on Dinis's yes (see approved), after the clean independent check. Live links to be read back after 16:00Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T16:21Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b215a0f07842871b739ab84",
-    "scheduled_for": "2026-12-15T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002",
+    "url": "https://www.youtube.com/watch?v=28-USp_z_MU",
+    "sent_at": "2026-12-15T16:00Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b215a10211fc7e1b30fe68f",
-    "scheduled_for": "2026-12-15T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002",
+    "url": "https://www.youtube.com/watch?v=afg57Ed5ANg",
+    "sent_at": "2026-12-15T16:00Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b215a11dd573595edddbb81",
-    "scheduled_for": "2026-12-15T16:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49573773002",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538634462872506368",
+    "sent_at": "2026-12-15T16:01Z"
    }
   }
  }
