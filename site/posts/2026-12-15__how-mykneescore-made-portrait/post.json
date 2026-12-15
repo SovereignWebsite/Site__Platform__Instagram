@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 157.5,
+ "film": "making-of-mykneescore",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-04 v1.0 PORTRAIT, how the MyKneeScore video was made (F-0041), by the account B services cell; voice-over by ElevenLabs (AI voice: 'Voice made by AI'), music made locally; post brief SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos dev 96179f8. Portrait 1080x1920, 30 fps, 157.5 s, 46748563 bytes, sha256 800ea5c839a1abb9d5487314a3b74c05b3b33bc0258a7edc6c3efdee1a87fe29 (matches the brief), -16.0 LUFS, peak -1.3 dBFS, no metadata tags. Redaction: cl-2.services.video's independent OCR of v1.0 portrait clean (1,575 frames; every '@' hit checked by eye: overlapping graph labels, a bar chart, the credits; no address, key or token; no 'draft'). Released via SG/Send + film-release.yml with the hash checked (run 49446335002).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-15T02:10Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (15 Dec 2026), on the day's plan: \"Yes show them, and yes, it's only like 11 labs. Unlicensed, yes, the Benfica are correct. So the clubs are correct. And so which one is Reg 5? No, we should get the final version. And everything is UK time.\" (Taken as yes to the plan including rec-04 at 12:00, and that the ElevenLabs terms are fine.) Earlier, relayed (quoted for the record): \"The how to video is perfect, can you hand it over to social and ask to be published at 12pm\" (Dinis in cl-2.services.video's session ~00:45 UTC). So: 15 Dec 2026, 12:00 UK = 12:00 UTC; landscape to YouTube (both channels) and LinkedIn; portrait to Instagram and YouTube Shorts (both). Rule typed 14 Dec: on YouTube always both cuts (portrait as a Short)."
+ },
+ "due_at": "2026-12-15T12:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/how-mykneescore-made-v1.0-portrait.mp4",
+  "sha256": "800ea5c839a1abb9d5487314a3b74c05b3b33bc0258a7edc6c3efdee1a87fe29",
+  "bytes": 46748563
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "On 14 December 2026, Dinis Cruz recorded a walkthrough of MyKneeScore, a knee health check that runs in your browser. A team of AI agents turned it into a finished video, signed off for YouTube and Instagram, in one afternoon.\n\nThis making-of shows who did what (the team graph), when each piece came in (from the commits and messages), how vault keys are sealed to each agent so no key travels in plain text, the push the safety layer refused because a raw recording showed an email, the versions and Dinis's notes, the caption fix, and how every frame is checked by OCR so no email is ever on screen.\n\nWe sell these teams: \"What we sell: agent teams and clubs, built on open source.\" Bring your idea and be the creative director. Talk to us.\nRead more: https://newsroom.sgit.ai/articles/the-technical-engine.html and https://newsroom.sgit.ai/articles/the-studio-for-creatives.html\nEverything here is in beta and nothing has a price. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, voice \"Jamie\"). Music made locally for this edit.\n\nCredits: Dinis Cruz (asked for it; creative director). Agents: cl-2.services.video (brief, timeline, vault, checks), cl-2.services.video-editor-2 (this edit), cl-2.services.conductor (started the editor), b.maestro (account B). Tools: Claude (Anthropic), GitHub, SG/Send and sgit vaults, ElevenLabs (voice-over), three.js and Playwright (animation), ffmpeg, tesseract and faster-whisper.\n\n#AIagents #agenticAI #MakingOf #VideoProduction #RiskMandate #SGit",
+  "youtube": "On 14 December 2026, Dinis Cruz recorded a walkthrough of MyKneeScore, a knee health check that runs in your browser. A team of AI agents turned it into a finished video, signed off for YouTube and Instagram, in one afternoon.\n\nThis making-of shows who did what (the team graph), when each piece came in (from the commits and messages), how vault keys are sealed to each agent so no key travels in plain text, the push the safety layer refused because a raw recording showed an email, the versions and Dinis's notes, the caption fix, and how every frame is checked by OCR so no email is ever on screen.\n\nWe sell these teams: \"What we sell: agent teams and clubs, built on open source.\" Bring your idea and be the creative director. Talk to us.\nRead more: https://newsroom.sgit.ai/articles/the-technical-engine.html and https://newsroom.sgit.ai/articles/the-studio-for-creatives.html\nEverything here is in beta and nothing has a price. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, voice \"Jamie\"). Music made locally for this edit.\n\nCredits: Dinis Cruz (asked for it; creative director). Agents: cl-2.services.video (brief, timeline, vault, checks), cl-2.services.video-editor-2 (this edit), cl-2.services.conductor (started the editor), b.maestro (account B). Tools: Claude (Anthropic), GitHub, SG/Send and sgit vaults, ElevenLabs (voice-over), three.js and Playwright (animation), ffmpeg, tesseract and faster-whisper.\n\n#Shorts #AIagents #agenticAI #MakingOf #VideoProduction #RiskMandate #SGit"
+ },
+ "youtube": {
+  "title": "How the MyKneeScore video was made, by one creative director and AI agents #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
