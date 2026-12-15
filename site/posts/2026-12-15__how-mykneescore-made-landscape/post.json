@@ -35,5 +35,27 @@
   "title": "How the MyKneeScore video was made: one creative director and a team of AI agents, in one afternoon",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-15T12:00:00Z on Dinis's yes (see approved). Portrait card to follow after the video agent's eye-check. Live links to be read back after 12:00Z.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b20a32eac21d036a8d09a5c",
+    "scheduled_for": "2026-12-15T12:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b20a32eac21d036a8d09a5d",
+    "scheduled_for": "2026-12-15T12:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b20a32fcc96372284438c7b",
+    "scheduled_for": "2026-12-15T12:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+   }
+  }
+ }
 }
