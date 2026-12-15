@@ -35,26 +35,29 @@
   "title": "How the MyKneeScore video was made: one creative director and a team of AI agents, in one afternoon",
   "type": "regularVideo"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T12:00:00Z on Dinis's yes (see approved). Portrait card to follow after the video agent's eye-check. Live links to be read back after 12:00Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T12:21Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b20a32eac21d036a8d09a5c",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960",
+    "url": "https://www.youtube.com/watch?v=j4bavm6kCw4",
+    "sent_at": "2026-12-15T12:02Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b20a32eac21d036a8d09a5d",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960",
+    "url": "https://www.youtube.com/watch?v=R3NmeC3UTLg",
+    "sent_at": "2026-12-15T12:02Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b20a32fcc96372284438c7b",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49445367960",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538574488683319296",
+    "sent_at": "2026-12-15T12:03Z"
    }
   }
  }

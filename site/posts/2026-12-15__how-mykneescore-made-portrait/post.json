@@ -35,26 +35,29 @@
   "title": "How the MyKneeScore video was made, by one creative director and AI agents #Shorts",
   "type": "short"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T12:00:00Z on Dinis's yes (see approved), after the clean frame check. Live links to be read back after 12:00Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T12:21Z.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b20a525cc9637228443f2ac",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558",
+    "url": "https://www.instagram.com/reel/Dg9-6WMsivx/",
+    "sent_at": "2026-12-15T12:04Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b20a526de170f7913c3ea81",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558",
+    "url": "https://www.youtube.com/shorts/yVFRS9-Yoes",
+    "sent_at": "2026-12-15T12:02Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b20a526cc9637228443f2af",
-    "scheduled_for": "2026-12-15T12:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49446583558",
+    "url": "https://www.youtube.com/shorts/4ebpPH5VvRk",
+    "sent_at": "2026-12-15T12:02Z"
    }
   }
  }
