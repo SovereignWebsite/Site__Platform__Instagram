@@ -36,26 +36,29 @@
   "title": "Answering a simple AWS question",
   "type": "regularVideo"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T09:30:00Z on Dinis's yes (see approved). Live links to be read back after 09:30Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T09:51Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b207669cc9637228436b51f",
-    "scheduled_for": "2026-12-15T09:30:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779",
+    "url": "https://www.youtube.com/watch?v=4NYE8xEq_OI",
+    "sent_at": "2026-12-15T09:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b20766ade170f7913b701b5",
-    "scheduled_for": "2026-12-15T09:30:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779",
+    "url": "https://www.youtube.com/watch?v=8FgvUqaRU_c",
+    "sent_at": "2026-12-15T09:30Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b20766aac21d036a8c41412",
-    "scheduled_for": "2026-12-15T09:30:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415724779",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538536108255625217",
+    "sent_at": "2026-12-15T09:31Z"
    }
   }
  }

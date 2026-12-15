@@ -32,26 +32,29 @@
   "instagram": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (link in bio) (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#AWS #cloud #FinOps #AI",
   "youtube": "What am I spending on AWS this month? In 91 seconds Dinis Cruz signs in with Google to the AWS Platform Sovereign Website and reads his costs live, by service and by region, from his own browser.\n\nRead-only unless you approve a plan. No AWS key is ever made. Each read is one Cost Explorer call ($0.01).\n\nTry it: https://aws.platform.sovereignweb.site (or the twin: a synthetic AWS, no sign-in).\n\nPowered by RiskMandate. Made by Dinis Cruz with a team of AI agents. Music made locally. The AWS account name is hidden.\n\n#Shorts #AWS #cloud #FinOps #AI"
  },
- "status": "Instagram and YouTube Shorts SCHEDULED in Buffer for 2026-12-15T09:30:00Z on Dinis's word; live links to be read back after 09:30Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T09:51Z.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b2076a6de170f7913b72224",
-    "scheduled_for": "2026-12-15T09:30:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415844357"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49415844357",
+    "url": "https://www.instagram.com/reel/Dg9tiCwipzy/",
+    "sent_at": "2026-12-15T09:31Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b207a6bcc96372284381440",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49418720318",
-    "scheduled_for": "2026-12-15T09:30:00Z"
+    "url": "https://www.youtube.com/shorts/q9xqVOBd4z0",
+    "sent_at": "2026-12-15T09:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b207a6bf00666398b93f286",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49418720318",
-    "scheduled_for": "2026-12-15T09:30:00Z"
+    "url": "https://www.youtube.com/shorts/5jJDeTY1rsE",
+    "sent_at": "2026-12-15T09:30Z"
    }
   }
  },
