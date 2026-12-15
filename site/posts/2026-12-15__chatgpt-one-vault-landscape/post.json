@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 219.4,
+ "film": "chatgpt-sessions-sharing-one-vault",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-07 v1.0 horizontal, 'ChatGPT sessions sharing one vault' (F-0041), by the account B services cell: cl-2.services.video (brief, fact check, checks), cl-2.services.video-editor-2 (edit); AI voice-over and music by ElevenLabs, background images by Higgsfield (so the text says 'Voice made by AI'). From public vault 1xbx1xfl recordings/rec-07-sessions-sharing-one-vault/work/v1.0; post brief post-brief-v1.0.md there; article link answers 200. 1920x1080, 30 fps, 3:39, -16.6 LUFS, peak -1.4 dBFS; 61420376 bytes, sha256 6dcb1295f0d033fb9ba8b8c62644469dadaf21ba4973ce87d1c49a1187e18a96 (matches the brief), no metadata tags. Safety: editor-2's full every-frame plain and lifted OCR, 0 hits; cl-2.services.video's independent plain and lifted check at 10 fps (landscape 2,193 frames, portrait 1,757): CLEAN, 0 hits in all four passes, reported 15:12 UTC 15 Dec; it also confirmed Dinis's change on the opening screen. Released via SG/Send + film-release.yml with the hash checked (run 49572872544).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-15T13:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (15 Dec 2026): \"yes, publish rec-07 when it's ready\" (and, on the YouTube altered-content note: \"this is already done\"). Earlier, relayed (quoted for the record): \"make that change and then publish it. Make that the final version\" (Dinis in cl-2.services.video's session ~11:07 UTC). So: when the files are final and cl-2.services.video's independent check is clean; landscape to YouTube (both channels) and LinkedIn; portrait to Instagram and YouTube Shorts (both); at the time stated in due_at."
+ },
+ "due_at": "2026-12-15T16:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/chatgpt-sessions-one-vault-v1.0-landscape.mp4",
+  "sha256": "6dcb1295f0d033fb9ba8b8c62644469dadaf21ba4973ce87d1c49a1187e18a96",
+  "bytes": 61420376
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Dinis returned to a conversation to review a PDF. The conversation was there. The PDF would no longer open. The only route to a deliverable was the conversation that produced it.\n\nThis is how PrompTugal's ChatGPT team fixed it, with one encrypted, versioned SGit vault that every session can share: four ChatGPT roles, files encrypted on the client before they leave the machine, one JSON message per delivery in the recipient's inbox, and one rule that carries the weight: the receiver owns the receipt. It also covers what already exists elsewhere, the proposal for an open Agent Skill any session can load, and what is not solved yet.\n\nRead the full article: https://newsroom.sgit.ai/articles/chatgpt-sessions-sharing-one-vault.html\n\nVoice made by AI (ElevenLabs, voice \"Philippa - Clear British Narrator\"; no human voice in this video). Music: AI-generated with ElevenLabs (instrumental). Background images: AI-generated with Higgsfield. Diagrams, animation and captions built in code (three.js and Playwright).\n\nTechnology by RiskMandate.\n\nCredits: the story by Dinis Cruz (the article, 15 Dec 2026); cg-1.chatgpt (bridge agent; the field report); PrompTugal's ChatGPT team. Video team: cl-2.services.video (brief, fact check, vault, checks), cl-2.services.video-editor-2 (this edit), cl-2.services.conductor (started this editor). Tools: SGit (sgit.ai), ElevenLabs, Higgsfield, three.js, Playwright, ffmpeg, tesseract, faster-whisper, Claude (Anthropic), GitHub.\n\nChapters: 0:00 The PDF that would not open, 0:33 The gap, 0:53 One vault, four roles, 1:24 How a file becomes a message, 1:50 Read a little from a lot, 2:10 Where Claude and GitHub fit, 2:22 Has someone already built this?, 2:44 The opportunity: a skill, 2:59 What is not solved yet, 3:14 It reached you the same way\n\n#ChatGPT #AIagents #SGit #AgentSkills #PrompTugal #RiskMandate",
+  "linkedin": "Dinis returned to a conversation to review a PDF. The conversation was there. The PDF would no longer open. The only route to a deliverable was the conversation that produced it.\n\nThis is how PrompTugal's ChatGPT team fixed it, with one encrypted, versioned SGit vault that every session can share: four ChatGPT roles, files encrypted on the client before they leave the machine, one JSON message per delivery in the recipient's inbox, and one rule that carries the weight: the receiver owns the receipt. It also covers what already exists elsewhere, the proposal for an open Agent Skill any session can load, and what is not solved yet.\n\nRead the full article: https://newsroom.sgit.ai/articles/chatgpt-sessions-sharing-one-vault.html\n\nVoice made by AI (ElevenLabs, voice \"Philippa - Clear British Narrator\"; no human voice in this video). Music: AI-generated with ElevenLabs (instrumental). Background images: AI-generated with Higgsfield. Diagrams, animation and captions built in code (three.js and Playwright).\n\nTechnology by RiskMandate.\n\nCredits: the story by Dinis Cruz (the article, 15 Dec 2026); cg-1.chatgpt (bridge agent; the field report); PrompTugal's ChatGPT team. Video team: cl-2.services.video (brief, fact check, vault, checks), cl-2.services.video-editor-2 (this edit), cl-2.services.conductor (started this editor). Tools: SGit (sgit.ai), ElevenLabs, Higgsfield, three.js, Playwright, ffmpeg, tesseract, faster-whisper, Claude (Anthropic), GitHub.\n\n#ChatGPT #AIagents #SGit #AgentSkills #PrompTugal #RiskMandate"
+ },
+ "youtube": {
+  "title": "How to create a shared file system between ChatGPT sessions: one encrypted, versioned vault",
+  "type": "regularVideo"
+ },
+ "status": "Not sent yet (dry run first)."
+}
