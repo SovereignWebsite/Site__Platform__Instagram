@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 177.4,
+ "film": "yes-you-can-copy-it",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-05 v1.0 vertical, 'Yes, you can copy it' (F-0041), by the account B services cell: cl-2.services.video (checks), cl-2.services.video-editor-3 (edit, final v1.0 = v0.1 landscape / v0.2 portrait with only the stamp and credits build line changed). Narration and music by ElevenLabs (AI voice: 'Voice made by AI'), stills and workshop clip by Higgsfield. From public vault 1xbx1xfl recordings/rec-05-yes-you-can-copy-it/work/v1.0; post brief there (post-brief.md); article https://newsroom.sgit.ai/articles/yes-you-can-copy-it.html answers 200. 1080x1920, 30 fps, 2:57 (under 3 minutes), -16.2 LUFS, peak -1.2 dBFS; 40216583 bytes, sha256 4ef3dc2cdcc9ab3643117a26fdaf7dc98eb761b888a5b0b97141bcb028ddb627 (matches the video agent's), no metadata tags. Safety: cl-2.services.video's plain and lifted OCR passes on v1.0, 0 hits, no 'draft' (04:28 UTC 15 Dec). Released via SG/Send + film-release.yml with the hash checked (run 49463849550).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-15T02:10Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (15 Dec 2026), on the day's plan: \"Yes show them, and yes, it's only like 11 labs. Unlicensed, yes, the Benfica are correct. So the clubs are correct. And so which one is Reg 5? No, we should get the final version. And everything is UK time.\" (Taken as: yes to the plan including rec-05 at 13:00 UK = 13:00 UTC, final version only, ElevenLabs terms fine.) Relayed, quoted for the record: \"say the yes we can to go at 1 p.m.\" (Dinis in cl-2.services.video's session ~01:49 UTC) and \"Perfect , the portrait is also spot on, can you ask social to publish them\" (Dinis in editor-3's session ~01:50 UTC). Rule typed 14 Dec: on YouTube always both cuts. So: landscape to YouTube (both channels) and LinkedIn; portrait to Instagram and YouTube Shorts (both); 13:00 UTC."
+ },
+ "due_at": "2026-12-15T13:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/yes-you-can-copy-it-v1.0-portrait.mp4",
+  "sha256": "4ef3dc2cdcc9ab3643117a26fdaf7dc98eb761b888a5b0b97141bcb028ddb627",
+  "bytes": 40216583
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Yes, you can copy it.\n\nShare, sell, remix, modify and relicense your changes. All he asks: say where it came from.\n\nRead the article: https://newsroom.sgit.ai/articles/yes-you-can-copy-it.html\n\nThis video is a reading of the article by Dinis Cruz (SGit Newsroom, 14 December 2026, CC BY 4.0). It is not legal advice.\n\nVoice made by AI (ElevenLabs, voice \"Karina - Warm British Narrator\"). Music: ElevenLabs (AI-generated). Stills and workshop clip: Higgsfield (AI-generated).\n\nCredits: article by Dinis Cruz (SGit Newsroom), written from his voice memo by the newsroom agent, facts checked by the newsroom's research agent. Script check, voice, music and stills commissioned by cl-2.services.video. WebGL scenes (three.js), edit, captions and mix by cl-2.services.video-editor-3.\n\n#OpenSource #CCBY #Licensing #SGit #AI",
+  "youtube": "Yes, you can copy it.\n\nShare, sell, remix, modify and relicense your changes. All he asks: say where it came from.\n\nRead the article: https://newsroom.sgit.ai/articles/yes-you-can-copy-it.html\n\nThis video is a reading of the article by Dinis Cruz (SGit Newsroom, 14 December 2026, CC BY 4.0). It is not legal advice.\n\nVoice made by AI (ElevenLabs, voice \"Karina - Warm British Narrator\"). Music: ElevenLabs (AI-generated). Stills and workshop clip: Higgsfield (AI-generated).\n\nCredits: article by Dinis Cruz (SGit Newsroom), written from his voice memo by the newsroom agent, facts checked by the newsroom's research agent. Script check, voice, music and stills commissioned by cl-2.services.video. WebGL scenes (three.js), edit, captions and mix by cl-2.services.video-editor-3.\n\n#Shorts #OpenSource #CCBY #Licensing #SGit #AI"
+ },
+ "youtube": {
+  "title": "Yes, you can copy it #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
