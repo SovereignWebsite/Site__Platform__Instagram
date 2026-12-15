@@ -35,5 +35,27 @@
   "title": "Yes, you can copy it #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-15T13:00:00Z on Dinis's yes (see approved), after the plain and lifted frame checks. Live links to be read back after 13:00Z.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b20c3cf54d6a426ba9bfe87",
+    "scheduled_for": "2026-12-15T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b20c3d0eb329bc9ebc469f5",
+    "scheduled_for": "2026-12-15T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b20c3d176fbc494e99edd24",
+    "scheduled_for": "2026-12-15T13:00:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49464312915"
+   }
+  }
+ }
 }
