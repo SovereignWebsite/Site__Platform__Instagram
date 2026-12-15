@@ -35,26 +35,29 @@
   "title": "SAGRES: 17 Years of Silence, a film made entirely in code #Shorts",
   "type": "short"
  },
- "status": "SCHEDULED in Buffer for 2026-12-15T11:00:00Z on Dinis's yes (see approved), after the clean frame check. Live links to be read back after 11:00Z.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-15T11:21Z.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b20a214f00666398b9f5a0e",
-    "scheduled_for": "2026-12-15T11:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507",
+    "url": "https://www.instagram.com/reel/Dg93_QuAG5O/",
+    "sent_at": "2026-12-15T11:03Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b20a21548a3319c55103a50",
-    "scheduled_for": "2026-12-15T11:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507",
+    "url": "https://www.youtube.com/shorts/OEOx8oSaSnM",
+    "sent_at": "2026-12-15T11:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b20a215f00666398b9f5a10",
-    "scheduled_for": "2026-12-15T11:00:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49444744507",
+    "url": "https://www.youtube.com/shorts/qJ8hMegY0EI",
+    "sent_at": "2026-12-15T11:01Z"
    }
   }
  }
