@@ -35,5 +35,27 @@
   "title": "Learn the knee in 3D and VR #Shorts",
   "type": "short"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-16T09:30:00Z on Dinis's yes (see approved), after the clean independent check. Live links to be read back after 09:30Z.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc8deef6e307abf159c9",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684570093"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc8ec3be3b34d9947c56",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684570093"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc8f30d967cdc85a567f",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684570093"
+   }
+  }
+ }
 }

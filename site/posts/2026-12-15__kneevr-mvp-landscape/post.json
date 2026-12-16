@@ -35,5 +35,27 @@
   "title": "Knee VR: learn the knee in 3D and VR, in your browser",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "SCHEDULED in Buffer for 2026-12-16T09:30:00Z on Dinis's yes (see approved), after the clean independent check. Live links to be read back after 09:30Z.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc5f12bc60aa18c0312e",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684449181"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc5fc3be3b34d9946835",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684449181"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b21dc5feef6e307abf14660",
+    "scheduled_for": "2026-12-16T09:30:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49684449181"
+   }
+  }
+ }
 }
