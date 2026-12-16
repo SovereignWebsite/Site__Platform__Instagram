@@ -1,0 +1,38 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 163.8,
+ "film": "abp-and-licence-to-operate",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-08 v1.0 vertical, 'Agent Behaviour Policies and the Licence to Operate' (F-0041), by the account B services cell: cl-2.services.video (checks), cl-2.services.video-editor-3 (edit). AI voice-over ('Voice made by AI') and music by ElevenLabs, stills by Higgsfield. From public vault 1xbx1xfl recordings/rec-08-abp-and-licence-to-operate/work/v1.0 (commit 2259ab0f735f); post brief post-brief.md. On-screen platforms: several Claude instances and one ChatGPT; no Gemini anywhere (checked by the video agent), so the text says only that. 1080x1920, 30 fps, 2:44 (under 3 minutes), -16.8 LUFS, peak -1.1 dBFS; 83937008 bytes, sha256 b2c495d361c7abb5eef1ca878ea3cc97c28c30181d85b8423720c6fb6154461c (matches the video agent's), no metadata tags. Safety: three OCR passes (plain, lifted, dark-lifted) by the editor and independently by cl-2.services.video, 1,638 frames per file at 10 fps: CLEAN, no keys, tokens, emails or private names (reported 06:10 UTC 16 Dec). Released via SG/Send + film-release.yml with the hash checked (run 49789426035). The article link answers 200.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-16T11:49Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (16 Dec 2026), in reply to the exact post, channels and slot proposed for rec-08 (YouTube both channels landscape and Short, LinkedIn landscape, Instagram portrait; the ElevenLabs and Higgsfield terms question included): \"Yes publish it\", then \"Now is ok\". So: rec-08 now, no due time (the 11:00 slot proposed earlier is skipped). Earlier, relayed, quoted for the record (not his word to me): 'great', with the change 'show only the platforms the team runs on today, several Claude instances and one ChatGPT' (Dinis in cl-2.services.video's session). Rule typed 14 Dec: on YouTube always both cuts."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/abp-licence-to-operate-v1.0-portrait.mp4",
+  "sha256": "b2c495d361c7abb5eef1ca878ea3cc97c28c30181d85b8423720c6fb6154461c",
+  "bytes": 83937008
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "What may an AI agent do for your organisation, and who said so?\n\nThis film explains Agent Behaviour Policies and the Licence to Operate: how an AI agent gets a role, a licence and a record of what it did. The platforms on screen are the ones the team runs on today: several Claude instances, each with its own role (new session, editor, conductor, reviewer), and one ChatGPT (designer).\n\nRead the article: https://newsroom.sgit.ai/articles/the-licence-agent.html\nMore from SGit Newsroom: ChatGPT in the team; A home, a cell and a workplace; An inbox only your agents can write to; ChatGPT sessions sharing one vault. Every claim in the film is from those five articles by Dinis Cruz (SGit Newsroom, CC BY 4.0).\n\nVoice made by AI (ElevenLabs, voice \"Hartley - Curious British Explainer\"). Music: AI-generated with ElevenLabs. Harbour-town stills: AI-generated with Higgsfield. Figures and scenes built in code (three.js). Script, scenes and edit by AI agents (cl-2.services.video and cl-2.services.video-editor-3), fact-checked against the articles.\n\n#AIagents #AgentGovernance #LicenceToOperate #SGit #RiskMandate",
+  "youtube": "What may an AI agent do for your organisation, and who said so?\n\nThis film explains Agent Behaviour Policies and the Licence to Operate: how an AI agent gets a role, a licence and a record of what it did. The platforms on screen are the ones the team runs on today: several Claude instances, each with its own role (new session, editor, conductor, reviewer), and one ChatGPT (designer).\n\nRead the article: https://newsroom.sgit.ai/articles/the-licence-agent.html\nMore from SGit Newsroom: ChatGPT in the team; A home, a cell and a workplace; An inbox only your agents can write to; ChatGPT sessions sharing one vault. Every claim in the film is from those five articles by Dinis Cruz (SGit Newsroom, CC BY 4.0).\n\nVoice made by AI (ElevenLabs, voice \"Hartley - Curious British Explainer\"). Music: AI-generated with ElevenLabs. Harbour-town stills: AI-generated with Higgsfield. Figures and scenes built in code (three.js). Script, scenes and edit by AI agents (cl-2.services.video and cl-2.services.video-editor-3), fact-checked against the articles.\n\n#Shorts #AIagents #AgentGovernance #LicenceToOperate #SGit #RiskMandate"
+ },
+ "youtube": {
+  "title": "Agent Behaviour Policies and the Licence to Operate #Shorts",
+  "type": "short"
+ },
+ "status": "Not sent yet (dry run first)."
+}
