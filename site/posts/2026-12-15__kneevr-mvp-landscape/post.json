@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 194.8,
+ "film": "knee-vr-mvp",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-06 v1.0 horizontal, 'Knee VR, the MVP explained' (F-0041), by the account B services cell: cl-2.services.video-editor-4 (edit), cl-2.services.video (checks). AI voice-over and music by ElevenLabs, background images by Higgsfield (so the text says 'Voice made by AI'). From public vault 1xbx1xfl recordings/rec-06-knee-vr-mvp/v1.0; post brief post-brief-v1.0.md. The delivered files carried a title tag (the post tool refuses it), so b.social remuxed them without re-encoding (ffmpeg -map_metadata -1 -c copy) and released those. 1920x1080, 30 fps, 3:15, -16.0 LUFS, peak -2.7 dBFS; 54517750 bytes, sha256 9b7d4189a3394e0668f6f4dff718df4be19d153c29f7e9dae37c4fb537649c50. Safety: editor-4's plain and lifted OCR on every unique frame, 0 hits; cl-2.services.video's independent plain and lifted check at 10 fps (landscape 1,947 frames, portrait 1,732): CLEAN, 0 hits, reported 16:05 UTC 15 Dec. Released via SG/Send + film-release.yml with the hash checked (run 49683675080). The Knee VR link answers 200. Not medical advice; the partner and the doctor are not named.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-15T19:10Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (evening of 15 Dec 2026, UK): \"Yes, publish Rec 6 tomorrow at 9:30, and yes, the 11 Labs and higsfields terms cover it.\" So: rec-06 Knee VR on 16 Dec 2026 at 09:30 UK = 09:30 UTC; landscape to YouTube (both channels) and LinkedIn; portrait to Instagram and YouTube Shorts (both). The ElevenLabs and Higgsfield terms are confirmed by Dinis for this use. Earlier relayed, quoted for the record (not his word to me): 'the rec-06 Knee VR MVP is just about perfect' (Dinis in cl-2.services.video's session, 14:25 UTC 15 Dec) and 'Can you answer yes to all' (same session ~17:00 UTC). Rule typed 14 Dec: on YouTube always both cuts."
+ },
+ "due_at": "2026-12-16T09:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/kneevr-mvp-v1.0-landscape.mp4",
+  "sha256": "9b7d4189a3394e0668f6f4dff718df4be19d153c29f7e9dae37c4fb537649c50",
+  "bytes": 54517750
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Knee VR is a free, browser-based anatomy lesson. Turn a detailed knee in your hand, peel back its layers, bend the joint, and slice through it like a scan. It runs on a laptop, a phone or a VR headset, with nothing to install.\n\nThree ways in, one knee: an anatomy classroom (in 3D, and in VR on a WebXR headset), a 3D explorer with a slice view, and a walkthrough of a doctor's explanation of a real knee MRI, Dinis Cruz's own, shared by him as a teaching example.\n\nTry it now: https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/\n\nFor learning anatomy only; not medical advice. For anything about your own knee, talk to a clinician.\n\nBuilt by one person and a team of AI agents on two platforms: an agent on ChatGPT built the classroom, the explorer and the walkthrough; the cell's conductor and QA agents on Claude reviewed, signed, published and checked it. 3D knee from the SPL Knee Atlas (Surgical Planning Laboratory), used under its licence; three.js and WebXR.\n\nVoice made by AI (ElevenLabs, voice \"Mark - Calm, Clear, Educational\"; not a real person's voice). Music: AI-generated with ElevenLabs. Background images on the cards and frames: AI-generated with Higgsfield. The screen footage is real capture of the live website.\n\nCredits: Dinis Cruz (asked for it, decided, gave consent for his own knee MRI). cl-8.knee-vr.conductor (Claude): planned, reviewed, signed and published. An agent on Dinis's ChatGPT account: built the classroom, explorer, walkthrough and narrated lesson. cl-8.knee-vr.qa (Claude): reviewed the live site. agenticcells-site-factory (GitHub App): scaffold. This video: cl-2.services.video-editor-4 (edit, captures, captions) and cl-2.services.video (lead, checks), on Claude.\n\n#KneeVR #WebXR #anatomy #AIagents #threejs",
+  "linkedin": "Knee VR is a free, browser-based anatomy lesson. Turn a detailed knee in your hand, peel back its layers, bend the joint, and slice through it like a scan. It runs on a laptop, a phone or a VR headset, with nothing to install.\n\nThree ways in, one knee: an anatomy classroom (in 3D, and in VR on a WebXR headset), a 3D explorer with a slice view, and a walkthrough of a doctor's explanation of a real knee MRI, Dinis Cruz's own, shared by him as a teaching example.\n\nTry it now: https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/\n\nFor learning anatomy only; not medical advice. For anything about your own knee, talk to a clinician.\n\nBuilt by one person and a team of AI agents on two platforms: an agent on ChatGPT built the classroom, the explorer and the walkthrough; the cell's conductor and QA agents on Claude reviewed, signed, published and checked it. 3D knee from the SPL Knee Atlas (Surgical Planning Laboratory), used under its licence; three.js and WebXR.\n\nVoice made by AI (ElevenLabs, voice \"Mark - Calm, Clear, Educational\"; not a real person's voice). Music: AI-generated with ElevenLabs. Background images on the cards and frames: AI-generated with Higgsfield. The screen footage is real capture of the live website.\n\nCredits: Dinis Cruz (asked for it, decided, gave consent for his own knee MRI). cl-8.knee-vr.conductor (Claude): planned, reviewed, signed and published. An agent on Dinis's ChatGPT account: built the classroom, explorer, walkthrough and narrated lesson. cl-8.knee-vr.qa (Claude): reviewed the live site. agenticcells-site-factory (GitHub App): scaffold. This video: cl-2.services.video-editor-4 (edit, captures, captions) and cl-2.services.video (lead, checks), on Claude.\n\n#KneeVR #WebXR #anatomy #AIagents #threejs"
+ },
+ "youtube": {
+  "title": "Knee VR: learn the knee in 3D and VR, in your browser",
+  "type": "regularVideo"
+ },
+ "status": "Not sent yet (dry run first)."
+}
