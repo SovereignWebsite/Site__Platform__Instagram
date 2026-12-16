@@ -34,26 +34,29 @@
   "title": "Agent Behaviour Policies and the Licence to Operate",
   "type": "regularVideo"
  },
- "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-16T11:54Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b227b2a41a6a8b0dcfe7a95",
     "sent_at": "2026-12-16T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244",
+    "url": "https://www.youtube.com/watch?v=YzQId6Oa9-o"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b227b2e49baafa0cb89059c",
     "sent_at": "2026-12-16T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244",
+    "url": "https://www.youtube.com/watch?v=zIE3RIUbawo"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b227b3141a6a8b0dcfe7dba",
-    "sent_at": "2026-12-16T11:51Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+    "sent_at": "2026-12-16T11:52Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538934120446590976"
    }
   }
  }

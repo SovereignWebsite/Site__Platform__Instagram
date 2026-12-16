@@ -34,7 +34,7 @@
   "title": "Agent Behaviour Policies and the Licence to Operate #Shorts",
   "type": "short"
  },
- "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "status": "Scheduled/sent on Dinis's yes; some links not yet read back (2026-12-16T11:54Z).",
  "published": {
   "channels": {
    "instagram": {
@@ -47,13 +47,15 @@
     "via": "buffer",
     "buffer_post_id": "6b227b6ae04d59e61147816f",
     "sent_at": "2026-12-16T11:52Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49790030408"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49790030408",
+    "url": "https://www.youtube.com/shorts/jNveVHkc-iI"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b227b6e49baafa0cb890dbf",
     "sent_at": "2026-12-16T11:52Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49790030408"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49790030408",
+    "url": "https://www.youtube.com/shorts/5vP9Tmtv5hQ"
    }
   }
  }
