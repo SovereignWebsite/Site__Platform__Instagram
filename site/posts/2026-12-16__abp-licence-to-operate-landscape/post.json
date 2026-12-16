@@ -34,5 +34,27 @@
   "title": "Agent Behaviour Policies and the Licence to Operate",
   "type": "regularVideo"
  },
- "status": "Not sent yet (dry run first)."
+ "status": "Sent through Buffer now (not scheduled) on Dinis's yes (see approved). Live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b227b2a41a6a8b0dcfe7a95",
+    "sent_at": "2026-12-16T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b227b2e49baafa0cb89059c",
+    "sent_at": "2026-12-16T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b227b3141a6a8b0dcfe7dba",
+    "sent_at": "2026-12-16T11:51Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49789870244"
+   }
+  }
+ }
 }
