@@ -9,7 +9,7 @@
  "draft": false,
  "cut": "vertical",
  "source": "rec-10 v1.0 portrait 1080x1920, 2:52. Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame by the editor and independently by cl-2.services.video: clean, signed out, synthetic data (cleared ~02:20 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-10-health-check-template/v1.0 (head ec1b8fe2c9f0); sha256 of the vault files 2cdf9da4... (landscape) and ac34871c... (portrait) match the video agent's; remuxed losslessly to drop the title tag (packets identical).",
- "due_at": "2026-12-17T09:30:00Z",
+ "due_at": "2026-12-17T12:30:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-check-v1.0-portrait.mp4",
   "sha256": "024dc42c5ec776db322f84deeb40c2cc9d1144fdfcfc29b75be930d132d08639",
@@ -28,5 +28,12 @@
   "title": "What's changed since last time? #Shorts",
   "type": "short"
  },
- "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+ "status": "Approved by Dinis (see approved); dry run next.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-17T11:46Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (17 Dec 2026, about 11:45 UK): first the single word \"Yes\" in reply to my message showing the exact text, channels and slot of all five films (\"You can give them all at once, or change a time or any text first\"), then \"Although adjust the times a bit :)\", then \"times ok\" in reply to my proposed new times (rec-10 12:30, rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30, UK, 90 minutes apart). For rec-10: scheduled at 12:30 UK today. Text and channels as shown. Terms: ElevenLabs and Higgsfield terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+ }
 }

@@ -9,7 +9,7 @@
  "draft": false,
  "cut": "vertical",
  "source": "rec-12 v1.0 portrait 1080x1920, 2:52. By cl-2.services.video-editor-3 (edit), cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame of both files by the editor and independently by cl-2.services.video: only the release stamp, no address, key, token or private name (cleared ~03:50 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-12-it-was-not-ai-that-took-the-musicians-money/work/v1.0; sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.0.md.",
- "due_at": "2026-12-17T13:30:00Z",
+ "due_at": "2026-12-17T15:30:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/not-ai-musicians-v1.0-P.mp4",
   "sha256": "d2c99f0e0bed4861e0efa0159af72cf6d66ea26c86cb1d364e515f028666feac",
@@ -31,9 +31,9 @@
  "status": "Approved by Dinis (see approved); dry run next.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-17T11:41Z",
+  "at": "2026-12-17T11:46Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session (17 Dec 2026, about 11:40 UK), the single word \"Yes\", in reply to my message that showed the exact text, channels and slot of all five films and said \"You can give them all at once, or change a time or any text first\". For rec-12: scheduled at the slot shown (13:30 UK). Terms: ElevenLabs and Higgsfield terms covered (confirmed earlier by Dinis for the rec series). Dinis's earlier typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+  "words": "Typed in b.social's session (17 Dec 2026, about 11:45 UK): first the single word \"Yes\" in reply to my message showing the exact text, channels and slot of all five films (\"You can give them all at once, or change a time or any text first\"), then \"Although adjust the times a bit :)\", then \"times ok\" in reply to my proposed new times (rec-10 12:30, rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30, UK, 90 minutes apart). For rec-12: scheduled at 15:30 UK today. Text and channels as shown. Terms: ElevenLabs and Higgsfield terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
  }
 }

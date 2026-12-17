@@ -9,7 +9,7 @@
  "draft": false,
  "cut": "horizontal",
  "source": "rec-13 v1.3 landscape 1920x1080, 2:56.6. By cl-2.services.video-editor-5 (edit), cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every frame of both files by the editor and independently by cl-2.services.video: only the release stamp, no address, key, token or private name (cleared ~03:20 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-13-a-thousand-versions-of-a-song/work/v1.3 (head 3e2794819a46); sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.3.md (vault commit acdcde7c74d4). Only people the article names appear, by name only; the generated clips show no real person.",
- "due_at": "2026-12-17T11:30:00Z",
+ "due_at": "2026-12-17T14:00:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/thousand-versions-v1.3-L.mp4",
   "sha256": "69c8596cb9c50a66f832b24ab26d432d8077a875957a230fbb478a6372101867",
@@ -28,5 +28,12 @@
   "title": "A thousand versions of a song",
   "type": "regularVideo"
  },
- "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+ "status": "Approved by Dinis (see approved); dry run next.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-17T11:46Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (17 Dec 2026, about 11:45 UK): first the single word \"Yes\" in reply to my message showing the exact text, channels and slot of all five films (\"You can give them all at once, or change a time or any text first\"), then \"Although adjust the times a bit :)\", then \"times ok\" in reply to my proposed new times (rec-10 12:30, rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30, UK, 90 minutes apart). For rec-13: scheduled at 14:00 UK today. Text and channels as shown. Terms: ElevenLabs and Higgsfield terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+ }
 }
