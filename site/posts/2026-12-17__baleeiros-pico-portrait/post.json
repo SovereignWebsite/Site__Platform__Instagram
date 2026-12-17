@@ -30,12 +30,40 @@
   "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next.",
+ "status": "Scheduled in Buffer for 20:00 UK on Dinis's typed yes (see approved); live links to be read back after the slot.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T15:43Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
   "words": "Typed in b.social's session (17 Dec 2026, about 15:43 UK), in reply to the exact text, channels (YouTube Shorts both channels, Instagram, LinkedIn, portrait only), sources line and slot proposed for rec-14: \"yes, post rec-14 as shown at 20:00\". So rec-14 at 20:00 UK today, sources line kept. Earlier, relayed, quoted for the record (not his word to me): 'That is great red-14 , can you just add a watermark of https://sovereignwebsite.org and sent it for release' (Dinis in cl-2.services.video's session). Suno and Higgsfield terms: AI-generated, disclosed in the text."
+ },
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b24032b3cc45767922ca7c6",
+    "scheduled_for": "2026-12-17T20:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b24032c4185d867b42bab1b",
+    "scheduled_for": "2026-12-17T20:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b24032c43faec031b7adfa8",
+    "scheduled_for": "2026-12-17T20:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b24032d43faec031b7adfa9",
+    "scheduled_for": "2026-12-17T20:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+   }
+  }
  }
 }
