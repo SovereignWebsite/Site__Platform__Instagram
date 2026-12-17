@@ -1,0 +1,34 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 178.5,
+ "film": "rec-14-os-baleeiros-do-pico",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-14 v1.0 portrait 1080x1920, 2:58.5, a music video, portrait only (no landscape version exists). Song made with Suno (AI music and singing, the singer is not a real person); painted stills and clips by Higgsfield; edit by Claude agents (cl-2.services.video checks, editor-4). Watermark https://sovereignwebsite.org top left throughout; no version or draft stamp. Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame, 1,785 frames each, controls read the lyric and watermark, CLEAN, by the editor and independently by cl-2.services.video (~15:30 UTC 17 Dec). File from public vault 1xbx1xfl recordings/rec-14-os-baleeiros-do-pico/work/v1.0 (head 31f9b99de241); vault sha256 59b4abb2...041fe9 matches the video agent's; remuxed losslessly to drop the title tag (packets identical). Post brief post-brief-v1.0.md. With no landscape, the portrait also goes to LinkedIn (Dinis's rule).",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/baleeiros-v1.0-P.mp4",
+  "sha256": "cf2563d3442e357bd0c87d973a73f8f0a3ccf1fb535c85c2521ccf284888be0e",
+  "bytes": 182585668
+ },
+ "due_at": "2026-12-17T20:00:00Z",
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "A song for the whalers of Pico. The men of Pico hunted sperm whales from open boats with hand-thrown harpoons; lookouts watched the sea from above each village and fired a rocket when a whale was seen. The last whales were taken in 1987, and today the whaleboats race under sail. The viola da terra, the island's wire-strung viola with two joined hearts for a sound hole, carries the refrain: one heart that leaves, one that stays.\n\nPainted in the spirit of Azorean blue-and-white tiles.\n\nVoice made by AI: the song and the singing are AI-generated with Suno, and the singer is not a real person. Lyric and prompts by Claude; produced by Dinis Cruz; painted stills and animation AI-generated with Higgsfield. Edit, captions and cards by AI agents (Claude). No whale is shown being killed and no real person's face appears.\n\nMore: https://sovereignwebsite.org\nSong: https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800\n\nFacts from National Geographic, Visit Azores, Município das Lajes do Pico (Whalers Museum), Azores Getaways, RTP Açores, Azores regional crafts and RTP.\n\n#Azores #Acores #Pico #LajesdoPico #Baleeiros #VolaDaTerra #MusicVideo #AIMusic #Suno #SovereignWebsite",
+  "youtube": "A song for the whalers of Pico. The men of Pico hunted sperm whales from open boats with hand-thrown harpoons; lookouts watched the sea from above each village and fired a rocket when a whale was seen. The last whales were taken in 1987, and today the whaleboats race under sail. The viola da terra, the island's wire-strung viola with two joined hearts for a sound hole, carries the refrain: one heart that leaves, one that stays.\n\nPainted in the spirit of Azorean blue-and-white tiles.\n\nVoice made by AI: the song and the singing are AI-generated with Suno, and the singer is not a real person. Lyric and prompts by Claude; produced by Dinis Cruz; painted stills and animation AI-generated with Higgsfield. Edit, captions and cards by AI agents (Claude). No whale is shown being killed and no real person's face appears.\n\nMore: https://sovereignwebsite.org\nSong: https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800\n\nFacts from National Geographic, Visit Azores, Município das Lajes do Pico (Whalers Museum), Azores Getaways, RTP Açores, Azores regional crafts and RTP.\n\n#Shorts #Azores #Acores #Pico #LajesdoPico #Baleeiros #VolaDaTerra #MusicVideo #AIMusic #Suno #SovereignWebsite",
+  "linkedin": "A song for the whalers of Pico. The men of Pico hunted sperm whales from open boats with hand-thrown harpoons; lookouts watched the sea from above each village and fired a rocket when a whale was seen. The last whales were taken in 1987, and today the whaleboats race under sail. The viola da terra, the island's wire-strung viola with two joined hearts for a sound hole, carries the refrain: one heart that leaves, one that stays.\n\nPainted in the spirit of Azorean blue-and-white tiles.\n\nVoice made by AI: the song and the singing are AI-generated with Suno, and the singer is not a real person. Lyric and prompts by Claude; produced by Dinis Cruz; painted stills and animation AI-generated with Higgsfield. Edit, captions and cards by AI agents (Claude). No whale is shown being killed and no real person's face appears.\n\nMore: https://sovereignwebsite.org\nSong: https://suno.com/song/c8498fff-0930-4445-9f34-2ef36ec89800\n\nFacts from National Geographic, Visit Azores, Município das Lajes do Pico (Whalers Museum), Azores Getaways, RTP Açores, Azores regional crafts and RTP.\n\n#Azores #Acores #Pico #LajesdoPico #Baleeiros #VolaDaTerra #MusicVideo #AIMusic #Suno #SovereignWebsite"
+ },
+ "youtube": {
+  "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
+  "type": "short"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
