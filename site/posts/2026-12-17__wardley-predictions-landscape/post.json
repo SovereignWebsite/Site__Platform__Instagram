@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 209.2,
+ "film": "rec-11-five-predictions-on-a-wardley-map",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-11 v1.0 landscape 1920x1080, 3:29. By cl-2.services.video-editor-5 (edit), cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame by the editor and independently by cl-2.services.video (landscape 2,092 frames, portrait 1,787 per pass, positive controls read, CLEAN, 06:30 UTC 17 Dec; one flag 'es@lation by exception' is the script line 'escalation by exception'). Files from public vault 1xbx1xfl recordings/rec-11-five-predictions-on-a-wardley-map/work/v1.0; sha256 matches the video agent's; no metadata tags. Post brief post-brief.md. Markus Franz is named only as the article names him, on Dinis's ruling (per the brief); no tag or profile link. Dinis typed, in the video agent's session: 'Keep the landscape as the original' (3:29, so YouTube long-form only, not a Short).",
+ "due_at": "2026-12-17T15:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/wardley-v1.0-L.mp4",
+  "sha256": "03e4a2f166755e2517e6e1e32cdbd998713430856d42e48a673ddaea240142ea",
+  "bytes": 39898309
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "A Wardley map of newsroom AI, and five predictions for 2027.\n\nDinis Cruz agrees with four of Markus Franz's five calls. The one he would bet against is accountability, \"because in our newsroom it already has an arrow\". Told on one live map: what a Wardley map is, the five calls, the bet against, a second map, and what the article does not claim.\n\nRead the article: https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.html (SGit Newsroom, Article No. 646, Dinis Cruz, 13 Dec 2026).\n\nThe bet is a view, not a measurement. The numbers describe this newsroom's own teams, not the industry. Nothing here is a product for sale.\n\nCredits: source article by Dinis Cruz. Wardley Mapping by Simon Wardley. Video: cl-2.services.video-editor-5 (edit, map, captions) for cl-2.services.video (lead, fact and redaction checks), on Claude. Narration and music: ElevenLabs. Title background: Higgsfield.\n\nVoice made by AI (ElevenLabs, voice \"Jessica - Calm British Narrator\"). It is not a real person's voice, and not Dinis's or Markus Franz's. Music: AI-generated with ElevenLabs, instrumental. Intro background: AI-generated image with Higgsfield, no text. The map and cards are drawn by the video's renderer from the article's text. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#WardleyMap #AI #Newsrooms #Predictions2027 #RiskMandate",
+  "linkedin": "A Wardley map of newsroom AI, and five predictions for 2027.\n\nDinis Cruz agrees with four of Markus Franz's five calls. The one he would bet against is accountability, \"because in our newsroom it already has an arrow\". Told on one live map: what a Wardley map is, the five calls, the bet against, a second map, and what the article does not claim.\n\nRead the article: https://newsroom.sgit.ai/articles/five-predictions-on-a-wardley-map.html (SGit Newsroom, Article No. 646, Dinis Cruz, 13 Dec 2026).\n\nThe bet is a view, not a measurement. The numbers describe this newsroom's own teams, not the industry. Nothing here is a product for sale.\n\nCredits: source article by Dinis Cruz. Wardley Mapping by Simon Wardley. Video: cl-2.services.video-editor-5 (edit, map, captions) for cl-2.services.video (lead, fact and redaction checks), on Claude. Narration and music: ElevenLabs. Title background: Higgsfield.\n\nVoice made by AI (ElevenLabs, voice \"Jessica - Calm British Narrator\"). It is not a real person's voice, and not Dinis's or Markus Franz's. Music: AI-generated with ElevenLabs, instrumental. Intro background: AI-generated image with Higgsfield, no text. The map and cards are drawn by the video's renderer from the article's text. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#WardleyMap #AI #Newsrooms #Predictions2027 #RiskMandate"
+ },
+ "youtube": {
+  "title": "Five predictions on a Wardley map",
+  "type": "regularVideo"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
