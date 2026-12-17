@@ -1,0 +1,34 @@
+{
+ "kind": "reel",
+ "presenter": false,
+ "linkedin_footer": false,
+ "speech": false,
+ "duration_s": 6,
+ "film": "buffer-unlisted-test",
+ "version": "v1.0",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "Harmless 6 second test clip made by b.social (a plain title card and a very quiet tone, no people, no data), 1920x1080, no metadata tags. 84362 bytes, sha256 68d43116074b6dc20dc7ff472cb1e5f631f1fdc6f92207fdb1e76bfd88974b20. Purpose: prove that Buffer publishes a YouTube video as unlisted, before the Black Hat interview videos need it.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-17T01:50Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (17 Dec 2026), in reply to the proposal for one unlisted test post on the agent YouTube channel only: \"Yes run the unlisted check in one of these and published them later today on a schedule\". Used the harmless test clip, not a real film, so no unchecked film can leak if Buffer ignored the setting."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/buffer-unlisted-test.mp4",
+  "sha256": "68d43116074b6dc20dc7ff472cb1e5f631f1fdc6f92207fdb1e76bfd88974b20",
+  "bytes": 84362
+ },
+ "channels": ["youtube"],
+ "captions": {
+  "youtube": "Buffer unlisted test. A harmless 6 second test clip, not for viewing. If you can see this in a search or on the channel page, the unlisted setting did not work."
+ },
+ "youtube": {
+  "title": "Buffer unlisted test",
+  "type": "regularVideo",
+  "privacy": "unlisted"
+ },
+ "status": "Prepared 2026-12-17; dry run next."
+}
