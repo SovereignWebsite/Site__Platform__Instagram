@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-14T02:19Z",
+ "read_at": "2026-12-17T16:01Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -2612,31 +2612,1227 @@
    "channels": [
     {
      "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg7IraVBeN0/",
+     "at": "2026-12-14T09:31:03.643Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/NofmoIniGYE",
+     "at": "2026-12-14T09:30:11.838Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/_Y8cxstpHOU",
+     "at": "2026-12-14T09:30:12.713Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538173573316673537",
+     "at": "2026-12-14T09:30:32.816Z",
+     "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14__mykneescore-walkthrough-landscape",
+   "film": "mykneescore-walkthrough",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "MyKneeScore: a health website that runs in your browser, not on a server",
+   "sha256": [
+    "dae4dc09150da0de70c3edcbdcb0ac6f934d4bbe48c2931a09be59d2a470f22a",
+    "cb228d0d470cdffa1158353c5f253004e3458fb9d8eceb037361dc90f495f915"
+   ],
+   "captions": "site/posts/2026-12-14__mykneescore-walkthrough-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=nZqtVGo6gBo",
+     "at": "2026-12-14T22:55:59.057Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=StZ3rp7P_FM",
+     "at": "2026-12-14T22:56:02.493Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538376649407627264",
+     "at": "2026-12-14T22:57:29.939Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14__mykneescore-walkthrough-portrait",
+   "film": "mykneescore-walkthrough",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "MyKneeScore: a health website that runs in your browser, not on a server #Shorts",
+   "sha256": [
+    "c565e94fe78b8db3f4e17ea050df364f30ff2c9a583dfb2e4b010744814ae5c6",
+    "bc6f2ce9113be07b717921bc14d7bf9574ba640c7cbdf30d735247859893b29f"
+   ],
+   "captions": "site/posts/2026-12-14__mykneescore-walkthrough-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg8lALMzvai/",
+     "at": "2026-12-14T22:59:58.968Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/hM0TvTuTt34",
+     "at": "2026-12-14T23:22:35.935Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/Yfg6XW3G09k",
+     "at": "2026-12-14T23:22:38.655Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__aws-question-landscape",
+   "film": "aws-cost-question",
+   "cut": "horizontal",
+   "version": "rec-03-v0.3-landscape",
+   "kind": "reel",
+   "title": "Answering a simple AWS question",
+   "sha256": [],
+   "captions": "site/posts/2026-12-15__aws-question-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=4NYE8xEq_OI",
+     "at": "2026-12-15T09:30:42.675Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=8FgvUqaRU_c",
+     "at": "2026-12-15T09:30:42.541Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538536108255625217",
+     "at": "2026-12-15T09:31:07.744Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__aws-question-portrait",
+   "film": "aws-cost-question",
+   "cut": "vertical",
+   "version": "rec-03-v0.3-portrait",
+   "kind": "reel",
+   "title": "Answering a simple AWS question #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-15__aws-question-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg9tiCwipzy/",
+     "at": "2026-12-15T09:31:52.125Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/q9xqVOBd4z0",
+     "at": "2026-12-15T09:30:43.039Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/5jJDeTY1rsE",
+     "at": "2026-12-15T09:30:42.792Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__chatgpt-one-vault-landscape",
+   "film": "chatgpt-sessions-sharing-one-vault",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "How to create a shared file system between ChatGPT sessions: one encrypted, versioned vault",
+   "sha256": [
+    "6dcb1295f0d033fb9ba8b8c62644469dadaf21ba4973ce87d1c49a1187e18a96"
+   ],
+   "captions": "site/posts/2026-12-15__chatgpt-one-vault-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=28-USp_z_MU",
+     "at": "2026-12-15T16:00:33.798Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=afg57Ed5ANg",
+     "at": "2026-12-15T16:00:34.527Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538634462872506368",
+     "at": "2026-12-15T16:01:57.470Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__chatgpt-one-vault-portrait",
+   "film": "chatgpt-sessions-sharing-one-vault",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "A shared file system between ChatGPT sessions: one encrypted vault #Shorts",
+   "sha256": [
+    "627a49f78f108efb1615ee956ee255f703498c669ed5b8e7a13ac8fad9edcd4b"
+   ],
+   "captions": "site/posts/2026-12-15__chatgpt-one-vault-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg-aIcuQLrm/",
+     "at": "2026-12-15T16:04:31.720Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/FmA56H_y76o",
+     "at": "2026-12-15T16:00:33.417Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/PfFBKX2Bkus",
+     "at": "2026-12-15T16:00:34.576Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__how-mykneescore-made-landscape",
+   "film": "making-of-mykneescore",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "How the MyKneeScore video was made: one creative director and a team of AI agents, in one afternoon",
+   "sha256": [
+    "7ad3f89dd0e812d6d29c8410be0939f240644f378d93ad6f4d502fffab345b90"
+   ],
+   "captions": "site/posts/2026-12-15__how-mykneescore-made-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=j4bavm6kCw4",
+     "at": "2026-12-15T12:02:16.092Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=R3NmeC3UTLg",
+     "at": "2026-12-15T12:02:19.491Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538574488683319296",
+     "at": "2026-12-15T12:03:38.467Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__how-mykneescore-made-portrait",
+   "film": "making-of-mykneescore",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "How the MyKneeScore video was made, by one creative director and AI agents #Shorts",
+   "sha256": [
+    "800ea5c839a1abb9d5487314a3b74c05b3b33bc0258a7edc6c3efdee1a87fe29"
+   ],
+   "captions": "site/posts/2026-12-15__how-mykneescore-made-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg9-6WMsivx/",
+     "at": "2026-12-15T12:04:20.767Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/yVFRS9-Yoes",
+     "at": "2026-12-15T12:02:19.300Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/4ebpPH5VvRk",
+     "at": "2026-12-15T12:02:19.019Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__kneevr-mvp-landscape",
+   "film": "knee-vr-mvp",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "Knee VR: learn the knee in 3D and VR, in your browser",
+   "sha256": [
+    "9b7d4189a3394e0668f6f4dff718df4be19d153c29f7e9dae37c4fb537649c50"
+   ],
+   "captions": "site/posts/2026-12-15__kneevr-mvp-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=z2CaXIsJdSY",
+     "at": "2026-12-16T09:31:08.479Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=SRJcvqizTWI",
+     "at": "2026-12-16T09:31:09.437Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538898850023915520",
+     "at": "2026-12-16T09:32:32.303Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__kneevr-mvp-portrait",
+   "film": "knee-vr-mvp",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Learn the knee in 3D and VR #Shorts",
+   "sha256": [
+    "a56b406788573c5a9b787725ab16c57a36f5ba7725c2c4060f9b3b81c8df7691"
+   ],
+   "captions": "site/posts/2026-12-15__kneevr-mvp-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhASaT_hLiU/",
+     "at": "2026-12-16T09:33:07.616Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/0C127aDrbE0",
+     "at": "2026-12-16T09:31:07.766Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/rw-1ACeYdT4",
+     "at": "2026-12-16T09:31:06.762Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__sagres-f0042-landscape",
+   "film": "sagres-f0042",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "SAGRES: 17 Years of Silence, a film made entirely in code",
+   "sha256": [
+    "a6172776a296ac31e11a39acd3c94b70617011487629ad66314a00b344ae3012",
+    "671d3618d89ae40523b18a7cd11ef035d7adc20cf7aa559ddc412a6597f4ebd2"
+   ],
+   "captions": "site/posts/2026-12-15__sagres-f0042-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=-hlgurAhDwc",
+     "at": "2026-12-15T11:01:19.400Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=GnsDq06Heek",
+     "at": "2026-12-15T11:01:14.964Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538558882668019713",
+     "at": "2026-12-15T11:01:37.676Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__sagres-f0042-portrait",
+   "film": "sagres-f0042",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "SAGRES: 17 Years of Silence, a film made entirely in code #Shorts",
+   "sha256": [
+    "a6172776a296ac31e11a39acd3c94b70617011487629ad66314a00b344ae3012",
+    "671d3618d89ae40523b18a7cd11ef035d7adc20cf7aa559ddc412a6597f4ebd2"
+   ],
+   "captions": "site/posts/2026-12-15__sagres-f0042-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg93_QuAG5O/",
+     "at": "2026-12-15T11:03:33.544Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/OEOx8oSaSnM",
+     "at": "2026-12-15T11:01:16.965Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/qJ8hMegY0EI",
+     "at": "2026-12-15T11:01:16.939Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__yes-you-can-copy-it-landscape",
+   "film": "yes-you-can-copy-it",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "Yes, you can copy it",
+   "sha256": [
+    "d4815d4fb4140e80c2f355c5b70214b8c8eb777efd607fb9536bff9249098672"
+   ],
+   "captions": "site/posts/2026-12-15__yes-you-can-copy-it-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=RhIegyrt4Ww",
+     "at": "2026-12-15T13:01:46.584Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=uRUFJ7xtH5I",
+     "at": "2026-12-15T13:01:51.222Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538589460037505025",
+     "at": "2026-12-15T13:03:07.906Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15__yes-you-can-copy-it-portrait",
+   "film": "yes-you-can-copy-it",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Yes, you can copy it #Shorts",
+   "sha256": [
+    "4ef3dc2cdcc9ab3643117a26fdaf7dc98eb761b888a5b0b97141bcb028ddb627"
+   ],
+   "captions": "site/posts/2026-12-15__yes-you-can-copy-it-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/Dg-Fz9xo5HJ/",
+     "at": "2026-12-15T13:05:45.655Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/g_ULnfI92ks",
+     "at": "2026-12-15T13:01:49.101Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/AGq1dDM-bv8",
+     "at": "2026-12-15T13:01:47.192Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16__abp-licence-to-operate-landscape",
+   "film": "abp-and-licence-to-operate",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "Agent Behaviour Policies and the Licence to Operate",
+   "sha256": [
+    "51a44e7224b61ad8b7e4b84bc16ad8e178df0cfbbd744c717551c10df49f42d1"
+   ],
+   "captions": "site/posts/2026-12-16__abp-licence-to-operate-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=YzQId6Oa9-o",
+     "at": "2026-12-16T11:51:09.568Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=zIE3RIUbawo",
+     "at": "2026-12-16T11:51:12.992Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538934120446590976",
+     "at": "2026-12-16T11:52:41.272Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16__abp-licence-to-operate-portrait",
+   "film": "abp-and-licence-to-operate",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Agent Behaviour Policies and the Licence to Operate #Shorts",
+   "sha256": [
+    "b2c495d361c7abb5eef1ca878ea3cc97c28c30181d85b8423720c6fb6154461c"
+   ],
+   "captions": "site/posts/2026-12-16__abp-licence-to-operate-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhAifi9BODf/",
+     "at": "2026-12-16T11:54:57.566Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/jNveVHkc-iI",
+     "at": "2026-12-16T11:52:13.234Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/5vP9Tmtv5hQ",
+     "at": "2026-12-16T11:52:16.929Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__baleeiros-pico-portrait",
+   "film": "rec-14-os-baleeiros-do-pico",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__baleeiros-pico-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
      "status": "scheduled",
      "url": null,
-     "at": "2026-12-14T09:30:00Z",
+     "at": "2026-12-17T20:00Z",
      "reason": null
     },
     {
      "channel": "youtube",
      "status": "scheduled",
      "url": null,
-     "at": "2026-12-14T09:30:00Z",
+     "at": "2026-12-17T20:00Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
      "status": "scheduled",
      "url": null,
-     "at": "2026-12-14T09:30:00Z",
+     "at": "2026-12-17T20:00Z",
      "reason": null
     },
     {
      "channel": "linkedin",
      "status": "scheduled",
      "url": null,
-     "at": "2026-12-14T09:30:00Z",
+     "at": "2026-12-17T20:00Z",
      "reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__buffer-unlisted-test",
+   "film": "buffer-unlisted-test",
+   "cut": "horizontal",
+   "version": "v1.0",
+   "kind": "reel",
+   "title": "Buffer unlisted test",
+   "sha256": [
+    "68d43116074b6dc20dc7ff472cb1e5f631f1fdc6f92207fdb1e76bfd88974b20"
+   ],
+   "captions": "site/posts/2026-12-17__buffer-unlisted-test/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=VEU-JYcC6BI",
+     "at": "2026-12-17T01:50:54.471Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__capital-talent-landscape",
+   "film": "rec-09-from-capital-to-talent",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "From capital to talent: build first, raise after",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__capital-talent-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__capital-talent-portrait",
+   "film": "rec-09-from-capital-to-talent",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Build first, raise after #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__capital-talent-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T18:30Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__health-check-landscape",
+   "film": "rec-10-health-check",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "Health check: a wellbeing check you keep in your own Google Drive",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__health-check-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=QrTB9jhfSe0",
+     "at": "2026-12-17T12:30:23.816Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=CKqmLTX8RyM",
+     "at": "2026-12-17T12:30:23.215Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539306325516681217",
+     "at": "2026-12-17T12:31:41.939Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__health-check-portrait",
+   "film": "rec-10-health-check",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "What's changed since last time? #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__health-check-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhDLqs4BWbn/",
+     "at": "2026-12-17T12:32:17.828Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/E6gSO2pLGPw",
+     "at": "2026-12-17T12:30:25.445Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/njQpDpYMYgI",
+     "at": "2026-12-17T12:30:19.791Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__not-ai-musicians-landscape",
+   "film": "rec-12-not-ai-took-musicians-money",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "It was not AI that took the musicians' money",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__not-ai-musicians-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=tcQdO1jV1YQ",
+     "at": "2026-12-17T15:30:41.226Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=tovdIsRJiJc",
+     "at": "2026-12-17T15:30:41.172Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539351720548802560",
+     "at": "2026-12-17T15:32:04.946Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__not-ai-musicians-portrait",
+   "film": "rec-12-not-ai-took-musicians-money",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "It was not AI that took the musicians' money #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__not-ai-musicians-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhDgZEyTqHK/",
+     "at": "2026-12-17T15:32:51.566Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/cKMTSzqgOfI",
+     "at": "2026-12-17T15:30:41.259Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/fkRwg-8zncU",
+     "at": "2026-12-17T15:30:41.282Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__thousand-versions-landscape",
+   "film": "rec-13-a-thousand-versions-of-a-song",
+   "cut": "horizontal",
+   "version": "v1.3-landscape",
+   "kind": "reel",
+   "title": "A thousand versions of a song",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__thousand-versions-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=YA8nOyWw7C0",
+     "at": "2026-12-17T14:00:48.162Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=lJ4cH9GusXk",
+     "at": "2026-12-17T14:00:49.253Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539329085932486656",
+     "at": "2026-12-17T14:02:08.510Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__thousand-versions-portrait",
+   "film": "rec-13-a-thousand-versions-of-a-song",
+   "cut": "vertical",
+   "version": "v1.3-portrait",
+   "kind": "reel",
+   "title": "Who shaped the song you love? #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__thousand-versions-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhDWFEMzmod/",
+     "at": "2026-12-17T14:03:31.572Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/g8So6KI4oq0",
+     "at": "2026-12-17T14:00:47.808Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/qFIOHahkHzE",
+     "at": "2026-12-17T14:00:48.160Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__wardley-predictions-landscape",
+   "film": "rec-11-five-predictions-on-a-wardley-map",
+   "cut": "horizontal",
+   "version": "v1.0-landscape",
+   "kind": "reel",
+   "title": "Five predictions on a Wardley map",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__wardley-predictions-landscape/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "youtube",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "instagram",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "Landscape cut: portrait films go to Instagram (instagram.c guide, 1 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17__wardley-predictions-portrait",
+   "film": "rec-11-five-predictions-on-a-wardley-map",
+   "cut": "vertical",
+   "version": "v1.0-portrait",
+   "kind": "reel",
+   "title": "Agree with four, bet against one #Shorts",
+   "sha256": [],
+   "captions": "site/posts/2026-12-17__wardley-predictions-portrait/post.json (captions, caption)",
+   "previous_sends": 0,
+   "state": "current",
+   "channels": [
+    {
+     "channel": "instagram",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "youtube@d8924f",
+     "status": "scheduled",
+     "url": null,
+     "at": "2026-12-17T17:00Z",
+     "reason": null
+    },
+    {
+     "channel": "linkedin",
+     "status": "skipped",
+     "url": null,
+     "at": null,
+     "reason": "LinkedIn takes landscape only (instagram.c guide, 1 Dec 2026)"
     }
    ]
   }

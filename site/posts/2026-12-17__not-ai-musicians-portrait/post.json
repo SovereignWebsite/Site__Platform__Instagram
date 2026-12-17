@@ -28,7 +28,7 @@
   "title": "It was not AI that took the musicians' money #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-17T16:01Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
@@ -41,20 +41,23 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b23cdddb29988b5a566e331",
-    "scheduled_for": "2026-12-17T15:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434",
+    "url": "https://www.instagram.com/reel/DhDgZEyTqHK/",
+    "sent_at": "2026-12-17T15:32Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b23cddd1dcdc9d0363d9a6b",
-    "scheduled_for": "2026-12-17T15:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434",
+    "url": "https://www.youtube.com/shorts/cKMTSzqgOfI",
+    "sent_at": "2026-12-17T15:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b23cddeefd87e32ee3e7362",
-    "scheduled_for": "2026-12-17T15:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046975434",
+    "url": "https://www.youtube.com/shorts/fkRwg-8zncU",
+    "sent_at": "2026-12-17T15:30Z"
    }
   }
  }
