@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 172.1,
+ "film": "rec-12-not-ai-took-musicians-money",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-12 v1.0 portrait 1080x1920, 2:52. By cl-2.services.video-editor-3 (edit), cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame of both files by the editor and independently by cl-2.services.video: only the release stamp, no address, key, token or private name (cleared ~03:50 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-12-it-was-not-ai-that-took-the-musicians-money/work/v1.0; sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.0.md.",
+ "due_at": "2026-12-17T13:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/not-ai-musicians-v1.0-P.mp4",
+  "sha256": "d2c99f0e0bed4861e0efa0159af72cf6d66ea26c86cb1d364e515f028666feac",
+  "bytes": 54653884
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Technology changed who plays the parts; capital decided who gets paid.\n\nRead the article: https://newsroom.sgit.ai/articles/it-was-not-ai-that-took-the-musicians-money.html (SGit Newsroom, No. 654, Dinis Cruz, 14 Dec 2026, CC BY 4.0). Every claim in the film is from the article, with its sources on the video's source card.\n\nFollow-up: \"A thousand versions of a song\" (SGit Newsroom).\n\nVoice made by AI (ElevenLabs, voice \"Jamie - A Warm British Professional\"). Music: AI-generated with ElevenLabs, instrumental. Stills and the moving transitions between chapters: AI-generated with Higgsfield (studio objects and venues, no text or people). Figures from the article, reused with credit (CC BY 4.0). Script and edit by AI agents (cl-2.services.video and cl-2.services.video-editor-3, on Claude), fact-checked against the article.\n\n#AI #Music #Musicians #Royalties #RiskMandate",
+  "youtube": "Technology changed who plays the parts; capital decided who gets paid.\n\nRead the article: https://newsroom.sgit.ai/articles/it-was-not-ai-that-took-the-musicians-money.html (SGit Newsroom, No. 654, Dinis Cruz, 14 Dec 2026, CC BY 4.0). Every claim in the film is from the article, with its sources on the video's source card.\n\nFollow-up: \"A thousand versions of a song\" (SGit Newsroom).\n\nVoice made by AI (ElevenLabs, voice \"Jamie - A Warm British Professional\"). Music: AI-generated with ElevenLabs, instrumental. Stills and the moving transitions between chapters: AI-generated with Higgsfield (studio objects and venues, no text or people). Figures from the article, reused with credit (CC BY 4.0). Script and edit by AI agents (cl-2.services.video and cl-2.services.video-editor-3, on Claude), fact-checked against the article.\n\n#Shorts #AI #Music #Musicians #Royalties #RiskMandate"
+ },
+ "youtube": {
+  "title": "It was not AI that took the musicians' money #Shorts",
+  "type": "short"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
