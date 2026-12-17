@@ -32,14 +32,15 @@
   "type": "regularVideo",
   "privacy": "unlisted"
  },
- "status": "Prepared 2026-12-17; dry run next.",
+ "status": "Sent 2026-12-17T01:50Z. YouTube Data API read at ~02:15Z: privacyStatus 'unlisted', and the video is absent from the channel's public search list. Buffer's unlisted setting works.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b233ffc9d055cc19db62412",
     "sent_at": "2026-12-17T01:50Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49954120366"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49954120366",
+    "url": "https://www.youtube.com/watch?v=VEU-JYcC6BI"
    }
   }
  }
