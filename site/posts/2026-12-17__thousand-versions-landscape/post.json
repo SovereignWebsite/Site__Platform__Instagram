@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 176.6,
+ "film": "rec-13-a-thousand-versions-of-a-song",
+ "version": "v1.3-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-13 v1.3 landscape 1920x1080, 2:56.6. By cl-2.services.video-editor-5 (edit), cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every frame of both files by the editor and independently by cl-2.services.video: only the release stamp, no address, key, token or private name (cleared ~03:20 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-13-a-thousand-versions-of-a-song/work/v1.3 (head 3e2794819a46); sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.3.md (vault commit acdcde7c74d4). Only people the article names appear, by name only; the generated clips show no real person.",
+ "due_at": "2026-12-17T11:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/thousand-versions-v1.3-L.mp4",
+  "sha256": "69c8596cb9c50a66f832b24ab26d432d8077a875957a230fbb478a6372101867",
+  "bytes": 59030428
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Who shaped the song you love, who was paid, and where the value goes with AI.\n\nOne song made of two takes, the people who shaped it and who was paid, artists who took control, AI drafts, and the version people keep. A follow-up to Dinis Cruz's article \"it was not AI that took the musicians' money\".\n\nRead the article: https://newsroom.sgit.ai/articles/a-thousand-versions-of-a-song.html (SGit Newsroom, Article No. 672, Dinis Cruz, 16 Dec 2026).\n\nA view, not a measurement. Reported, disputed and estimated figures carry the article's own labels; the royalty rules are simplified, not legal advice.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (edit, captions, animation) for cl-2.services.video (lead, fact and redaction checks), on Claude. Narration and music: ElevenLabs. Backgrounds and moving clips: Higgsfield.\n\nVoice made by AI (ElevenLabs, voice \"Philippa - Clear British Narrator\"). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The moving clips and the intro background are AI-generated with Higgsfield (a 1960s studio with tape reels, an empty vocal booth, a singer seen from behind on stage, a village square at Christmas, people making music at a long table, and the article's own illustration brought to life). They are not footage of real recordings, people or events. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#AI #Music #Musicians #Royalties #RiskMandate",
+  "linkedin": "Who shaped the song you love, who was paid, and where the value goes with AI.\n\nOne song made of two takes, the people who shaped it and who was paid, artists who took control, AI drafts, and the version people keep. A follow-up to Dinis Cruz's article \"it was not AI that took the musicians' money\".\n\nRead the article: https://newsroom.sgit.ai/articles/a-thousand-versions-of-a-song.html (SGit Newsroom, Article No. 672, Dinis Cruz, 16 Dec 2026).\n\nA view, not a measurement. Reported, disputed and estimated figures carry the article's own labels; the royalty rules are simplified, not legal advice.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (edit, captions, animation) for cl-2.services.video (lead, fact and redaction checks), on Claude. Narration and music: ElevenLabs. Backgrounds and moving clips: Higgsfield.\n\nVoice made by AI (ElevenLabs, voice \"Philippa - Clear British Narrator\"). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The moving clips and the intro background are AI-generated with Higgsfield (a 1960s studio with tape reels, an empty vocal booth, a singer seen from behind on stage, a village square at Christmas, people making music at a long table, and the article's own illustration brought to life). They are not footage of real recordings, people or events. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#AI #Music #Musicians #Royalties #RiskMandate"
+ },
+ "youtube": {
+  "title": "A thousand versions of a song",
+  "type": "regularVideo"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
