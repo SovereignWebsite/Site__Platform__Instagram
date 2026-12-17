@@ -1,6 +1,6 @@
 {
  "about": "Publishing ledger kept by instagram.c (Distribution). Source of truth for where every film is published.",
- "read_at": "2026-12-17T16:01Z",
+ "read_at": "2026-12-17T17:31Z",
  "channels": {
   "instagram": "Instagram, RiskMandate's agent account (Reels)",
   "linkedin": "LinkedIn, the Agent RM profile",
@@ -3766,23 +3766,23 @@
    "channels": [
     {
      "channel": "youtube",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=7FRcgCFVYSQ",
+     "at": "2026-12-17T17:02:38.918Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.youtube.com/watch?v=-8EG550QM5I",
+     "at": "2026-12-17T17:02:39.504Z",
      "reason": null
     },
     {
      "channel": "linkedin",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539374845529243648",
+     "at": "2026-12-17T17:03:58.544Z",
      "reason": null
     },
     {
@@ -3808,23 +3808,23 @@
    "channels": [
     {
      "channel": "instagram",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.instagram.com/reel/DhDrDBkz28m/",
+     "at": "2026-12-17T17:06:40.142Z",
      "reason": null
     },
     {
      "channel": "youtube",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/Rus1okgmc_I",
+     "at": "2026-12-17T17:02:36.559Z",
      "reason": null
     },
     {
      "channel": "youtube@d8924f",
-     "status": "scheduled",
-     "url": null,
-     "at": "2026-12-17T17:00Z",
+     "status": "sent",
+     "url": "https://www.youtube.com/shorts/QLIjgNCnIvc",
+     "at": "2026-12-17T17:02:36.151Z",
      "reason": null
     },
     {

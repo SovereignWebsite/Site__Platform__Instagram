@@ -28,7 +28,7 @@
   "title": "Agree with four, bet against one #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-17T17:31Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
@@ -41,20 +41,23 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b23ce21b29988b5a566f4d4",
-    "scheduled_for": "2026-12-17T17:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857",
+    "url": "https://www.instagram.com/reel/DhDrDBkz28m/",
+    "sent_at": "2026-12-17T17:06Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b23ce2103594a9e02eb65da",
-    "scheduled_for": "2026-12-17T17:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857",
+    "url": "https://www.youtube.com/shorts/Rus1okgmc_I",
+    "sent_at": "2026-12-17T17:02Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b23ce2203594a9e02eb65db",
-    "scheduled_for": "2026-12-17T17:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047213857",
+    "url": "https://www.youtube.com/shorts/QLIjgNCnIvc",
+    "sent_at": "2026-12-17T17:02Z"
    }
   }
  }
