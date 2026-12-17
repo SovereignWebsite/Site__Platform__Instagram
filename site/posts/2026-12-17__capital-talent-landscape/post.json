@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 14000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 177.8,
+ "film": "rec-09-from-capital-to-talent",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-09 v1.0 landscape 1920x1080, 2:58. By cl-2.services.video-editor-2 (edit), cl-2.services.video (lead and checks). Redaction: plain, lifted and dark-lifted OCR on every frame of both files by the editor (5,332 frames each, 0 hits) and independently by cl-2.services.video (1,777 frames per file per pass, positive controls read, CLEAN, 06:15 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-09-from-capital-to-talent/work/v1.0; sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.0.md. The brief suggests the portrait for LinkedIn too; Dinis's standing rule (landscape on LinkedIn when it exists) is used instead.",
+ "due_at": "2026-12-17T17:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/capital-talent-v1.0-L.mp4",
+  "sha256": "5d18f3fbfb8b1dffae44a934bff033d8f45993c4c4c14a6bb32ef0ece8e76681",
+  "bytes": 58264256
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "For a long time, building anything needed capital first, so the value went to capital, and for a long time that was rational. It left out the makers: the people who spent the evenings and were the talent.\n\nDinis Cruz's answer: with agents, now is the time for professionals to build their own companies first, and raise after. The video covers what open source shows at scale (a Harvard Business School working paper estimates its demand-side value at about $8.8 trillion), why this is not an argument against capitalism, why agents change the order, why it suits Europe, and what the argument does not claim.\n\nRead the full article: https://newsroom.sgit.ai/articles/from-capital-to-talent.html\n\nCredits: the story by Dinis Cruz (the article, its images, the voice memo); sources the article cites (HBS, Eurostat, Cory Doctorow, Digital Trends). Video team: cl-2.services.video (brief, fact check, vault, checks), cl-2.services.video-editor-2 (this edit) and cl-2.services.conductor, on Claude. Tools: SGit, ElevenLabs, Higgsfield, three.js and Playwright, ffmpeg, tesseract, faster-whisper, GitHub. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, library voice \"Richard\"). No human voice in this video. Music: AI-generated with ElevenLabs, instrumental. Backgrounds and the five chapter transitions: AI-generated with Higgsfield, starting from the article's own images. The balance scale, cards and animation were built in code.\n\n#OpenSource #Founders #Startups #AIagents #Europe #SGit #RiskMandate",
+  "linkedin": "For a long time, building anything needed capital first, so the value went to capital, and for a long time that was rational. It left out the makers: the people who spent the evenings and were the talent.\n\nDinis Cruz's answer: with agents, now is the time for professionals to build their own companies first, and raise after. The video covers what open source shows at scale (a Harvard Business School working paper estimates its demand-side value at about $8.8 trillion), why this is not an argument against capitalism, why agents change the order, why it suits Europe, and what the argument does not claim.\n\nRead the full article: https://newsroom.sgit.ai/articles/from-capital-to-talent.html\n\nCredits: the story by Dinis Cruz (the article, its images, the voice memo); sources the article cites (HBS, Eurostat, Cory Doctorow, Digital Trends). Video team: cl-2.services.video (brief, fact check, vault, checks), cl-2.services.video-editor-2 (this edit) and cl-2.services.conductor, on Claude. Tools: SGit, ElevenLabs, Higgsfield, three.js and Playwright, ffmpeg, tesseract, faster-whisper, GitHub. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, library voice \"Richard\"). No human voice in this video. Music: AI-generated with ElevenLabs, instrumental. Backgrounds and the five chapter transitions: AI-generated with Higgsfield, starting from the article's own images. The balance scale, cards and animation were built in code.\n\n#OpenSource #Founders #Startups #AIagents #Europe #SGit #RiskMandate"
+ },
+ "youtube": {
+  "title": "From capital to talent: build first, raise after",
+  "type": "regularVideo"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
