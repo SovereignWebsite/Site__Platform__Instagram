@@ -28,7 +28,7 @@
   "title": "From capital to talent: build first, raise after",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-17T19:01Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
@@ -41,20 +41,23 @@
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b23ce50efd87e32ee3e956b",
-    "scheduled_for": "2026-12-17T18:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016",
+    "url": "https://www.youtube.com/watch?v=f0FD-ZXL_aM",
+    "sent_at": "2026-12-17T18:31Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b23ce51efd87e32ee3e956c",
-    "scheduled_for": "2026-12-17T18:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016",
+    "url": "https://www.youtube.com/watch?v=4Qkta3GaKmY",
+    "sent_at": "2026-12-17T18:31Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b23ce511dcdc9d0363dc5ad",
-    "scheduled_for": "2026-12-17T18:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50047310016",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539397183524012034",
+    "sent_at": "2026-12-17T18:32Z"
    }
   }
  }
