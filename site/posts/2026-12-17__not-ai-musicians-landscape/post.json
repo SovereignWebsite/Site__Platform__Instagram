@@ -28,12 +28,34 @@
   "title": "It was not AI that took the musicians' money",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next.",
+ "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
   "words": "Typed in b.social's session (17 Dec 2026, about 11:45 UK): first the single word \"Yes\" in reply to my message showing the exact text, channels and slot of all five films (\"You can give them all at once, or change a time or any text first\"), then \"Although adjust the times a bit :)\", then \"times ok\" in reply to my proposed new times (rec-10 12:30, rec-13 14:00, rec-12 15:30, rec-11 17:00, rec-09 18:30, UK, 90 minutes apart). For rec-12: scheduled at 15:30 UK today. Text and channels as shown. Terms: ElevenLabs and Higgsfield terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+ },
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b23cda703594a9e02eb4587",
+    "scheduled_for": "2026-12-17T15:30Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046797472"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b23cda7b29988b5a566cfc7",
+    "scheduled_for": "2026-12-17T15:30Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046797472"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b23cda8efd87e32ee3e561f",
+    "scheduled_for": "2026-12-17T15:30Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046797472"
+   }
+  }
  }
 }
