@@ -28,7 +28,7 @@
   "title": "Who shaped the song you love? #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-17T14:31Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
@@ -41,20 +41,23 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b23cd6c1dcdc9d0363d6e99",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865",
+    "url": "https://www.instagram.com/reel/DhDWFEMzmod/",
+    "sent_at": "2026-12-17T14:03Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b23cd6cb29988b5a566c590",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865",
+    "url": "https://www.youtube.com/shorts/g8So6KI4oq0",
+    "sent_at": "2026-12-17T14:00Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b23cd6d71e424696690720a",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046684865",
+    "url": "https://www.youtube.com/shorts/qFIOHahkHzE",
+    "sent_at": "2026-12-17T14:00Z"
    }
   }
  }

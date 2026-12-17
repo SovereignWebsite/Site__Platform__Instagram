@@ -28,7 +28,7 @@
   "title": "A thousand versions of a song",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes and 'times ok' (see approved); live links to be read back after the slot.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-17T14:31Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T11:46Z",
@@ -41,20 +41,23 @@
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b23cd44efd87e32ee3e3f26",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807",
+    "url": "https://www.youtube.com/watch?v=YA8nOyWw7C0",
+    "sent_at": "2026-12-17T14:00Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b23cd44efd87e32ee3e3f27",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807",
+    "url": "https://www.youtube.com/watch?v=lJ4cH9GusXk",
+    "sent_at": "2026-12-17T14:00Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b23cd45efd87e32ee3e3f28",
-    "scheduled_for": "2026-12-17T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50046553807",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539329085932486656",
+    "sent_at": "2026-12-17T14:02Z"
    }
   }
  }
