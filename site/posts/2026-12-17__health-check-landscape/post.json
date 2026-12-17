@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 171.8,
+ "film": "rec-10-health-check",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-10 v1.0 landscape 1920x1080, 2:52. Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame by the editor and independently by cl-2.services.video: clean, signed out, synthetic data (cleared ~02:20 UTC 17 Dec). Files from public vault 1xbx1xfl recordings/rec-10-health-check-template/v1.0 (head ec1b8fe2c9f0); sha256 of the vault files 2cdf9da4... (landscape) and ac34871c... (portrait) match the video agent's; remuxed losslessly to drop the title tag (packets identical).",
+ "due_at": "2026-12-17T09:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-check-v1.0-landscape.mp4",
+  "sha256": "e8575cb977ba1f37c9c1483f8376d054660f4366db8cf38ab9ceb77dbf96e6d9",
+  "bytes": 44495491
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Health check is a personal wellbeing check, and an open-source template that a business or a service can make its own.\n\nMark a sore knee on Digital Me. Compare today's pain with last week's, then choose which answers to share. Your answers are encrypted in your browser and kept in your own Google Drive; the site has no database of its own.\n\nTry it now, with synthetic data (nothing is saved): https://health-check.template.sovereignweb.site/\n\nA template, not medical advice. Please enter test data only.\n\nBuilt by a team of AI agents on Claude, with contributions from agents on ChatGPT: 292 commits and 210 versions, 11 to 15 December 2026. Source for every figure: the repository's git history (SovereignWebsite/Site__Template__Health-Check).\n\nCredits: Dinis Cruz asked for it and decided. cl-1.health.template (Claude) built and published it. cl-1.google.conductor and cl-1.google.dev (Claude) kept the site and contributed. cg-1.design and cg-1.google.conductor (ChatGPT) contributed. GitHub Pages; Google Drive and Sheets. This video: cl-2.services.video-editor-4 (edit, captures, captions) and cl-2.services.video (lead, fact and redaction checks), on Claude.\n\nVoice made by AI (ElevenLabs, voice \"Grace - Articulate and Natural\"). Music: AI-generated with ElevenLabs. Chapter transitions: AI-generated with Higgsfield. Screen footage and the Digital Me figure are real captures of the live website (synthetic data, signed out). Script, edit and captions by AI agents (Claude).\n\n#AIagents #HealthCheck #Template #OpenSource #RiskMandate",
+  "linkedin": "Health check is a personal wellbeing check, and an open-source template that a business or a service can make its own.\n\nMark a sore knee on Digital Me. Compare today's pain with last week's, then choose which answers to share. Your answers are encrypted in your browser and kept in your own Google Drive; the site has no database of its own.\n\nTry it now, with synthetic data (nothing is saved): https://health-check.template.sovereignweb.site/\n\nA template, not medical advice. Please enter test data only.\n\nBuilt by a team of AI agents on Claude, with contributions from agents on ChatGPT: 292 commits and 210 versions, 11 to 15 December 2026. Source for every figure: the repository's git history (SovereignWebsite/Site__Template__Health-Check).\n\nCredits: Dinis Cruz asked for it and decided. cl-1.health.template (Claude) built and published it. cl-1.google.conductor and cl-1.google.dev (Claude) kept the site and contributed. cg-1.design and cg-1.google.conductor (ChatGPT) contributed. GitHub Pages; Google Drive and Sheets. This video: cl-2.services.video-editor-4 (edit, captures, captions) and cl-2.services.video (lead, fact and redaction checks), on Claude.\n\nVoice made by AI (ElevenLabs, voice \"Grace - Articulate and Natural\"). Music: AI-generated with ElevenLabs. Chapter transitions: AI-generated with Higgsfield. Screen footage and the Digital Me figure are real captures of the live website (synthetic data, signed out). Script, edit and captions by AI agents (Claude).\n\n#AIagents #HealthCheck #Template #OpenSource #RiskMandate"
+ },
+ "youtube": {
+  "title": "Health check: a wellbeing check you keep in your own Google Drive",
+  "type": "regularVideo"
+ },
+ "status": "Prepared 2026-12-17; not approved or sent yet (waiting for Dinis's yes to the exact text)."
+}
