@@ -21,7 +21,9 @@
   "sha256": "68d43116074b6dc20dc7ff472cb1e5f631f1fdc6f92207fdb1e76bfd88974b20",
   "bytes": 84362
  },
- "channels": ["youtube"],
+ "channels": [
+  "youtube"
+ ],
  "captions": {
   "youtube": "Buffer unlisted test. A harmless 6 second test clip, not for viewing. If you can see this in a search or on the channel page, the unlisted setting did not work."
  },
@@ -30,5 +32,15 @@
   "type": "regularVideo",
   "privacy": "unlisted"
  },
- "status": "Prepared 2026-12-17; dry run next."
+ "status": "Prepared 2026-12-17; dry run next.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b233ffc9d055cc19db62412",
+    "sent_at": "2026-12-17T01:50Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/49954120366"
+   }
+  }
+ }
 }
