@@ -1,0 +1,38 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 178.0,
+ "film": "rec-15-five-identities-for-media-provenance",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-15 v1.0 horizontal, 'Five identities for media provenance' (F-0041), by cl-2.services.video-editor-5 (edit) and cl-2.services.video (lead and checks). Redaction: three OCR passes (plain, lifted, dark-lifted) on every 0.1 s frame, 1,780 frames per pass per layout, controls read, CLEAN, by the editor and independently by cl-2.services.video (~16:30 UTC 18 Dec). Files from public vault 1xbx1xfl recordings/rec-15-five-identities-for-media-provenance/work/v1.0 (head 24c19687f47b); sha256 matches the video agent's; no metadata tags. Post brief post-brief.md. The brief lists the delivery repo provenance link as optional; not added.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-18T16:56Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (18 Dec 2026): \"yes\", then \"great, please publish the video abd text when you have it\", after \"Great, when you receive the materials for rec-15 , please punish it then (ie. Not on a schedule)\" (his words: publish it, not on a schedule). So rec-15 is published now, no due time, with the text from the post brief of the video agent (post-brief.md), as shown to him in my message after the send. The suggested provenance link was not added. Earlier, relayed, quoted for the record (not his word to me): 'Agreed, can you make those changes and then create the final version and send it to the social team for publishing' (Dinis in cl-2.services.video's session). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/provenance-v1.0-L.mp4",
+  "sha256": "e0464fcfd788b31f70862b875b44bf870e0bb3756a9604722be168f8e5b0c3e3",
+  "bytes": 78542420
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Everything in a production can have an identity of its own, backed by a key, so every step can be signed. Signed together, they make a provenance graph, from the final cut back to every camera, crew member, agent and model.\n\nA policy harness in four layers; five identities (the world, the actors, the devices, the processors, the time); what C2PA's Content Credentials already do and what is missing; why agents should not get identities the way people do; one of the studio's films as a graph; a simulated production with 216,000 contributors; and a plan for the studio.\n\nRead the article: https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html (SGit Newsroom, Article No. 695, Dinis Cruz, 18 Dec 2026).\n\nThe five identities are Dinis's understanding of a conversation, not a published model. The large graph is simulated. Nothing here has been built yet.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs. The article's illustrations were made with an image model, as the article credits them.\n\nVoice made by AI (ElevenLabs). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The four illustrations are the article's own, made with an image model and labelled on screen; the diagrams are the article's. No footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#Provenance #ContentCredentials #C2PA #Identity #AIagents #SGit #RiskMandate",
+  "linkedin": "Everything in a production can have an identity of its own, backed by a key, so every step can be signed. Signed together, they make a provenance graph, from the final cut back to every camera, crew member, agent and model.\n\nA policy harness in four layers; five identities (the world, the actors, the devices, the processors, the time); what C2PA's Content Credentials already do and what is missing; why agents should not get identities the way people do; one of the studio's films as a graph; a simulated production with 216,000 contributors; and a plan for the studio.\n\nRead the article: https://newsroom.sgit.ai/articles/five-identities-for-media-provenance.html (SGit Newsroom, Article No. 695, Dinis Cruz, 18 Dec 2026).\n\nThe five identities are Dinis's understanding of a conversation, not a published model. The large graph is simulated. Nothing here has been built yet.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs. The article's illustrations were made with an image model, as the article credits them.\n\nVoice made by AI (ElevenLabs). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The four illustrations are the article's own, made with an image model and labelled on screen; the diagrams are the article's. No footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#Provenance #ContentCredentials #C2PA #Identity #AIagents #SGit #RiskMandate"
+ },
+ "youtube": {
+  "title": "Five identities for media provenance",
+  "type": "regularVideo"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
