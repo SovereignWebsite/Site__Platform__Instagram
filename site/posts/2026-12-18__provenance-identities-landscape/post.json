@@ -34,5 +34,27 @@
   "title": "Five identities for media provenance",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Sent to Buffer 2026-12-18T19:29Z on Dinis's typed go (publish now); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b258980e7c97fdf6b2e4ed4",
+    "sent_at": "2026-12-18T19:29Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2589842b182f5020c175a5",
+    "sent_at": "2026-12-18T19:29Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b258988e7c97fdf6b2e506a",
+    "sent_at": "2026-12-18T19:29Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+   }
+  }
+ }
 }
