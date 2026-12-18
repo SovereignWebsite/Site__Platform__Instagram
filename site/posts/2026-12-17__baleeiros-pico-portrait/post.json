@@ -30,7 +30,7 @@
   "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer for 20:00 UK on Dinis's typed yes (see approved); live links to be read back after the slot.",
+ "status": "Scheduled in Buffer for 20:00 UK on Dinis's typed yes (see approved). YouTube Short on the agent channel confirmed live 20:02 UTC (https://www.youtube.com/shorts/6Aplvb0Cd8Y, from the YouTube Data API). Other links not yet read back: the 20:26 read was rate-limited by Buffer; a fresh read is running.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T15:43Z",
@@ -50,7 +50,8 @@
     "via": "buffer",
     "buffer_post_id": "6b24032c4185d867b42bab1b",
     "scheduled_for": "2026-12-17T20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590",
+    "url": "https://www.youtube.com/shorts/6Aplvb0Cd8Y"
    },
    "youtube@d8924f": {
     "via": "buffer",
