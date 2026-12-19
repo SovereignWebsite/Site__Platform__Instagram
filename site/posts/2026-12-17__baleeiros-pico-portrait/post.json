@@ -14,7 +14,6 @@
   "sha256": "cf2563d3442e357bd0c87d973a73f8f0a3ccf1fb535c85c2521ccf284888be0e",
   "bytes": 182585668
  },
- "due_at": "2026-12-17T20:00:00Z",
  "channels": [
   "instagram",
   "youtube",
@@ -30,7 +29,7 @@
   "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer for 20:00 UK on Dinis's typed yes (see approved). YouTube Short on the agent channel confirmed live 20:02 UTC (https://www.youtube.com/shorts/6Aplvb0Cd8Y, from the YouTube Data API). Other links not yet read back: the 20:26 read was rate-limited by Buffer; a fresh read is running.",
+ "status": "Instagram, YouTube (both channels) live 17 Dec 20:00-20:02. LinkedIn failed at Buffer (LinkedIn limit); retrying LinkedIn only 19 Dec on the same approval.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T15:43Z",
@@ -43,28 +42,33 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b24032b3cc45767922ca7c6",
-    "scheduled_for": "2026-12-17T20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590",
+    "url": "https://www.instagram.com/reel/DhD_W1-COlA/",
+    "sent_at": "2026-12-17T20:03Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b24032c4185d867b42bab1b",
-    "scheduled_for": "2026-12-17T20:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590",
-    "url": "https://www.youtube.com/shorts/6Aplvb0Cd8Y"
+    "url": "https://www.youtube.com/shorts/6Aplvb0Cd8Y",
+    "sent_at": "2026-12-17T20:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b24032c43faec031b7adfa8",
-    "scheduled_for": "2026-12-17T20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
-   },
-   "linkedin": {
-    "via": "buffer",
-    "buffer_post_id": "6b24032d43faec031b7adfa9",
-    "scheduled_for": "2026-12-17T20:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50091892590",
+    "url": "https://www.youtube.com/shorts/ztwCKzosE6w",
+    "sent_at": "2026-12-17T20:01Z"
    }
   }
- }
+ },
+ "retries": [
+  {
+   "channel": "linkedin",
+   "failed_buffer_post_id": "6b24032d43faec031b7adfa9",
+   "error": "Buffer: This post is hitting some limits with LinkedIn at the moment. Check back later and try it again.",
+   "retried_at": "2026-12-19T00:45Z",
+   "note": "Retry of the same approved post, LinkedIn only (the other three channels were sent 17 Dec 20:00 and are skipped); no schedule time, as 20:00 17 Dec has passed."
+  }
+ ]
 }

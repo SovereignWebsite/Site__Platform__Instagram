@@ -34,26 +34,29 @@
   "title": "Everything in a production can have a key #Shorts",
   "type": "short"
  },
- "status": "Sent to Buffer 2026-12-18T19:30Z on Dinis's typed go (publish now); live links to be read back.",
+ "status": "Scheduled/sent on Dinis's yes; some links not yet read back (2026-12-19T00:35Z).",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b2589e044cf8408dadfa184",
-    "sent_at": "2026-12-18T19:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834"
+    "sent_at": "2026-12-18T19:33Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834",
+    "url": "https://www.instagram.com/reel/DhGgn7QoMRW/"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b2589ec582f23ac1b01b5de",
     "sent_at": "2026-12-18T19:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834",
+    "url": "https://www.youtube.com/shorts/V2Bktc2fSpg"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b2589ef44cf8408dadfa373",
     "sent_at": "2026-12-18T19:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371878834",
+    "url": "https://www.youtube.com/shorts/WxCEgcKvCGc"
    }
   }
  }

@@ -34,26 +34,29 @@
   "title": "Five identities for media provenance",
   "type": "regularVideo"
  },
- "status": "Sent to Buffer 2026-12-18T19:29Z on Dinis's typed go (publish now); live links to be read back.",
+ "status": "Scheduled/sent on Dinis's yes; some links not yet read back (2026-12-19T00:35Z).",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b258980e7c97fdf6b2e4ed4",
     "sent_at": "2026-12-18T19:29Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306",
+    "url": "https://www.youtube.com/watch?v=Op1Tg396e5U"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b2589842b182f5020c175a5",
     "sent_at": "2026-12-18T19:29Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306",
+    "url": "https://www.youtube.com/watch?v=PLyNUYiiYOE"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b258988e7c97fdf6b2e506a",
-    "sent_at": "2026-12-18T19:29Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306"
+    "sent_at": "2026-12-18T19:30Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50371642306",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539774146612748289"
    }
   }
  }
