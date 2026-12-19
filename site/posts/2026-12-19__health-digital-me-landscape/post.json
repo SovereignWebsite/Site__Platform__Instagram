@@ -34,26 +34,29 @@
   "title": "health.sovereignweb.site: a body you can touch, a record you keep",
   "type": "regularVideo"
  },
- "status": "Sent to Buffer 19 Dec ~17:10 UK on Dinis's typed go (publish now); live links to be read back. Instagram held until the channel is reconnected.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-19T18:01Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b26ba5aba690c34a1e8561c",
-    "sent_at": "2026-12-19T17:09Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356"
+    "sent_at": "2026-12-19T17:10Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356",
+    "url": "https://www.youtube.com/watch?v=8pmSOLhK4so"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b26ba65425e7504c4491085",
-    "sent_at": "2026-12-19T17:09Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356"
+    "sent_at": "2026-12-19T17:10Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356",
+    "url": "https://www.youtube.com/watch?v=otOACJ0GKGM"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b26ba6d425e7504c44916fe",
     "sent_at": "2026-12-19T17:10Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515385356",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540101257647026177"
    }
   }
  }
