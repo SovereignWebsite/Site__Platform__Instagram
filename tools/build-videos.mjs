@@ -12,6 +12,7 @@ for (const id of readdirSync('site/posts').sort()) {
   const f = `site/posts/${id}/post.json`;
   if (!existsSync(f)) continue;
   if (/unlisted-test/.test(id)) continue; // a harmless test clip, not a film
+  if (/__repost-/.test(id)) continue; // the 6 Dec repost experiment: copies of films already listed, since removed from Instagram
   const p = JSON.parse(readFileSync(f, 'utf8'));
   if (p.kind !== 'reel' || p.draft === true) continue;
   const chans = (p.published && p.published.channels) || {};
@@ -41,7 +42,7 @@ const order = [...films.values()].sort((a, b) => (a.date < b.date ? 1 : a.date >
 const cell = (row, slot) => {
   const l = row.links[slot];
   if (l && l.length) return l.map((x) => `<a href="${esc(x.url)}">${x.kind}</a>`).join(' ');
-  return row.pending[slot] ? '<span class="pend">sent, link to come</span>' : '';
+  return row.pending[slot] ? '<span class="pend">sent, link not recorded</span>' : '';
 };
 const fmt = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const rows = order
