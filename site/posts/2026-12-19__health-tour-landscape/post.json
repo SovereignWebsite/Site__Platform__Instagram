@@ -1,0 +1,33 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2500,
+ "presenter": false,
+ "speech": false,
+ "linkedin_footer": false,
+ "duration_s": 138.2,
+ "film": "rec-16-health-sovereignweb-sites-tour",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-16 v1.0 horizontal, 'A guided tour of the health.sovereignweb.site family' (F-0041), by cl-2.services.video-editor-4 (edit) and cl-2.services.video (lead and checks). Dinis presents in his own voice and, at his request, on camera: the voice and camera are his, not generated; music is ElevenLabs. Redaction: three OCR passes on every 0.1 s frame (about 1,380 per pass per layout), controls read, CLEAN, by the editor and independently by cl-2.services.video (~03:30 UTC 19 Dec); the raw screen was checked before any copy left the private vault. Files from public vault 1xbx1xfl recordings/rec-16-health-sovereignweb-sites-tour/work/v1.0 (head 35ef8b7da688 or later); sha256 matches the video agent's; remuxed losslessly to drop the title tag (packets identical). Post brief post-brief-v1.0.md. No customer named (kept so).",
+ "due_at": "2026-12-19T11:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-tour-v1.0-L.mp4",
+  "sha256": "5dfa53d61b5c11408c8bf97ced384b97718fcd8f20af3a75a94995cea60a37d1",
+  "bytes": 84471302
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Dinis Cruz gives a guided tour of the health.sovereignweb.site family, in his own words: ten sites in one family, from one open-source template, for doctors and other medical professionals who want a health site of their own.\n\nOn the tour: a check-in where you touch a part of the body; wellness, health metrics and supplements, with your data kept in your own Google Drive and no backend; a skeleton and motion atlas; a squat simulation; the shoulder, elbow and ankle; and the platform, \"Your own health site\", from RiskMandate and Sovereign Website.\n\nTry it now: https://health.sovereignweb.site\nYour own health site: https://platform.health.sovereignweb.site\n\nChapters\n0:00 Check in\n0:19 Your data\n0:46 Skeleton and atlas\n1:08 Squat simulation\n1:15 Shoulder, elbow, ankle\n1:40 The platform\n\nCredits: Dinis Cruz (the sites, with the agents below; the screen recording, his camera and narration). Behind the sites: 695 commits across ten public repositories; the cl-1.health and cl-8.health agent cells, the cl-8.omkneehealth agents and the site factory bot. Behind this video: cl-2.services.video (brief, redaction check, music), cl-2.services.video-editor-4 (edit, captions, cards, OCR check) and cl-2.services.conductor, on Claude; ElevenLabs (music bed).\n\nThe voice and the camera are Dinis Cruz's own, recorded with the screen; they are not generated. His words are cut for pauses and false starts only. Music: an instrumental bed AI-generated with ElevenLabs. The 3D body, skeleton and joint models on screen are the sites' own illustrations. Captions from a speech-to-text of his voice, corrected by hand. Edited by AI agents (Claude).\n\n#DigitalHealth #OpenSource #HealthWebsite #Anatomy #NoBackend #SovereignWebsite #RiskMandate",
+  "linkedin": "Dinis Cruz gives a guided tour of the health.sovereignweb.site family, in his own words: ten sites in one family, from one open-source template, for doctors and other medical professionals who want a health site of their own.\n\nOn the tour: a check-in where you touch a part of the body; wellness, health metrics and supplements, with your data kept in your own Google Drive and no backend; a skeleton and motion atlas; a squat simulation; the shoulder, elbow and ankle; and the platform, \"Your own health site\", from RiskMandate and Sovereign Website.\n\nTry it now: https://health.sovereignweb.site\nYour own health site: https://platform.health.sovereignweb.site\n\nChapters\n0:00 Check in\n0:19 Your data\n0:46 Skeleton and atlas\n1:08 Squat simulation\n1:15 Shoulder, elbow, ankle\n1:40 The platform\n\nCredits: Dinis Cruz (the sites, with the agents below; the screen recording, his camera and narration). Behind the sites: 695 commits across ten public repositories; the cl-1.health and cl-8.health agent cells, the cl-8.omkneehealth agents and the site factory bot. Behind this video: cl-2.services.video (brief, redaction check, music), cl-2.services.video-editor-4 (edit, captions, cards, OCR check) and cl-2.services.conductor, on Claude; ElevenLabs (music bed).\n\nThe voice and the camera are Dinis Cruz's own, recorded with the screen; they are not generated. His words are cut for pauses and false starts only. Music: an instrumental bed AI-generated with ElevenLabs. The 3D body, skeleton and joint models on screen are the sites' own illustrations. Captions from a speech-to-text of his voice, corrected by hand. Edited by AI agents (Claude).\n\n#DigitalHealth #OpenSource #HealthWebsite #Anatomy #NoBackend #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "A guided tour of the health.sovereignweb.site family",
+  "type": "regularVideo"
+ },
+ "status": "Prepared 2026-12-19; not approved or sent yet (waiting for Dinis's yes to the exact text and time)."
+}
