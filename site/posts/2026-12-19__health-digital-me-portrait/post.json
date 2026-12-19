@@ -1,0 +1,36 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 92.3,
+ "film": "rec-18-health-digital-me",
+ "version": "v1.1-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-18 v1.1 vertical, 'health.sovereignweb.site: a body you can touch, a record you keep' (health sites series, first film), by cl-2.services.video-editor-4 gen 4 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Clara V) and music (ElevenLabs); screen capture of the live site, signed out, fictional examples. Redaction: three OCR passes on every unique frame with positive controls, by the editor and independently by cl-2.services.video (clean; the only hit is the site's own 'Draft' label and its home-page sentence). Files from public vault 1xbx1xfl recordings/rec-18-health-digital-me/work/v1.1 (head f93f4675df9b); v1.1 not v1.0 (v1.0 had a wrong credits card and was never released); sha256 of the vault files 33e10743... (landscape) and 271e2984... (portrait) match the video agent's; remuxed losslessly to drop the title tag (packets identical). No post brief existed; text drafted from the captions. Instagram left out until the channel is reconnected in Buffer.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-19T17:10Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (19 Dec 2026, about 14:30 to 17:00 UK): \"Ok Okay. So all the other videos I published, you also should have a new one that I just approved about the sovereign website health, which you could also publish when it's out there. And I'll look at reconnecting Instagram.\" I told him (reply to that) I read it as rec-20 and would publish promptly, without Instagram until reconnected; rec-18, the first of the health sites series that he approved in editor-4's session, then arrived cleared, and I told him it was very likely the film and to say if not (no objection). So rec-18 is published now, no schedule, on YouTube (both channels) and LinkedIn, without Instagram. The post text is drafted by b.social from the film's own captions and the video agent's note (link https://health.sovereignweb.site/ and 'Information, not medical advice'). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'So the video looks great. Can you publish it?' (Dinis in cl-2.services.video-editor-4 gen 4's session)."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-digital-me-v1.1-P.mp4",
+  "sha256": "3e9b3a964ad61894cc44ffabb0880423c2a870e4579df177308a2fe2e95e7d05",
+  "bytes": 20443869
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "youtube": "How are you feeling today? That is the first thing health.sovereignweb.site asks, with a body you can touch, and a record you keep yourself.\n\nThis is Digital Me: turn it, change its shape and its size. It is an illustration and shows no one's data. Touch a part of the body to go to the site for it, or check in. You can try it without an account, in your browser tab, with fictional answers: tap a body area, then choose a number from zero to ten, and rate it again to see the change over time. Sign in with Google, and your check-ups go to a spreadsheet in your own Google Drive, encrypted in your browser first.\n\nInformation, not medical advice. Your health data stays in your own browser or your own Google Drive, never on the site's servers. The examples in the film are fictional.\n\nTry it now: https://health.sovereignweb.site/\n\nThe first film of a series on the health sites. Credits: video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The screen footage is a recording of the live site, signed out, with its own fictional examples. Script, edit and captions by AI agents (Claude), every line checked against the site.\n\n#Shorts #DigitalHealth #OpenSource #HealthWebsite #DigitalMe #NoBackend #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "A body you can touch, a record you keep #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
