@@ -1,8 +1,16 @@
 # Reads Buffer's status, public link and metrics (counts only) for every post sent from this site.
-# By hand only. Read-only: it sends, edits and deletes nothing. The key is never echoed.
+# Once a day at 06:17 UTC (UK time in winter), or by hand. Read-only: it sends, edits and deletes nothing. The key is never echoed.
+# Buffer's API plan is 12,000 calls per 30 days (1,800 a day), and every post read costs one call. So the daily read covers the last 7 days only
+# (about 40 to 70 calls); run by hand with days 60 for a full read, at most once a week and never near a post. Dinis Cruz agreed this on 19 Dec 2026.
 name: Read metrics
 on:
+  schedule:
+    - cron: '17 6 * * *'
   workflow_dispatch:
+    inputs:
+      days:
+        description: Read posts from the last N days (7 for the daily read; 60 for a full read, once a week at most)
+        default: '7'
 permissions:
   contents: read
 jobs:
@@ -19,4 +27,5 @@ jobs:
       - name: Read
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ONLY_DAYS: ${{ inputs.days || '7' }}
         run: node tools/read-metrics.mjs
