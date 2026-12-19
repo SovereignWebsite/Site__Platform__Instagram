@@ -10,7 +10,7 @@
  "draft": false,
  "cut": "vertical",
  "source": "rec-16 v1.0 vertical, 'A guided tour of the health.sovereignweb.site family' (F-0041), by cl-2.services.video-editor-4 (edit) and cl-2.services.video (lead and checks). Dinis presents in his own voice and, at his request, on camera: the voice and camera are his, not generated; music is ElevenLabs. Redaction: three OCR passes on every 0.1 s frame (about 1,380 per pass per layout), controls read, CLEAN, by the editor and independently by cl-2.services.video (~03:30 UTC 19 Dec); the raw screen was checked before any copy left the private vault. Files from public vault 1xbx1xfl recordings/rec-16-health-sovereignweb-sites-tour/work/v1.0 (head 35ef8b7da688 or later); sha256 matches the video agent's; remuxed losslessly to drop the title tag (packets identical). Post brief post-brief-v1.0.md. No customer named (kept so).",
- "due_at": "2026-12-19T11:30:00Z",
+ "due_at": "2026-12-19T13:30:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-tour-v1.0-P.mp4",
   "sha256": "5f31f867f60bbd8c880026a0c58990c1a7adfab2fad0fb70b311232e3a5e2b65",
@@ -32,9 +32,9 @@
  "status": "Approved by Dinis (see approved); dry run next.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-19T08:00Z",
+  "at": "2026-12-19T10:31Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session (19 Dec 2026, about 08:00 UK): \"Yes post both\", in reply to my message showing the exact text, channels and times of rec-17 (09:30 UK) and rec-16 (11:30 UK) and saying 'yes, post rec-17 as shown at 09:30' / 'yes, post rec-16 as shown at 11:30' (it also allowed 'now' or changes; he asked for none). So rec-16 is scheduled at 11:30 UK today, text as shown (names GitHub, Docker and cited authors as the article does; no customer named). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Earlier, relayed, quoted for the record (not his word to me): Dinis in the editors' sessions. Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+  "words": "Typed in b.social's session (19 Dec 2026, about 10:30 UK): \"Yes post both\", in reply to my message showing the exact text and channels of rec-17 (proposed 09:30 UK) and rec-16 (proposed 11:30 UK). His reply came after 09:30, so I moved each time to the next two-hour slot and told him: rec-16 at 13:30 UK today (was 11:30). Text and channels as shown (names GitHub, Docker and cited authors as the article does; no customer named). The times are the only change; he can pull either back. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
  }
 }

@@ -9,7 +9,7 @@
  "draft": false,
  "cut": "horizontal",
  "source": "rec-17 v1.0 horizontal, 'Software needs identities and grants too' (F-0041, follow-on to rec-15), by cl-2.services.video-editor-5 (edit) and cl-2.services.video (lead and checks). Redaction: three OCR passes on every 0.1 s frame, 1,784 frames per pass per layout, controls read, CLEAN, by the editor and independently by cl-2.services.video (~01:30 UTC 19 Dec). Files from public vault 1xbx1xfl recordings/rec-17-software-needs-a-grant-too/work/v1.0 (head 593af0e29e02); sha256 matches the video agent's; no metadata tags. Post brief post-brief.md. The brief says not to attach the xkcd comic (described in words only in the film); not attached. The brief's optional provenance link (delivery repo) not added.",
- "due_at": "2026-12-19T09:30:00Z",
+ "due_at": "2026-12-19T11:30:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/software-grant-v1.0-L.mp4",
   "sha256": "436e4582d6005c68bba3f21ded596c96302348f9e9828bc70a4a3219eb2f3536",
@@ -31,9 +31,9 @@
  "status": "Approved by Dinis (see approved); dry run next.",
  "approved": {
   "by": "Dinis Cruz",
-  "at": "2026-12-19T08:00Z",
+  "at": "2026-12-19T10:31Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session (19 Dec 2026, about 08:00 UK): \"Yes post both\", in reply to my message showing the exact text, channels and times of rec-17 (09:30 UK) and rec-16 (11:30 UK) and saying 'yes, post rec-17 as shown at 09:30' / 'yes, post rec-16 as shown at 11:30' (it also allowed 'now' or changes; he asked for none). So rec-17 is scheduled at 09:30 UK today, text as shown (names GitHub, Docker and cited authors as the article does; no customer named). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Earlier, relayed, quoted for the record (not his word to me): Dinis in the editors' sessions. Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+  "words": "Typed in b.social's session (19 Dec 2026, about 10:30 UK): \"Yes post both\", in reply to my message showing the exact text and channels of rec-17 (proposed 09:30 UK) and rec-16 (proposed 11:30 UK). His reply came after 09:30, so I moved each time to the next two-hour slot and told him: rec-17 at 11:30 UK today (was 09:30). Text and channels as shown (names GitHub, Docker and cited authors as the article does; no customer named). The times are the only change; he can pull either back. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
  }
 }
