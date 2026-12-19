@@ -29,7 +29,7 @@
   "title": "Os Baleeiros do Pico (Lajes do Pico, Azores) #Shorts",
   "type": "short"
  },
- "status": "Instagram and YouTube live 17 Dec 20:00; LinkedIn re-sent 19 Dec (first attempt failed at Buffer: LinkedIn limit). LinkedIn link to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-19T07:46Z.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-17T15:43Z",
@@ -63,9 +63,10 @@
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b25d1f56bf2cf66f5e42ac6",
-    "sent_at": "2026-12-19T00:38Z",
+    "sent_at": "2026-12-19T00:39Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50419427394",
-    "note": "retry of the failed 17 Dec LinkedIn post"
+    "note": "retry of the failed 17 Dec LinkedIn post",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539851927719854081"
    }
   }
  },
