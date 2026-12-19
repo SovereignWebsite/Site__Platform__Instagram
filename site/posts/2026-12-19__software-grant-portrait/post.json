@@ -9,7 +9,6 @@
  "draft": false,
  "cut": "vertical",
  "source": "rec-17 v1.0 vertical, 'Software needs identities and grants too' (F-0041, follow-on to rec-15), by cl-2.services.video-editor-5 (edit) and cl-2.services.video (lead and checks). Redaction: three OCR passes on every 0.1 s frame, 1,784 frames per pass per layout, controls read, CLEAN, by the editor and independently by cl-2.services.video (~01:30 UTC 19 Dec). Files from public vault 1xbx1xfl recordings/rec-17-software-needs-a-grant-too/work/v1.0 (head 593af0e29e02); sha256 matches the video agent's; no metadata tags. Post brief post-brief.md. The brief says not to attach the xkcd comic (described in words only in the film); not attached. The brief's optional provenance link (delivery repo) not added.",
- "due_at": "2026-12-19T11:30:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/software-grant-v1.0-P.mp4",
   "sha256": "e05f52cc9e8b96a2393c635b779c575f33a9dbaca0147bdd669b59c4840e4356",
@@ -28,7 +27,7 @@
   "title": "Every program, its own grant #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes (see approved); live links to be read back after the slot.",
+ "status": "YouTube and LinkedIn live (see published); Instagram failed at Buffer (authorization lost), waiting for the channel to be reconnected, then re-send Instagram only.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-19T10:31Z",
@@ -38,24 +37,29 @@
  },
  "published": {
   "channels": {
-   "instagram": {
-    "via": "buffer",
-    "buffer_post_id": "6b265dbea35e6e409db975d2",
-    "scheduled_for": "2026-12-19T11:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861"
-   },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b265dbed0c4ec9f2a53cde1",
-    "scheduled_for": "2026-12-19T11:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861",
+    "url": "https://www.youtube.com/shorts/vzhB_BEQWZM",
+    "sent_at": "2026-12-19T11:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b265dbf4d1fecd24aa2f2be",
-    "scheduled_for": "2026-12-19T11:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861",
+    "url": "https://www.youtube.com/shorts/Zyl2YlI7Fwo",
+    "sent_at": "2026-12-19T11:30Z"
    }
   }
- }
+ },
+ "retries": [
+  {
+   "channel": "instagram",
+   "failed_buffer_post_id": "6b265dbea35e6e409db975d2",
+   "error": "Buffer: lost authorization to post to the Instagram (Facebook) connection; the channel needs to be reconnected in Buffer by its owner.",
+   "noted_at": "2026-12-19T14:05Z",
+   "note": "Instagram was due 11:30 UK and failed at Buffer. Re-send Instagram only after Dinis reconnects the channel (the other channels are recorded and skipped); no schedule time then, as the slot has passed."
+  }
+ ]
 }

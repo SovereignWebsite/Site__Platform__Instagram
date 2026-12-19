@@ -29,7 +29,7 @@
   "title": "A guided tour of the health.sovereignweb.site family",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer on Dinis's typed yes (see approved); live links to be read back after the slot.",
+ "status": "Scheduled/sent on Dinis's yes; some links not yet read back (2026-12-19T14:01Z).",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-19T10:31Z",
@@ -42,20 +42,23 @@
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b265de9d0c4ec9f2a53dac3",
-    "scheduled_for": "2026-12-19T13:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388",
+    "url": "https://www.youtube.com/watch?v=CCsI41miSVs",
+    "sent_at": "2026-12-19T13:30Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b265dea26775268ff44e930",
-    "scheduled_for": "2026-12-19T13:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388",
+    "url": "https://www.youtube.com/watch?v=yxyF9TJLjcg",
+    "sent_at": "2026-12-19T13:30Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b265dead0c4ec9f2a53dadd",
-    "scheduled_for": "2026-12-19T13:30Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476900388",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540045923767287809",
+    "sent_at": "2026-12-19T13:30Z"
    }
   }
  }
