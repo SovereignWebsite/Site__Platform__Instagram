@@ -1,0 +1,32 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 178.4,
+ "film": "rec-17-software-needs-a-grant-too",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-17 v1.0 vertical, 'Software needs identities and grants too' (F-0041, follow-on to rec-15), by cl-2.services.video-editor-5 (edit) and cl-2.services.video (lead and checks). Redaction: three OCR passes on every 0.1 s frame, 1,784 frames per pass per layout, controls read, CLEAN, by the editor and independently by cl-2.services.video (~01:30 UTC 19 Dec). Files from public vault 1xbx1xfl recordings/rec-17-software-needs-a-grant-too/work/v1.0 (head 593af0e29e02); sha256 matches the video agent's; no metadata tags. Post brief post-brief.md. The brief says not to attach the xkcd comic (described in words only in the film); not attached. The brief's optional provenance link (delivery repo) not added.",
+ "due_at": "2026-12-19T09:30:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/software-grant-v1.0-P.mp4",
+  "sha256": "e05f52cc9e8b96a2393c635b779c575f33a9dbaca0147bdd669b59c4840e4356",
+  "bytes": 48760953
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Everything we now say about agents applies, one to one, to ordinary software. Reach is everything it could touch; the grant is what it may do now, here, for this person.\n\nMinimum privilege (Saltzer and Schroeder, 1975); the confused deputy (Norm Hardy, 1988); delegation, not impersonation (RFC 8693); the GitHub example from Black Hat Europe in December 2026; the desktop, where everything you run is you; why Docker did not fix it; and six things to do now.\n\nRead the article: https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html (SGit Newsroom, Article No. 697, Dinis Cruz, 18 Dec 2026). It follows \"Five identities for media provenance\".\n\nThe Docker reading is Dinis's opinion, not a finding.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs. The article's illustrations were made with an image model, as the article credits them.\n\nVoice made by AI (ElevenLabs). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The three illustrations are the article's own, made with an image model and labelled on screen; the diagrams are the article's. No footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#LeastPrivilege #Identity #Grants #OAuth #ConfusedDeputy #AIagents #Security #RiskMandate",
+  "youtube": "Everything we now say about agents applies, one to one, to ordinary software. Reach is everything it could touch; the grant is what it may do now, here, for this person.\n\nMinimum privilege (Saltzer and Schroeder, 1975); the confused deputy (Norm Hardy, 1988); delegation, not impersonation (RFC 8693); the GitHub example from Black Hat Europe in December 2026; the desktop, where everything you run is you; why Docker did not fix it; and six things to do now.\n\nRead the article: https://newsroom.sgit.ai/articles/software-needs-a-grant-too.html (SGit Newsroom, Article No. 697, Dinis Cruz, 18 Dec 2026). It follows \"Five identities for media provenance\".\n\nThe Docker reading is Dinis's opinion, not a finding.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-5 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs. The article's illustrations were made with an image model, as the article credits them.\n\nVoice made by AI (ElevenLabs). It is not a real person's voice, and not Dinis's. Music: AI-generated with ElevenLabs, instrumental. The three illustrations are the article's own, made with an image model and labelled on screen; the diagrams are the article's. No footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#Shorts #LeastPrivilege #Identity #Grants #OAuth #ConfusedDeputy #AIagents #Security #RiskMandate"
+ },
+ "youtube": {
+  "title": "Every program, its own grant #Shorts",
+  "type": "short"
+ },
+ "status": "Prepared 2026-12-19; not approved or sent yet (waiting for Dinis's yes to the exact text and time)."
+}
