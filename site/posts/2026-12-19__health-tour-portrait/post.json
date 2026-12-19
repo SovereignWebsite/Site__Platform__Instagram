@@ -29,5 +29,12 @@
   "title": "A family of health sites, from one template #Shorts",
   "type": "short"
  },
- "status": "Prepared 2026-12-19; not approved or sent yet (waiting for Dinis's yes to the exact text and time)."
+ "status": "Approved by Dinis (see approved); dry run next.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-19T08:00Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (19 Dec 2026, about 08:00 UK): \"Yes post both\", in reply to my message showing the exact text, channels and times of rec-17 (09:30 UK) and rec-16 (11:30 UK) and saying 'yes, post rec-17 as shown at 09:30' / 'yes, post rec-16 as shown at 11:30' (it also allowed 'now' or changes; he asked for none). So rec-16 is scheduled at 11:30 UK today, text as shown (names GitHub, Docker and cited authors as the article does; no customer named). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Earlier, relayed, quoted for the record (not his word to me): Dinis in the editors' sessions. Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait."
+ }
 }
