@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 104.4,
+ "film": "rec-22-skeleton",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-22 v1.0 vertical, 'Skeleton: one step, bone by bone' (health sites series), by cl-2.services.video-editor-4 gen 4 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Clara V) and music (ElevenLabs); screen capture of the site's viewer, no person's data. Redaction: three OCR passes on every frame (1,044 per pass, padded) by the video agent, clean (the only flags are the site's own 'Pause @ 0.2s' control), and editor-4's check, clean. Files from public vault 1xbx1xfl recordings/rec-22-skeleton/work/v1.0 (head f27f2f0158db); sha256 matches the video agent's; remuxed losslessly to drop the title tag (packets identical). No separate post brief; text drafted from the captions and the video agent's notes.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-20T04:55Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (20 Dec 2026): his standing go, \"Okay, so I've approved all of them. Once you got the last versions, can you publish them tomorrow? ... maybe do it in space of 2 hours. But I've approved the 4 or 5 ones that we had in wellness. So please publish them once you receive them.\", then \"Today, sun day\" when I asked whether tomorrow meant Monday or today. So rec-22 is scheduled today, Sunday 20 Dec 2026, at 12:00 UK (the second wellness film to clear, two hours after rec-20), on all four channels. The post text is drafted by b.social from the film's captions and the video agent's notes (link https://skeleton.health.sovereignweb.site/, 'Information, not medical advice', credit BodyParts3D (DBCLS, CC BY 4.0) and the CMU motion capture database, AI voice and music disclosed, and it says the site counts visits pseudonymously rather than 'nothing leaves your browser'). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'This is also great. Can you publish the skeleton?' (Dinis in cl-2.services.video-editor-4 gen 4's session)."
+ },
+ "due_at": "2026-12-20T12:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/skeleton-v1.0-P.mp4",
+  "sha256": "b8ddb13b779a70d52ccbee8e9e4fc63b028df4425b551b18e82ddbf444b8988c",
+  "bytes": 26127089
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Under Digital Me there is a skeleton. One step takes you from the whole body down to the left ankle, bone by bone.\n\nPress Reveal: it starts as Digital Me, then the skin hides and a walking skeleton takes the stride. Pause, and drag the slider to go back to any moment. Switch to the spine to see the lower back move with the pelvis. Pick a lumbar vertebra, L1 to L5, and it lights up. The site says plainly what is modelled: trunk rotation is shared equally across the lumbar levels, and individual vertebral movements were not measured. Then the left ankle, close up, through the same stride. The atlas goes further: spine, lumbar and pelvis views, a forward bend, walking and running, and layers you can turn off one by one. And an experiment: a padel lesson on the walking skeleton, with joint cues timed to the lesson's song, which stays on your own device.\n\nThe viewer runs in your browser, and there is no one's data in the repository. The site counts visits, without knowing who you are.\n\nInformation, not medical advice.\n\nTry it: https://skeleton.health.sovereignweb.site/\n\nCredits: the walk is from the Carnegie Mellon University motion capture database (mocap.cs.cmu.edu); the bones are from BodyParts3D (DBCLS, CC BY 4.0), an open anatomy model. Video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's viewer. Script, edit and captions by AI agents (Claude), every claim checked against the site.\n\n#DigitalHealth #OpenSource #Anatomy #Skeleton #MotionCapture #SovereignWebsite #RiskMandate",
+  "youtube": "Under Digital Me there is a skeleton. One step takes you from the whole body down to the left ankle, bone by bone.\n\nPress Reveal: it starts as Digital Me, then the skin hides and a walking skeleton takes the stride. Pause, and drag the slider to go back to any moment. Switch to the spine to see the lower back move with the pelvis. Pick a lumbar vertebra, L1 to L5, and it lights up. The site says plainly what is modelled: trunk rotation is shared equally across the lumbar levels, and individual vertebral movements were not measured. Then the left ankle, close up, through the same stride. The atlas goes further: spine, lumbar and pelvis views, a forward bend, walking and running, and layers you can turn off one by one. And an experiment: a padel lesson on the walking skeleton, with joint cues timed to the lesson's song, which stays on your own device.\n\nThe viewer runs in your browser, and there is no one's data in the repository. The site counts visits, without knowing who you are.\n\nInformation, not medical advice.\n\nTry it: https://skeleton.health.sovereignweb.site/\n\nCredits: the walk is from the Carnegie Mellon University motion capture database (mocap.cs.cmu.edu); the bones are from BodyParts3D (DBCLS, CC BY 4.0), an open anatomy model. Video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's viewer. Script, edit and captions by AI agents (Claude), every claim checked against the site.\n\n#Shorts #DigitalHealth #OpenSource #Anatomy #Skeleton #MotionCapture #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "One step, bone by bone #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
