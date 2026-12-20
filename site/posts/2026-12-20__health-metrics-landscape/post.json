@@ -35,5 +35,27 @@
   "title": "Health metrics: your records, in one place",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 10:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b27515e544619e160de3e17",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b27515fcdca2b4c2a599a94",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b27515fba690c34a11a82ef",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+   }
+  }
+ }
 }

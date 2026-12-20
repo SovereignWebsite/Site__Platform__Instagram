@@ -35,5 +35,27 @@
   "title": "Your health records, in your own Google Drive #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 10:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b2751898853afb10b060afe",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577972200"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b27518aba690c34a11a8f2c",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577972200"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b27518aba690c34a11a8f2d",
+    "scheduled_for": "2026-12-20T10:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577972200"
+   }
+  }
+ }
 }
