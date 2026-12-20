@@ -35,26 +35,29 @@
   "title": "How have you been? Wellness: come back to compare",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer for 14:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-20T14:31Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b276e88544619e160e70d8a",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761",
+    "url": "https://www.youtube.com/watch?v=SDbGQsvO3YM",
+    "sent_at": "2026-12-20T14:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b276e88544619e160e70d8e",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761",
+    "url": "https://www.youtube.com/watch?v=R_tKuq_g19I",
+    "sent_at": "2026-12-20T14:01Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b276e89544619e160e70d8f",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540416131900174336",
+    "sent_at": "2026-12-20T14:01Z"
    }
   }
  }

@@ -35,26 +35,29 @@
   "title": "Come back to compare #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer for 14:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-20T14:31Z.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b276eafc7a6e541bd132701",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399",
+    "url": "https://www.instagram.com/reel/DhLEg-9hoOA/",
+    "sent_at": "2026-12-20T14:03Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b276eb0425e7504c483f234",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399",
+    "url": "https://www.youtube.com/shorts/U0eJzYpTx4M",
+    "sent_at": "2026-12-20T14:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b276eb0ba690c34a122dfb1",
-    "scheduled_for": "2026-12-20T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399",
+    "url": "https://www.youtube.com/shorts/FzKw_GQS6Co",
+    "sent_at": "2026-12-20T14:01Z"
    }
   }
  }
