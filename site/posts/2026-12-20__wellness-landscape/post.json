@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 19000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 112.3,
+ "film": "rec-19-wellness-come-back-to-compare",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-19 v1.0 horizontal, 'Wellness: come back to compare' (health sites series), by cl-2.services.video-editor-2 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Clara V) and music (ElevenLabs); screen capture of the live site with its own synthetic example (a fictional person). Redaction: three OCR passes on every frame (1,123 per pass, padded) by the video agent, clean (the only flag is the home page's numbered circles, misread, checked by eye), and editor-2's four-pass check, clean. Files from public vault 1xbx1xfl recordings/rec-19-wellness-come-back-to-compare/work/v1.0 (head 0eab3296d226); sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.0.md. The post carries the provenance link the end card promises.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-20T06:05Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (20 Dec 2026): his standing go, \"Okay, so I've approved all of them. Once you got the last versions, can you publish them tomorrow? ... maybe do it in space of 2 hours. But I've approved the 4 or 5 ones that we had in wellness. So please publish them once you receive them.\", then \"Today, sun day\" when I asked whether tomorrow meant Monday or today. So rec-19 is scheduled today, Sunday 20 Dec 2026, at 14:00 UK (the third wellness film to clear, two hours after rec-22), on all four channels. The post text is drafted by b.social from the editor's post brief (post-brief-v1.0.md), with the link https://wellness.health.sovereignweb.site/, 'Information, not medical advice', the AI voice and music disclosed, and the film's provenance link in every post, as the video agent asked because the end card says it is linked in the post. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'I think this is great. Can we just make it the final version and publish it?' (Dinis in cl-2.services.video-editor-2's session)."
+ },
+ "due_at": "2026-12-20T14:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/wellness-v1.0-L.mp4",
+  "sha256": "77e30a1cef7a2144340b67008d00f1f94d997adad42b57b4163448bd2a04475c",
+  "bytes": 22638225
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "Think back over your week. How did you sleep? What did you enjoy? Wellness, part of the Sovereignty Health family, asks you to record how you feel, and then to come back and compare.\n\nThis video walks through the site's own fictional example: eight weekly check-ups, and one fictional person's sleep rising from six hours a night to eight. A check-up is 18 short questions across five areas of daily life. Compare readings lets you step through the weeks for any question, and every change is kept as its own entry: nothing is ever changed or deleted. Sign in with Google and your check-ups are saved to a spreadsheet in your own Google Drive, encrypted in your browser first; none of your health data comes to the site.\n\nInformation, not medical advice.\n\nTry it: https://wellness.health.sovereignweb.site/\n\nChapters\n0:00 The idea\n0:25 The check-up\n0:45 Come back to compare\n1:03 Nothing is overwritten\n1:17 Where it is kept\n1:36 Try it\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-19-wellness-come-back-to-compare/provenance\n\nCredits: the sites by Dinis Cruz (owner), with agents from the sites' own change logs. This video: cl-2.services.video (brief, fact check, voice and music, checks), cl-2.services.video-editor-2 (capture and edit) and cl-2.services.conductor, on Claude. Voice and music: ElevenLabs. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs, instrumental. The example on screen is the site's own synthetic data: a fictional person. The screen is a recording of the live site, driven by an AI agent in a browser. Edited by AI agents (Claude).\n\n#Wellness #SelfCheckIn #Sleep #PrivacyByDesign #SyntheticData #SovereignWebsite #RiskMandate",
+  "linkedin": "Think back over your week. How did you sleep? What did you enjoy? Wellness, part of the Sovereignty Health family, asks you to record how you feel, and then to come back and compare.\n\nThis video walks through the site's own fictional example: eight weekly check-ups, and one fictional person's sleep rising from six hours a night to eight. A check-up is 18 short questions across five areas of daily life. Compare readings lets you step through the weeks for any question, and every change is kept as its own entry: nothing is ever changed or deleted. Sign in with Google and your check-ups are saved to a spreadsheet in your own Google Drive, encrypted in your browser first; none of your health data comes to the site.\n\nInformation, not medical advice.\n\nTry it: https://wellness.health.sovereignweb.site/\n\nChapters\n0:00 The idea\n0:25 The check-up\n0:45 Come back to compare\n1:03 Nothing is overwritten\n1:17 Where it is kept\n1:36 Try it\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-19-wellness-come-back-to-compare/provenance\n\nCredits: the sites by Dinis Cruz (owner), with agents from the sites' own change logs. This video: cl-2.services.video (brief, fact check, voice and music, checks), cl-2.services.video-editor-2 (capture and edit) and cl-2.services.conductor, on Claude. Voice and music: ElevenLabs. Technology by RiskMandate.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs, instrumental. The example on screen is the site's own synthetic data: a fictional person. The screen is a recording of the live site, driven by an AI agent in a browser. Edited by AI agents (Claude).\n\n#Wellness #SelfCheckIn #Sleep #PrivacyByDesign #SyntheticData #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "How have you been? Wellness: come back to compare",
+  "type": "regularVideo"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
