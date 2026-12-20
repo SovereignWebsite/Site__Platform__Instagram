@@ -27,7 +27,7 @@
   "title": "Every program, its own grant #Shorts",
   "type": "short"
  },
- "status": "YouTube and LinkedIn live (see published); Instagram failed at Buffer (authorization lost), waiting for the channel to be reconnected, then re-send Instagram only.",
+ "status": "YouTube and LinkedIn live 19 Dec; Instagram sent 20 Dec 01:10 UK after Buffer was reconnected; link to be read back.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-19T10:31Z",
@@ -50,6 +50,13 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476840861",
     "url": "https://www.youtube.com/shorts/Zyl2YlI7Fwo",
     "sent_at": "2026-12-19T11:30Z"
+   },
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b272ade425e7504c4709c71",
+    "sent_at": "2026-12-20T01:09Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50563287346",
+    "note": "sent after the Instagram channel was reconnected"
    }
   }
  },

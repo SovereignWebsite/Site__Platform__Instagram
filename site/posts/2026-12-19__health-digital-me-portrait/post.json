@@ -34,7 +34,7 @@
   "title": "A body you can touch, a record you keep #Shorts",
   "type": "short"
  },
- "status": "Published on Dinis's yes (see approved); live links read back 2026-12-19T18:01Z.",
+ "status": "YouTube and LinkedIn live 19 Dec; Instagram sent 20 Dec 01:10 UK after Buffer was reconnected; link to be read back.",
  "published": {
   "channels": {
    "youtube": {
@@ -50,6 +50,13 @@
     "sent_at": "2026-12-19T17:11Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50515518057",
     "url": "https://www.youtube.com/shorts/iAGQ3HYzvs4"
+   },
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b272b11c7a6e541bdfffa81",
+    "sent_at": "2026-12-20T01:10Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50563369061",
+    "note": "sent after the Instagram channel was reconnected"
    }
   }
  },
