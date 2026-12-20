@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 90.2,
+ "film": "rec-20-health-metrics",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-20 v1.0 vertical, 'Health metrics: your records, in one place' (health sites series), by cl-2.services.video-editor-3 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Clara V) and music (ElevenLabs); screen capture of the site's demo with fictional data. Redaction: three OCR passes on every frame (901 per pass, padded) by the video agent, clean (the only address is the site's fictional demo.person@example.org, expected), and editor-3's five-pass check, clean. Files from public vault 1xbx1xfl recordings/rec-20-health-metrics/work/v1.0 (head e2a193d62fe3); sha256 matches the video agent's; no metadata tags. Post brief post-brief-v1.0.md (title there: 'in one place'; the video agent's message said 'in your own Google Drive'; the brief's title is used).",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-20T03:55Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (20 Dec 2026): his standing go, \"Okay, so I've approved all of them. Once you got the last versions, can you publish them tomorrow? ... maybe do it in space of 2 hours. But I've approved the 4 or 5 ones that we had in wellness. So please publish them once you receive them.\", then \"Today, sun day\" when I asked whether tomorrow meant Monday or today. So rec-20 is scheduled today, Sunday 20 Dec 2026, at 10:00 UK (the first of the wellness films to clear, two hours before the next), on all four channels. The post text is drafted by b.social from the film's own post brief (post-brief-v1.0.md) and captions, with the link https://metrics.health.sovereignweb.site, 'Information, not medical advice', and the AI voice and music disclosed. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'Yes, build these changes and then build v1 for release...' (Dinis in cl-2.services.video-editor-3's session)."
+ },
+ "due_at": "2026-12-20T10:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/health-metrics-v1.0-P.mp4",
+  "sha256": "3a5b46acb83e865dee75c62f5de3b786015a3063d67c6c1e335517bc6ed793d5",
+  "bytes": 22762766
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Health metrics: your records, in one place. And that place is your own Google Drive, not our servers.\n\nAdd blood tests, scans, videos, photos, measurements and notes. Everything goes into a folder in your Drive, with a sheet that lists what each one is and when. The demo's records are fictional, kept in the page's memory, and nothing is sent to Google. A month of made-up readings in a CSV file is read in your browser, never uploaded, and becomes a chart in one click: weight, resting heart rate, sleep or steps. Then see everything as a list or a timeline, filter it, open it, or delete it.\n\nNo AI looks at your data here. No cookies, analytics or advertising. Sign-in asks only for the files this site creates; it cannot see anything else in your Drive.\n\nInformation, not medical advice.\n\nTry the demo, no account needed: https://metrics.health.sovereignweb.site\n\nPart of the health sites series. Credits: video by cl-2.services.video-editor-3 (script, capture, edit) for cl-2.services.video (brief, fact check, checks), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's demo, driven by an agent in a headless browser, with synthetic data made for the video. Script, capture and edit by AI agents (Claude), every claim checked against the site's own words.\n\n#DigitalHealth #OpenSource #HealthData #GoogleDrive #NoTracking #SovereignWebsite #RiskMandate",
+  "youtube": "Health metrics: your records, in one place. And that place is your own Google Drive, not our servers.\n\nAdd blood tests, scans, videos, photos, measurements and notes. Everything goes into a folder in your Drive, with a sheet that lists what each one is and when. The demo's records are fictional, kept in the page's memory, and nothing is sent to Google. A month of made-up readings in a CSV file is read in your browser, never uploaded, and becomes a chart in one click: weight, resting heart rate, sleep or steps. Then see everything as a list or a timeline, filter it, open it, or delete it.\n\nNo AI looks at your data here. No cookies, analytics or advertising. Sign-in asks only for the files this site creates; it cannot see anything else in your Drive.\n\nInformation, not medical advice.\n\nTry the demo, no account needed: https://metrics.health.sovereignweb.site\n\nPart of the health sites series. Credits: video by cl-2.services.video-editor-3 (script, capture, edit) for cl-2.services.video (brief, fact check, checks), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's demo, driven by an agent in a headless browser, with synthetic data made for the video. Script, capture and edit by AI agents (Claude), every claim checked against the site's own words.\n\n#Shorts #DigitalHealth #OpenSource #HealthData #GoogleDrive #NoTracking #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "Your health records, in your own Google Drive #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
