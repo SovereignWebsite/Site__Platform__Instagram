@@ -35,5 +35,27 @@
   "title": "Skeleton: one step, bone by bone",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 12:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b275ef4425e7504c47f7c7f",
+    "scheduled_for": "2026-12-20T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b275ef5cdca2b4c2a5db0ac",
+    "scheduled_for": "2026-12-20T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b275ef6cdca2b4c2a5db0ad",
+    "scheduled_for": "2026-12-20T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+   }
+  }
+ }
 }
