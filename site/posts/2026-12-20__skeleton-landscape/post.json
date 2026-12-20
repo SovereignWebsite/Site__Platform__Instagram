@@ -35,26 +35,29 @@
   "title": "Skeleton: one step, bone by bone",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer for 12:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-20T12:31Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b275ef4425e7504c47f7c7f",
-    "scheduled_for": "2026-12-20T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805",
+    "url": "https://www.youtube.com/watch?v=hBAvt3kyeL0",
+    "sent_at": "2026-12-20T12:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b275ef5cdca2b4c2a5db0ac",
-    "scheduled_for": "2026-12-20T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805",
+    "url": "https://www.youtube.com/watch?v=zGNSK7RNABI",
+    "sent_at": "2026-12-20T12:01Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b275ef6cdca2b4c2a5db0ad",
-    "scheduled_for": "2026-12-20T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50582890805",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540386186599768065",
+    "sent_at": "2026-12-20T12:02Z"
    }
   }
  }
