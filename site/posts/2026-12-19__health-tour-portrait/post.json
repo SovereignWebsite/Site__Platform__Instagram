@@ -28,7 +28,7 @@
   "title": "A family of health sites, from one template #Shorts",
   "type": "short"
  },
- "status": "YouTube and LinkedIn live (see published); Instagram failed at Buffer (authorization lost), waiting for the channel to be reconnected, then re-send Instagram only.",
+ "status": "YouTube and LinkedIn live 19 Dec; Instagram re-sent 20 Dec after Buffer was reconnected; link to be read back.",
  "approved": {
   "by": "Dinis Cruz",
   "at": "2026-12-19T10:31Z",
@@ -51,6 +51,13 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50476973415",
     "url": "https://www.youtube.com/shorts/BDlzi8qyRzM",
     "sent_at": "2026-12-19T13:30Z"
+   },
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b272954544619e160d2f60f",
+    "sent_at": "2026-12-20T01:03Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50562661967",
+    "note": "re-send after the Instagram channel was reconnected"
    }
   }
  },

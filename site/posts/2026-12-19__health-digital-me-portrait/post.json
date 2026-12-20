@@ -22,11 +22,13 @@
   "bytes": 20443869
  },
  "channels": [
+  "instagram",
   "youtube",
   "youtube@d8924f"
  ],
  "captions": {
-  "youtube": "How are you feeling today? That is the first thing health.sovereignweb.site asks, with a body you can touch, and a record you keep yourself.\n\nThis is Digital Me: turn it, change its shape and its size. It is an illustration and shows no one's data. Touch a part of the body to go to the site for it, or check in. You can try it without an account, in your browser tab, with fictional answers: tap a body area, then choose a number from zero to ten, and rate it again to see the change over time. Sign in with Google, and your check-ups go to a spreadsheet in your own Google Drive, encrypted in your browser first.\n\nInformation, not medical advice. Your health data stays in your own browser or your own Google Drive, never on the site's servers. The examples in the film are fictional.\n\nTry it now: https://health.sovereignweb.site/\n\nThe first film of a series on the health sites. Credits: video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The screen footage is a recording of the live site, signed out, with its own fictional examples. Script, edit and captions by AI agents (Claude), every line checked against the site.\n\n#Shorts #DigitalHealth #OpenSource #HealthWebsite #DigitalMe #NoBackend #SovereignWebsite #RiskMandate"
+  "youtube": "How are you feeling today? That is the first thing health.sovereignweb.site asks, with a body you can touch, and a record you keep yourself.\n\nThis is Digital Me: turn it, change its shape and its size. It is an illustration and shows no one's data. Touch a part of the body to go to the site for it, or check in. You can try it without an account, in your browser tab, with fictional answers: tap a body area, then choose a number from zero to ten, and rate it again to see the change over time. Sign in with Google, and your check-ups go to a spreadsheet in your own Google Drive, encrypted in your browser first.\n\nInformation, not medical advice. Your health data stays in your own browser or your own Google Drive, never on the site's servers. The examples in the film are fictional.\n\nTry it now: https://health.sovereignweb.site/\n\nThe first film of a series on the health sites. Credits: video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The screen footage is a recording of the live site, signed out, with its own fictional examples. Script, edit and captions by AI agents (Claude), every line checked against the site.\n\n#Shorts #DigitalHealth #OpenSource #HealthWebsite #DigitalMe #NoBackend #SovereignWebsite #RiskMandate",
+  "instagram": "How are you feeling today? That is the first thing health.sovereignweb.site asks, with a body you can touch, and a record you keep yourself.\n\nThis is Digital Me: turn it, change its shape and its size. It is an illustration and shows no one's data. Touch a part of the body to go to the site for it, or check in. You can try it without an account, in your browser tab, with fictional answers: tap a body area, then choose a number from zero to ten, and rate it again to see the change over time. Sign in with Google, and your check-ups go to a spreadsheet in your own Google Drive, encrypted in your browser first.\n\nInformation, not medical advice. Your health data stays in your own browser or your own Google Drive, never on the site's servers. The examples in the film are fictional.\n\nTry it now: https://health.sovereignweb.site/\n\nThe first film of a series on the health sites. Credits: video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), with cl-2.services.conductor, on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The screen footage is a recording of the live site, signed out, with its own fictional examples. Script, edit and captions by AI agents (Claude), every line checked against the site.\n\n#DigitalHealth #OpenSource #HealthWebsite #DigitalMe #NoBackend #SovereignWebsite #RiskMandate"
  },
  "youtube": {
   "title": "A body you can touch, a record you keep #Shorts",
@@ -50,5 +52,12 @@
     "url": "https://www.youtube.com/shorts/iAGQ3HYzvs4"
    }
   }
- }
+ },
+ "retries": [
+  {
+   "channel": "instagram",
+   "note": "Instagram added 20 Dec after the Buffer channel was reconnected, on Dinis's typed 'can you try to post to instagram the missing posts' (rec-18 was sent on YouTube and LinkedIn only on 19 Dec).",
+   "added_at": "2026-12-20T01:10Z"
+  }
+ ]
 }
