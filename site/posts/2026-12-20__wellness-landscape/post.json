@@ -35,5 +35,27 @@
   "title": "How have you been? Wellness: come back to compare",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 14:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b276e88544619e160e70d8a",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b276e88544619e160e70d8e",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b276e89544619e160e70d8f",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588569761"
+   }
+  }
+ }
 }

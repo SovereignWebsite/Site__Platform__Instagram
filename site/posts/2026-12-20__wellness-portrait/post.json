@@ -35,5 +35,27 @@
   "title": "Come back to compare #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 14:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b276eafc7a6e541bd132701",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b276eb0425e7504c483f234",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b276eb0ba690c34a122dfb1",
+    "scheduled_for": "2026-12-20T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50588620399"
+   }
+  }
+ }
 }
