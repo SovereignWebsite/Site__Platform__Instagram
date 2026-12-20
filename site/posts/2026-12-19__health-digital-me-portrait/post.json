@@ -34,7 +34,7 @@
   "title": "A body you can touch, a record you keep #Shorts",
   "type": "short"
  },
- "status": "YouTube and LinkedIn live 19 Dec; Instagram sent 20 Dec 01:10 UK after Buffer was reconnected; link to be read back.",
+ "status": "Live on all channels. Instagram sent 20 Dec 01:03-01:10 UK after the Buffer reconnect; links read back 01:46.",
  "published": {
   "channels": {
    "youtube": {
@@ -54,9 +54,10 @@
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b272b11c7a6e541bdfffa81",
-    "sent_at": "2026-12-20T01:10Z",
+    "sent_at": "2026-12-20T01:11Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50563369061",
-    "note": "sent after the Instagram channel was reconnected"
+    "note": "sent after the Instagram channel was reconnected",
+    "url": "https://www.instagram.com/reel/DhJsRnAhp-5/"
    }
   }
  },
