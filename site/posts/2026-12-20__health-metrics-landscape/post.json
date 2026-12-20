@@ -35,26 +35,29 @@
   "title": "Health metrics: your records, in one place",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer for 10:00 UK on 20 Dec on Dinis's standing go and 'Today, sun day' (see approved); live links to be read back.",
+ "status": "Published on Dinis's yes (see approved); live links read back 2026-12-20T10:31Z.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b27515e544619e160de3e17",
-    "scheduled_for": "2026-12-20T10:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230",
+    "url": "https://www.youtube.com/watch?v=GRDt9FPHEnw",
+    "sent_at": "2026-12-20T10:00Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b27515fcdca2b4c2a599a94",
-    "scheduled_for": "2026-12-20T10:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230",
+    "url": "https://www.youtube.com/watch?v=pdhnHof26Vg",
+    "sent_at": "2026-12-20T10:00Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b27515fba690c34a11a82ef",
-    "scheduled_for": "2026-12-20T10:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50577911230",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540355590443749376",
+    "sent_at": "2026-12-20T10:01Z"
    }
   }
  }
