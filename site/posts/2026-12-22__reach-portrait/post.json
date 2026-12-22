@@ -16,7 +16,6 @@
   "scope": "publish",
   "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line that rec-26, rec-27 and rec-30 would go out on that schedule, each only after the video agent's clean check, with each text shown to him. So rec-27 is scheduled today at 14:00 UK on all four channels, after the video agent's clean check. The post text follows the editor's post brief (post-brief.md) with the provenance link, credits and AI disclosure, and shown to him after scheduling; he can pull or change it before 14:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'Yes publish them' (Dinis in cl-2.services.video's session, 22 Dec 01:27 UTC)."
  },
- "due_at": "2026-12-22T14:00:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/reach-v1.0-P.mp4",
   "sha256": "bd3dc21cb2a053e00feac128740f11fa7e4623bb64d8e4ae88e1c2e1ed87edd5",
@@ -35,27 +34,32 @@
   "title": "A promise, not a lock #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer for 14:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "status": "Live on Instagram; both YouTube channels failed at Buffer (daily posting limit), to be re-sent another day.",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b2a02a5b73269c566210d91",
-    "scheduled_for": "2026-12-22T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
-   },
-   "youtube": {
-    "via": "buffer",
-    "buffer_post_id": "6b2a02a6b3b57be55d1c5c9b",
-    "scheduled_for": "2026-12-22T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
-   },
-   "youtube@d8924f": {
-    "via": "buffer",
-    "buffer_post_id": "6b2a02a78ce2727aa1204a41",
-    "scheduled_for": "2026-12-22T14:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202",
+    "url": "https://www.instagram.com/reel/DhQOOh9wqs_/",
+    "sent_at": "2026-12-22T14:04Z"
    }
   }
- }
+ },
+ "retries": [
+  {
+   "channel": "youtube",
+   "failed_buffer_post_id": "6b2a02a6b3b57be55d1c5c9b",
+   "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
+   "noted_at": "2026-12-22T14:33Z",
+   "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
+  },
+  {
+   "channel": "youtube@d8924f",
+   "failed_buffer_post_id": "6b2a02a78ce2727aa1204a41",
+   "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
+   "noted_at": "2026-12-22T14:33Z",
+   "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
+  }
+ ]
 }
