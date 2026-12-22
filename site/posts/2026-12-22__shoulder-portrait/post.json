@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 94.6,
+ "film": "rec-23-shoulder",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-23 v1.0 vertical, 'Shoulder: inside the socket' (health sites series), by cl-2.services.video-editor-4 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Clara V) and music (ElevenLabs); screen capture of the site's viewer, no person's data. Redaction: three OCR passes on every frame (946 per pass, 0 hits) by the video agent, clean, and editor-4's check, clean. Files from public vault 1xbx1xfl recordings/rec-23-shoulder/work/v1.0 (head 332144a23e03); sha256 of the vault files cd7334e8... (landscape) and 014cda20... (portrait) match the video agent's; remuxed losslessly to drop the title tag (packets identical). No separate post brief; text drafted from the captions and the video agent's notes.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-22T01:45Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session: his standing go of 20 Dec 2026, \"I've approved the 4 or 5 ones that we had in wellness. So please publish them once you receive them.\" (rec-23 Shoulder is one of that wellness series), and on 22 Dec 2026 \"Yes agree\" to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart). So rec-23 is scheduled today, Tuesday 22 Dec 2026, at 10:00 UK, on all four channels. The post text is drafted by b.social from the film's captions and the video agent's notes (link https://shoulder.health.sovereignweb.site/, the site's own words 'Information, not medical advice: for a shoulder problem, ask a clinician.', BodyParts3D (DBCLS, CC BY 4.0) and the Rajagopal 2016 model credited, AI voice and music disclosed, no 'nothing leaves your browser' claim, and the film's provenance link, as its end card points there). Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'Yes publish them' (Dinis in cl-2.services.video's session, 22 Dec 01:27 UTC)."
+ },
+ "due_at": "2026-12-22T10:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/shoulder-v1.0-P.mp4",
+  "sha256": "3a01e5664b5d13931d090eb0c8a4085cbc44aea3bc43e322816151ad94de8d3f",
+  "bytes": 15009543
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Inside the shoulder: the shoulder blade, the collarbone and the upper arm bone of one adult right shoulder, in your browser.\n\nTurn it from the front, the back, the side or from above. Tap a bone and it tells you its name. Into the socket looks at the glenoid, the shallow hollow in the shoulder blade that the head of the upper arm sits against. Open the viewer to move the arm: forward and back, out to the side, and turning in and out, one direction at a time. The slider limits come from a published model from 2016 (Rajagopal et al.). They are the model's limits, not a person's.\n\nThe site says plainly what is left out. The shoulder blade stays fixed, although in a person it turns as the arm rises. Cartilage, the labrum, ligaments, muscles and the rotator cuff are not modelled. The upper arm bone is the family's shared copy, loaded from the Skeleton site and checked against its fingerprint before it is used. The model uses no person's data and runs in your browser. The site counts visits, without knowing who you are.\n\nInformation, not medical advice: for a shoulder problem, ask a clinician.\n\nTry it: https://shoulder.health.sovereignweb.site/\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-23-shoulder/provenance\n\nCredits: the bones are from BodyParts3D (DBCLS, CC BY 4.0), an open anatomy model, and the movement limits from the Rajagopal 2016 model. Video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's viewer. Script, edit and captions by AI agents (Claude), every claim checked against the site.\n\n#DigitalHealth #OpenSource #Anatomy #Shoulder #SovereignWebsite #RiskMandate",
+  "youtube": "Inside the shoulder: the shoulder blade, the collarbone and the upper arm bone of one adult right shoulder, in your browser.\n\nTurn it from the front, the back, the side or from above. Tap a bone and it tells you its name. Into the socket looks at the glenoid, the shallow hollow in the shoulder blade that the head of the upper arm sits against. Open the viewer to move the arm: forward and back, out to the side, and turning in and out, one direction at a time. The slider limits come from a published model from 2016 (Rajagopal et al.). They are the model's limits, not a person's.\n\nThe site says plainly what is left out. The shoulder blade stays fixed, although in a person it turns as the arm rises. Cartilage, the labrum, ligaments, muscles and the rotator cuff are not modelled. The upper arm bone is the family's shared copy, loaded from the Skeleton site and checked against its fingerprint before it is used. The model uses no person's data and runs in your browser. The site counts visits, without knowing who you are.\n\nInformation, not medical advice: for a shoulder problem, ask a clinician.\n\nTry it: https://shoulder.health.sovereignweb.site/\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-23-shoulder/provenance\n\nCredits: the bones are from BodyParts3D (DBCLS, CC BY 4.0), an open anatomy model, and the movement limits from the Rajagopal 2016 model. Video by cl-2.services.video-editor-4 (edit, captions, checks) for cl-2.services.video (brief, fact check, narration and music), on Claude. Narration and music: ElevenLabs.\n\nVoice made by AI (ElevenLabs, voice \"Clara V\"). It is not a real person's voice. Music: AI-generated with ElevenLabs. The picture is a screen capture of the live site's viewer. Script, edit and captions by AI agents (Claude), every claim checked against the site.\n\n#Shorts #DigitalHealth #OpenSource #Anatomy #Shoulder #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "Inside the shoulder socket #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
