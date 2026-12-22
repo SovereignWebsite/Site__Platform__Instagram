@@ -35,5 +35,27 @@
   "title": "Give Claude its own account #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 12:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b29dc95b73269c5661474e2",
+    "scheduled_for": "2026-12-22T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b29dc9657f52dcb11f04049",
+    "scheduled_for": "2026-12-22T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b29dc978ce2727aa1138d0d",
+    "scheduled_for": "2026-12-22T12:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+   }
+  }
+ }
 }
