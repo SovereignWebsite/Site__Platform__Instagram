@@ -16,7 +16,6 @@
   "scope": "publish",
   "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line 'To approve the three: say \"yes, publish rec-26, rec-27 and rec-30 on that schedule\"... I'll show you each text before it goes out, and I won't send anything before the video agent's clean check.' So rec-26 is scheduled today at 12:00 UK on all four channels, after the video agent's clean check. The post text is drafted by b.social from the film's captions and the video agent's notes (article link, provenance link, AI voice and music disclosed), and shown to him after scheduling; he can pull or change it before 12:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'It make v1.0 and send it social for publishing' (Dinis in editor-4 gen 5's session)."
  },
- "due_at": "2026-12-22T12:00:00Z",
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/own-account-v1.0-L.mp4",
   "sha256": "9e95bb0a2c5e249f3927d1b6b1766f26586888f53cb1f537954beb5bd18f954b",
@@ -35,27 +34,32 @@
   "title": "Give Claude its own account",
   "type": "regularVideo"
  },
- "status": "Scheduled in Buffer for 12:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "status": "Live on LinkedIn and the agent YouTube channel; Dinis's YouTube channel failed at Buffer (daily posting limit), to be re-sent another day.",
  "published": {
   "channels": {
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b29dc6a63db521ce1161c14",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951548149"
-   },
-   "youtube@d8924f": {
-    "via": "buffer",
-    "buffer_post_id": "6b29dc6a8ce2727aa1138042",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951548149"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951548149",
+    "url": "https://www.youtube.com/watch?v=V0A01UdnjsE",
+    "sent_at": "2026-12-22T12:01Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b29dc6bb73269c566146c2e",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951548149"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951548149",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541110809502941184",
+    "sent_at": "2026-12-22T12:02Z"
    }
   }
- }
+ },
+ "retries": [
+  {
+   "channel": "youtube@d8924f",
+   "failed_buffer_post_id": "6b29dc6a8ce2727aa1138042",
+   "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
+   "noted_at": "2026-12-22T12:33Z",
+   "note": "Re-send this channel only on a later day (the others are recorded and skipped); ask Dinis for the day and time."
+  }
+ ]
 }

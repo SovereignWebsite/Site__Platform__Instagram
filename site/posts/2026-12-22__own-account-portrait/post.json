@@ -35,26 +35,29 @@
   "title": "Give Claude its own account #Shorts",
   "type": "short"
  },
- "status": "Scheduled in Buffer for 12:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "status": "Scheduled/sent on Dinis's yes; some links not yet read back (2026-12-22T12:31Z).",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b29dc95b73269c5661474e2",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407",
+    "url": "https://www.instagram.com/reel/DhQAZcDgWQg/",
+    "sent_at": "2026-12-22T12:03Z"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b29dc9657f52dcb11f04049",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407",
+    "url": "https://www.youtube.com/shorts/lcdAEPJZTJY",
+    "sent_at": "2026-12-22T12:01Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b29dc978ce2727aa1138d0d",
-    "scheduled_for": "2026-12-22T12:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50951663407",
+    "url": "https://www.youtube.com/shorts/UtPbjRdIPc4",
+    "sent_at": "2026-12-22T12:01Z"
    }
   }
  }
