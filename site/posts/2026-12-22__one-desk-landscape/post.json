@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 172.4,
+ "film": "rec-30-one-chat-is-one-desk",
+ "version": "v1.0-landscape",
+ "draft": false,
+ "cut": "horizontal",
+ "source": "rec-30 v1.0 horizontal, 'One chat is one desk' (SGit Newsroom No. 728, Dinis Cruz), by cl-2.services.video-editor-6 (edit) and cl-2.services.video (lead and checks). AI voice (ElevenLabs, Ian) and music (ElevenLabs). Check: three text passes on both layouts, 1,724 frames per pass, clean (the only flag, 'draft', is in the film's own text; no draft stamp). Files from public vault 1xbx1xfl recordings/rec-30-one-chat-is-one-desk/work/v1.0 (head obj-cas-imm-9ba0f6c7af92); sha256 starts match the video agent's (130fcf31..., 0d883b06...); no metadata tags. Post brief post-brief.md. The friend and the farmer are not named. Provenance link in every post.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-22T01:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line that rec-26, rec-27 and rec-30 would go out on that schedule, each only after the video agent's clean check, with each text shown to him. So rec-30 is scheduled today at 16:00 UK on all four channels, after the video agent's clean check. The post text follows the editor's post brief (post-brief.md) with the provenance link, credits and AI disclosure, and shown to him after scheduling; he can pull or change it before 16:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'Yes publish them' (Dinis in cl-2.services.video's session, 22 Dec 01:27 UTC)."
+ },
+ "due_at": "2026-12-22T16:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/one-desk-v1.0-L.mp4",
+  "sha256": "130fcf31847fe57101bd73473d8d72fef3973af9d05320499495c5afc0339e1e",
+  "bytes": 20830381
+ },
+ "channels": [
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "youtube": "One chat is one desk. Everything said stays on it, and the model rereads all of it before every reply.\n\nFor anyone new to ChatGPT or Claude: why a fresh conversation can give a better answer, what happens when the desk fills up, and why an agent is not magic, but the same model with a role, a clean desk and a few tools. Then a team of agents for selling a farmer's olive oil, as a map of the work, and why mature work needs less AI.\n\nThe olive oil team is a design, not a running business. Desk sizes were read on 21 December 2026 and change often.\n\nRead the article: https://newsroom.sgit.ai/articles/one-chat-is-one-desk.html (SGit Newsroom, Article No. 728, Dinis Cruz, 21 Dec 2026).\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-30-one-chat-is-one-desk/provenance\n\nThis is not an Anthropic or OpenAI video.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-6 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude.\n\nVoice made by AI (ElevenLabs, voice \"Ian\"). Not Dinis's voice and not a real person's. Music: AI-generated with ElevenLabs, instrumental. Images: the article's own banner and six diagrams, plus scenes drawn by code; no footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#ChatGPT #Claude #AIagents #ContextWindow #Beginners #Workflows #SovereignWebsite #RiskMandate",
+  "linkedin": "One chat is one desk. Everything said stays on it, and the model rereads all of it before every reply.\n\nFor anyone new to ChatGPT or Claude: why a fresh conversation can give a better answer, what happens when the desk fills up, and why an agent is not magic, but the same model with a role, a clean desk and a few tools. Then a team of agents for selling a farmer's olive oil, as a map of the work, and why mature work needs less AI.\n\nThe olive oil team is a design, not a running business. Desk sizes were read on 21 December 2026 and change often.\n\nRead the article: https://newsroom.sgit.ai/articles/one-chat-is-one-desk.html (SGit Newsroom, Article No. 728, Dinis Cruz, 21 Dec 2026).\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-30-one-chat-is-one-desk/provenance\n\nThis is not an Anthropic or OpenAI video.\n\nCredits: source article by Dinis Cruz. Video: cl-2.services.video-editor-6 (script, build, captions) for cl-2.services.video (lead, fact check, sound), with cl-2.services.conductor, on Claude.\n\nVoice made by AI (ElevenLabs, voice \"Ian\"). Not Dinis's voice and not a real person's. Music: AI-generated with ElevenLabs, instrumental. Images: the article's own banner and six diagrams, plus scenes drawn by code; no footage was generated. Script, edit and captions by AI agents (Claude), every line checked against the article.\n\n#ChatGPT #Claude #AIagents #ContextWindow #Beginners #Workflows #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "One chat is one desk",
+  "type": "regularVideo"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
