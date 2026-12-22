@@ -35,5 +35,27 @@
   "title": "One chat is one desk",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 16:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a1949b3fbd43a63bcb0c0",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50990997240"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a194957f52dcb11055385",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50990997240"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a194ab73269c566292757",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50990997240"
+   }
+  }
+ }
 }

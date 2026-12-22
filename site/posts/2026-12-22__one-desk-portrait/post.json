@@ -35,5 +35,27 @@
   "title": "One chat, one job #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 16:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a196d57f52dcb11055fef",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50991104947"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a196e57f52dcb11055ff0",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50991104947"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a196e8ce2727aa128e4de",
+    "scheduled_for": "2026-12-22T16:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50991104947"
+   }
+  }
+ }
 }
