@@ -35,5 +35,27 @@
   "title": "A promise, not a lock #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 14:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a02a5b73269c566210d91",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a02a6b3b57be55d1c5c9b",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a02a78ce2727aa1204a41",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202"
+   }
+  }
+ }
 }

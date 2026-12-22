@@ -35,5 +35,27 @@
   "title": "How far can your Claude reach?",
   "type": "regularVideo"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Scheduled in Buffer for 14:00 UK on 22 Dec on Dinis's 'Yes agree' (see approved); live links to be read back.",
+ "published": {
+  "channels": {
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a0274b3fbd43a63b43b47",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976005638"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a0275b73269c56620fac8",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976005638"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b2a027657f52dcb11fcdb21",
+    "scheduled_for": "2026-12-22T14:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976005638"
+   }
+  }
+ }
 }
