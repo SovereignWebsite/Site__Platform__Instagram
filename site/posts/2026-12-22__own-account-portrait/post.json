@@ -1,0 +1,39 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 2000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 147.9,
+ "film": "rec-26-give-claude-its-own-account",
+ "version": "v1.0-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "rec-26 v1.0 vertical, 'Give Claude its own account' (SGit Newsroom No. 725, Dinis Cruz, CC BY 4.0), by the account B video team (cl-2.services.video, lead and checks). AI voice and music by ElevenLabs. Redaction: the video agent's check, clean (the only flag, 'draft', is the article's own diagram label 'you send, it drafts', not a stamp). Files from public vault 1xbx1xfl recordings/rec-26-give-claude-its-own-account/work/v1.0 (head obj-cas-imm-d5fa71d3348c); sha256 starts match the video agent's (9e95bb0a..., 200d2801...); no metadata tags. No separate post brief; text drafted from the captions and the video agent's notes. The provenance link is in every post because the film has no end card for it.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-22T01:40Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line 'To approve the three: say \"yes, publish rec-26, rec-27 and rec-30 on that schedule\"... I'll show you each text before it goes out, and I won't send anything before the video agent's clean check.' So rec-26 is scheduled today at 12:00 UK on all four channels, after the video agent's clean check. The post text is drafted by b.social from the film's captions and the video agent's notes (article link, provenance link, AI voice and music disclosed), and shown to him after scheduling; he can pull or change it before 12:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'It make v1.0 and send it social for publishing' (Dinis in editor-4 gen 5's session)."
+ },
+ "due_at": "2026-12-22T12:00:00Z",
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/own-account-v1.0-P.mp4",
+  "sha256": "200d28016407182970893af3cfb3ce6509294881187faa35823605ac0b1876c1",
+  "bytes": 17194026
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f"
+ ],
+ "captions": {
+  "instagram": "Whatever damage you think a mistake could do in your real accounts, assume it is ten times worse. So give Claude its own account, and the damage it could do is bounded before anything goes wrong.\n\nStart on the web, at claude.ai, in a browser. If the Claude desktop app is installed and open, a task started on the web or on your phone can reach a computer linked to your account, and on the web it can be selected for you: quit the app when you don't need it, or deselect the computer in each task. Then make a separate Google account for your work with Claude, with its own Drive, calendar, contacts and Chrome profile. Connect little, one connector at a time, block sending and deleting, and turn connectors off in conversations that don't need them. Share in only what the job needs, folder by folder, and remove access when the job is done.\n\nIt limits the damage; it does not remove prompt injection. Anthropic does not tell individuals to do this: it is Dinis Cruz's recommendation, built on Anthropic's own advice on browser profiles and dedicated folders.\n\nRead the article: https://newsroom.sgit.ai/articles/give-claude-its-own-account.html (SGit Newsroom, Article No. 725, Dinis Cruz, CC BY 4.0).\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-26-give-claude-its-own-account/provenance\n\nVoice made by AI (ElevenLabs). It is not a real person's voice. Music: AI-generated with ElevenLabs. Script and edit by AI agents (Claude), from the article.\n\n#Claude #AIagents #PromptInjection #LeastPrivilege #Privacy #SovereignWebsite #RiskMandate",
+  "youtube": "Whatever damage you think a mistake could do in your real accounts, assume it is ten times worse. So give Claude its own account, and the damage it could do is bounded before anything goes wrong.\n\nStart on the web, at claude.ai, in a browser. If the Claude desktop app is installed and open, a task started on the web or on your phone can reach a computer linked to your account, and on the web it can be selected for you: quit the app when you don't need it, or deselect the computer in each task. Then make a separate Google account for your work with Claude, with its own Drive, calendar, contacts and Chrome profile. Connect little, one connector at a time, block sending and deleting, and turn connectors off in conversations that don't need them. Share in only what the job needs, folder by folder, and remove access when the job is done.\n\nIt limits the damage; it does not remove prompt injection. Anthropic does not tell individuals to do this: it is Dinis Cruz's recommendation, built on Anthropic's own advice on browser profiles and dedicated folders.\n\nRead the article: https://newsroom.sgit.ai/articles/give-claude-its-own-account.html (SGit Newsroom, Article No. 725, Dinis Cruz, CC BY 4.0).\n\nThis film's signed provenance: https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos/tree/dev/videos/rec-26-give-claude-its-own-account/provenance\n\nVoice made by AI (ElevenLabs). It is not a real person's voice. Music: AI-generated with ElevenLabs. Script and edit by AI agents (Claude), from the article.\n\n#Shorts #Claude #AIagents #PromptInjection #LeastPrivilege #Privacy #SovereignWebsite #RiskMandate"
+ },
+ "youtube": {
+  "title": "Give Claude its own account #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
