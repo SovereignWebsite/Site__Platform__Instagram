@@ -36,5 +36,33 @@
   "title": "The letters are the message #Shorts",
   "type": "short"
  },
- "status": "Approved by Dinis (see approved); dry run next."
+ "status": "Sent to Buffer on Dinis's typed go; live links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b3064133c62c36970df386b",
+    "sent_at": "2026-12-27T01:04Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b30641deecc05c0d3c04bbb",
+    "sent_at": "2026-12-27T01:04Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b306420e8ca6160c70af150",
+    "sent_at": "2026-12-27T01:04Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b30642408ffecf39eb59325",
+    "sent_at": "2026-12-27T01:04Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+   }
+  }
+ }
 }
