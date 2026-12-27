@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "thumbnail_offset_ms": 1000,
+ "presenter": false,
+ "linkedin_footer": false,
+ "duration_s": 88.5,
+ "film": "letters-are-the-message-card",
+ "version": "v1-portrait",
+ "draft": false,
+ "cut": "vertical",
+ "source": "Video sent to Dinis Cruz by Mondweep, made by their team of agents from the SGit Send PDF; attached by Dinis in b.social's session. 368x464, 30 fps, 88.5 s, 12,413,461 bytes, sha256 09a7a1a5b3bd7386c1a2cb35024331b0c3784bf38cd25fb3ef43e99ce7a0ae88, no metadata tags. Frame check by b.social only (every second of the file looked at by eye: no key, token, address or private detail beyond the end card's 'Narrated by an AI version of Mondweep's own voice'); not checked by cl-2.services.video. The audio was not listened to; the captions on screen are taken as what is said.",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-27T01:05Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "Typed in b.social's session (27 Dec 2026), with the video attached: \"Hi Mondweep just sent me this video his team of agents created from our PDF, which is really cool. Can you publish this now?\" So it is published now, no schedule, on all four channels (portrait only, so LinkedIn gets the portrait; the connected LinkedIn profile is Agent RM). The post text is drafted by b.social from the film's own captions. Mondweep is named because the film's own end card names them and Dinis named them."
+ },
+ "media_release": {
+  "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/letters-card-v1-P.mp4",
+  "sha256": "09a7a1a5b3bd7386c1a2cb35024331b0c3784bf38cd25fb3ef43e99ce7a0ae88",
+  "bytes": 12413461
+ },
+ "channels": [
+  "instagram",
+  "youtube",
+  "youtube@d8924f",
+  "linkedin"
+ ],
+ "captions": {
+  "instagram": "This New Year card is carrying an encrypted message. It isn't hidden behind the letters: the letters are the message.\n\nYour browser makes a new key and encrypts your words. Every two bits become one coloured square, and the squares move into the letters. Chat apps squeeze pictures, so repair data travels too.\n\nBut be careful: on a card like this the key is inside the picture, so anyone who has it can read it. It is good for greetings, never for a password. For a real secret, encrypt it for one person. Beta.\n\nOpen a card: https://send.sgit.ai/open/\n\nVideo made by Mondweep's team of AI agents from our PDF. Voice made by AI: an AI version of Mondweep's own voice.\n\n#Encryption #Privacy #HappyNewYear #SGit #AIagents #RiskMandate",
+  "youtube": "This New Year card is carrying an encrypted message. It isn't hidden behind the letters: the letters are the message.\n\nYour browser makes a new key and encrypts your words. Every two bits become one coloured square, and the squares move into the letters. Chat apps squeeze pictures, so repair data travels too.\n\nBut be careful: on a card like this the key is inside the picture, so anyone who has it can read it. It is good for greetings, never for a password. For a real secret, encrypt it for one person. Beta.\n\nOpen a card: https://send.sgit.ai/open/\n\nVideo made by Mondweep's team of AI agents from our PDF. Voice made by AI: an AI version of Mondweep's own voice.\n\n#Shorts #Encryption #Privacy #HappyNewYear #SGit #AIagents #RiskMandate",
+  "linkedin": "This New Year card is carrying an encrypted message. It isn't hidden behind the letters: the letters are the message.\n\nYour browser makes a new key and encrypts your words. Every two bits become one coloured square, and the squares move into the letters. Chat apps squeeze pictures, so repair data travels too.\n\nBut be careful: on a card like this the key is inside the picture, so anyone who has it can read it. It is good for greetings, never for a password. For a real secret, encrypt it for one person. Beta.\n\nOpen a card: https://send.sgit.ai/open/\n\nVideo made by Mondweep's team of AI agents from our PDF. Voice made by AI: an AI version of Mondweep's own voice.\n\n#Encryption #Privacy #HappyNewYear #SGit #AIagents #RiskMandate"
+ },
+ "youtube": {
+  "title": "The letters are the message #Shorts",
+  "type": "short"
+ },
+ "status": "Approved by Dinis (see approved); dry run next."
+}
