@@ -36,32 +36,36 @@
   "title": "The letters are the message #Shorts",
   "type": "short"
  },
- "status": "Sent to Buffer on Dinis's typed go; live links to be read back.",
+ "status": "Live on all four channels (read back 27 Dec).",
  "published": {
   "channels": {
    "instagram": {
     "via": "buffer",
     "buffer_post_id": "6b3064133c62c36970df386b",
     "sent_at": "2026-12-27T01:04Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853",
+    "url": "https://www.instagram.com/reel/DhbtSo1yEXK/"
    },
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b30641deecc05c0d3c04bbb",
     "sent_at": "2026-12-27T01:04Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853",
+    "url": "https://www.youtube.com/shorts/M5_5-O6WjRo"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b306420e8ca6160c70af150",
     "sent_at": "2026-12-27T01:04Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853",
+    "url": "https://www.youtube.com/shorts/Fg1JOHXoJ5Y"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b30642408ffecf39eb59325",
     "sent_at": "2026-12-27T01:04Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52035454853",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542757383312244736"
    }
   }
  }
