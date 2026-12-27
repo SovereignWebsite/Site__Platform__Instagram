@@ -34,7 +34,7 @@
   "title": "One chat is one desk",
   "type": "regularVideo"
  },
- "status": "YouTube re-send approved by Dinis; to be scheduled for 2026-12-29T09:00Z.",
+ "status": "YouTube re-send scheduled in Buffer for 2026-12-29T09:00Z on Dinis's 'Yes publish them'; live links to be read back.",
  "published": {
   "channels": {
    "linkedin": {
@@ -43,6 +43,20 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50990997240",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541171419817213952",
     "sent_at": "2026-12-22T16:02Z"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b3060d8eecc05c0d3befa41",
+    "scheduled_for": "2026-12-29T09:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033938538",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b3060d9e8ca6160c709af81",
+    "scheduled_for": "2026-12-29T09:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033938538",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
    }
   }
  },
@@ -61,6 +75,5 @@
    "noted_at": "2026-12-22T16:34Z",
    "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
   }
- ],
- "due_at": "2026-12-29T09:00:00Z"
+ ]
 }

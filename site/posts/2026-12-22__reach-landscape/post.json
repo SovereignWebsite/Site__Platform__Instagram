@@ -34,7 +34,7 @@
   "title": "How far can your Claude reach?",
   "type": "regularVideo"
  },
- "status": "YouTube re-send approved by Dinis; to be scheduled for 2026-12-28T11:00Z.",
+ "status": "YouTube re-send scheduled in Buffer for 2026-12-28T11:00Z on Dinis's 'Yes publish them'; live links to be read back.",
  "published": {
   "channels": {
    "linkedin": {
@@ -43,6 +43,20 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976005638",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541141299165589504",
     "sent_at": "2026-12-22T14:03Z"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b30608808ffecf39eb4626f",
+    "scheduled_for": "2026-12-28T11:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033798364",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b306088e8ca6160c7099517",
+    "scheduled_for": "2026-12-28T11:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033798364",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
    }
   }
  },
@@ -61,6 +75,5 @@
    "noted_at": "2026-12-22T14:33Z",
    "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
   }
- ],
- "due_at": "2026-12-28T11:00:00Z"
+ ]
 }

@@ -34,7 +34,7 @@
   "title": "A promise, not a lock #Shorts",
   "type": "short"
  },
- "status": "YouTube re-send approved by Dinis; to be scheduled for 2026-12-28T13:00Z.",
+ "status": "YouTube re-send scheduled in Buffer for 2026-12-28T13:00Z on Dinis's 'Yes publish them'; live links to be read back.",
  "published": {
   "channels": {
    "instagram": {
@@ -43,6 +43,20 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202",
     "url": "https://www.instagram.com/reel/DhQOOh9wqs_/",
     "sent_at": "2026-12-22T14:04Z"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b3060af08ffecf39eb46923",
+    "scheduled_for": "2026-12-28T13:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033869241",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b3060b008ffecf39eb46925",
+    "scheduled_for": "2026-12-28T13:00Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033869241",
+    "note": "YouTube re-send after the 22 Dec daily-limit failure"
    }
   }
  },
@@ -61,6 +75,5 @@
    "noted_at": "2026-12-22T14:33Z",
    "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
   }
- ],
- "due_at": "2026-12-28T13:00:00Z"
+ ]
 }
