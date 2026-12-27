@@ -14,7 +14,7 @@
   "at": "2026-12-22T01:40Z",
   "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
   "scope": "publish",
-  "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line 'To approve the three: say \"yes, publish rec-26, rec-27 and rec-30 on that schedule\"... I'll show you each text before it goes out, and I won't send anything before the video agent's clean check.' So rec-26 is scheduled today at 12:00 UK on all four channels, after the video agent's clean check. The post text is drafted by b.social from the film's captions and the video agent's notes (article link, provenance link, AI voice and music disclosed), and shown to him after scheduling; he can pull or change it before 12:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'It make v1.0 and send it social for publishing' (Dinis in editor-4 gen 5's session)."
+  "words": "Typed in b.social's session (22 Dec 2026): \"Yes agree\", in reply to my proposed schedule for the day (10:00 rec-23, 12:00 rec-26, 14:00 rec-27, 16:00 rec-30, UK, two hours apart) and my line 'To approve the three: say \"yes, publish rec-26, rec-27 and rec-30 on that schedule\"... I'll show you each text before it goes out, and I won't send anything before the video agent's clean check.' So rec-26 is scheduled today at 12:00 UK on all four channels, after the video agent's clean check. The post text is drafted by b.social from the film's captions and the video agent's notes (article link, provenance link, AI voice and music disclosed), and shown to him after scheduling; he can pull or change it before 12:00. Terms: ElevenLabs terms covered (confirmed earlier by Dinis for the rec series). Dinis's typed rule: on YouTube always both cuts; LinkedIn landscape; Instagram portrait. Relayed, for the record (not his word to me): 'It make v1.0 and send it social for publishing' (Dinis in editor-4 gen 5's session). RE-SEND of the YouTube posts that failed on 22 Dec at Buffer's daily limit: typed in b.social's session, \"Yes publish them\", after my messages asking to re-send the nine YouTube posts on 28 and 29 Dec (five for rec-26 and rec-27 on Monday, four for rec-30 on Tuesday)."
  },
  "media_release": {
   "url": "https://github.com/SovereignWebsite/Site__Platform__Instagram/releases/download/films-2026-12/own-account-v1.0-L.mp4",
@@ -34,7 +34,7 @@
   "title": "Give Claude its own account",
   "type": "regularVideo"
  },
- "status": "Live on LinkedIn and the agent YouTube channel; Dinis's YouTube channel failed at Buffer (daily posting limit), to be re-sent another day.",
+ "status": "YouTube re-send approved by Dinis; to be scheduled for 2026-12-28T09:00Z.",
  "published": {
   "channels": {
    "youtube": {
@@ -61,5 +61,6 @@
    "noted_at": "2026-12-22T12:33Z",
    "note": "Re-send this channel only on a later day (the others are recorded and skipped); ask Dinis for the day and time."
   }
- ]
+ ],
+ "due_at": "2026-12-28T09:00:00Z"
 }
