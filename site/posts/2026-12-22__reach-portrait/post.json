@@ -34,7 +34,7 @@
   "title": "A promise, not a lock #Shorts",
   "type": "short"
  },
- "status": "YouTube re-send scheduled in Buffer for 2026-12-28T13:00Z on Dinis's 'Yes publish them'; live links to be read back.",
+ "status": "Live on Instagram; the YouTube Short failed again on 28 Dec (Buffer daily limit).",
  "published": {
   "channels": {
    "instagram": {
@@ -43,20 +43,6 @@
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/50976114202",
     "url": "https://www.instagram.com/reel/DhQOOh9wqs_/",
     "sent_at": "2026-12-22T14:04Z"
-   },
-   "youtube": {
-    "via": "buffer",
-    "buffer_post_id": "6b3060af08ffecf39eb46923",
-    "scheduled_for": "2026-12-28T13:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033869241",
-    "note": "YouTube re-send after the 22 Dec daily-limit failure"
-   },
-   "youtube@d8924f": {
-    "via": "buffer",
-    "buffer_post_id": "6b3060b008ffecf39eb46925",
-    "scheduled_for": "2026-12-28T13:00Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033869241",
-    "note": "YouTube re-send after the 22 Dec daily-limit failure"
    }
   }
  },
@@ -74,6 +60,20 @@
    "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
    "noted_at": "2026-12-22T14:33Z",
    "note": "Re-send this channel only on a later day; ask Dinis for the day and time."
+  },
+  {
+   "channel": "youtube",
+   "failed_buffer_post_id": "6b3060af08ffecf39eb46923",
+   "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
+   "noted_at": "2026-12-28T14:10Z",
+   "note": "Second failure (first 22 Dec). Re-send only on Dinis's word."
+  },
+  {
+   "channel": "youtube@d8924f",
+   "failed_buffer_post_id": "6b3060b008ffecf39eb46925",
+   "error": "Buffer: this post would go over this channel's daily posting limit, so it wasn't published.",
+   "noted_at": "2026-12-28T14:10Z",
+   "note": "Second failure (first 22 Dec). Re-send only on Dinis's word."
   }
  ]
 }

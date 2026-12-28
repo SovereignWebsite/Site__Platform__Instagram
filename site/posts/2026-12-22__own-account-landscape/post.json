@@ -34,7 +34,7 @@
   "title": "Give Claude its own account",
   "type": "regularVideo"
  },
- "status": "YouTube re-send scheduled in Buffer for 2026-12-28T09:00Z on Dinis's 'Yes publish them'; live links to be read back.",
+ "status": "All recorded channels live; links read back 2026-12-28T14:01Z.",
  "published": {
   "channels": {
    "youtube": {
@@ -54,9 +54,10 @@
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b3060603b7750b7ea3c49a2",
-    "scheduled_for": "2026-12-28T09:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52033716560",
-    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+    "note": "YouTube re-send after the 22 Dec daily-limit failure",
+    "url": "https://www.youtube.com/watch?v=b6jnzEQtqgs",
+    "sent_at": "2026-12-28T09:02Z"
    }
   }
  },
