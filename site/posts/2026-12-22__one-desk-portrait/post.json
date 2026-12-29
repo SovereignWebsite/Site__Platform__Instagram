@@ -34,7 +34,7 @@
   "title": "One chat, one job #Shorts",
   "type": "short"
  },
- "status": "YouTube re-send scheduled in Buffer for 2026-12-29T11:00Z on Dinis's 'Yes publish them'; live links to be read back.",
+ "status": "All recorded channels live; links read back 2026-12-29T12:30Z.",
  "published": {
   "channels": {
    "instagram": {
@@ -47,16 +47,18 @@
    "youtube": {
     "via": "buffer",
     "buffer_post_id": "6b3060fd37f76de5f0b369e8",
-    "scheduled_for": "2026-12-29T11:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52034019086",
-    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+    "note": "YouTube re-send after the 22 Dec daily-limit failure",
+    "url": "https://www.youtube.com/shorts/egSir2xpgCM",
+    "sent_at": "2026-12-29T11:03Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b3060fd3c62c36970de47af",
-    "scheduled_for": "2026-12-29T11:00Z",
     "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52034019086",
-    "note": "YouTube re-send after the 22 Dec daily-limit failure"
+    "note": "YouTube re-send after the 22 Dec daily-limit failure",
+    "url": "https://www.youtube.com/shorts/s83FiP1DB68",
+    "sent_at": "2026-12-29T11:03Z"
    }
   }
  },
