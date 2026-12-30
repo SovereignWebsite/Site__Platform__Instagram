@@ -39,5 +39,33 @@
   "title": "Senhora, Valei-me: the legend of Nazaré, in song #Shorts",
   "type": "short"
  },
- "status": "To be sent on Dinis's word (see approved)."
+ "status": "Sent to Buffer on Dinis's word; links to be read back.",
+ "published": {
+  "channels": {
+   "instagram": {
+    "via": "buffer",
+    "buffer_post_id": "6b353ac8066df54c829b66c3",
+    "due_at": "2026-12-30T17:09:28Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+   },
+   "youtube": {
+    "via": "buffer",
+    "buffer_post_id": "6b353ad3066df54c829b6b71",
+    "due_at": "2026-12-30T17:09:39Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+   },
+   "youtube@d8924f": {
+    "via": "buffer",
+    "buffer_post_id": "6b353ad5efeef029ca288a96",
+    "due_at": "2026-12-30T17:09:41Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+   },
+   "linkedin": {
+    "via": "buffer",
+    "buffer_post_id": "6b353ad91ce30ac4b701e1f8",
+    "due_at": "2026-12-30T17:09:45Z",
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+   }
+  }
+ }
 }
