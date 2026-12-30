@@ -39,7 +39,7 @@
   "title": "Senhora, Valei-me: the legend of Nazaré, in song #Shorts",
   "type": "short"
  },
- "status": "Sent to Buffer on Dinis's word; links to be read back.",
+ "status": "Some channels not yet live (read 2026-12-30T17:14Z).",
  "published": {
   "channels": {
    "instagram": {
@@ -52,19 +52,25 @@
     "via": "buffer",
     "buffer_post_id": "6b353ad3066df54c829b6b71",
     "due_at": "2026-12-30T17:09:39Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634",
+    "url": "https://www.youtube.com/watch?v=g2vHDfGYSIw",
+    "sent_at": "2026-12-30T17:09Z"
    },
    "youtube@d8924f": {
     "via": "buffer",
     "buffer_post_id": "6b353ad5efeef029ca288a96",
     "due_at": "2026-12-30T17:09:41Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634",
+    "url": "https://www.youtube.com/watch?v=HsyXYI8b8o8",
+    "sent_at": "2026-12-30T17:09Z"
    },
    "linkedin": {
     "via": "buffer",
     "buffer_post_id": "6b353ad91ce30ac4b701e1f8",
     "due_at": "2026-12-30T17:09:45Z",
-    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634"
+    "run": "https://github.com/SovereignWebsite/Site__Platform__Instagram/actions/runs/52799096634",
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544087700056772608",
+    "sent_at": "2026-12-30T17:11Z"
    }
   }
  }

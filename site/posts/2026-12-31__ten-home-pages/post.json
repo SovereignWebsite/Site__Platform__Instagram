@@ -1,0 +1,47 @@
+{
+ "kind": "carousel",
+ "channels": [
+  "instagram"
+ ],
+ "media": [
+  "01-dusk.jpg",
+  "02-one-thing.jpg",
+  "03-by-post.jpg",
+  "04-workbench.jpg",
+  "05-the-picture.jpg",
+  "06-the-whale.jpg",
+  "07-psst.jpg",
+  "08-the-jumper.jpg",
+  "09-departures.jpg",
+  "10-lights-on.jpg"
+ ],
+ "alt": [
+  "SGit Send home page design 1 of 10: Dusk, the current default.",
+  "SGit Send home page design 2 of 10: One thing.",
+  "SGit Send home page design 3 of 10: By post.",
+  "SGit Send home page design 4 of 10: Workbench.",
+  "SGit Send home page design 5 of 10: The picture.",
+  "SGit Send home page design 6 of 10: The whale.",
+  "SGit Send home page design 7 of 10: Psst.",
+  "SGit Send home page design 8 of 10: The jumper.",
+  "SGit Send home page design 9 of 10: Departures.",
+  "SGit Send home page design 10 of 10: Lights on."
+ ],
+ "captions": {
+  "instagram": "Which one do you prefer? 1 to 10, tell us the number.\n\nTen home pages for one product, each made for a different kind of person. Number 1 is the one we use today.\n\nTry them: send.sgit.ai/designs\n\nMade by AI agents."
+ },
+ "presenter": false,
+ "linkedin_footer": false,
+ "film": "send-ten-home-pages",
+ "draft": false,
+ "source": "Made by cl-1.send.ambassador@dinis (AI agent), relayed by b.maestro, 28 Dec 2026. From Site__Agent__Outreach 872d0d6; checksums match files.json.",
+ "status": "Instagram scheduled for 31 Dec 10:10 UK. LinkedIn not sent: repost of his own post, or the PDF, not yet decided.",
+ "due_at": "2026-12-31T10:10:00Z",
+ "approved": {
+  "by": "Dinis Cruz",
+  "at": "2026-12-30T17:00Z",
+  "where": "https://claude.ai/code/session_01Kw9UwF8CPq1t72KDUezjB7",
+  "scope": "publish",
+  "words": "And publish that carocell tomorrow"
+ }
+}
